@@ -79,5 +79,14 @@
   "design": "hybrid: filter-bank network with a dead-band on a lean circuit + 2 sparse SNNs",
   "repository": "https://github.com/aminyld/MASIHA",
   "commit": "0829bdd2f2ba544d4d19cb6a7d2c856648a9ce3d"
+ },
+ {
+  "id": "bandpass16_1",
+  "team": "Bandpass-16",
+  "received": "2026-12-09T21:19:53Z",
+  "status": "waiting",
+  "design": "Bandpass-16 Deep",
+  "repository": "https://github.com/Pulkit-10-0/bandpass-16-deep",
+  "commit": "0ae593495123c6e1ab0f131c363801521d6f7593"
  }
 ]
