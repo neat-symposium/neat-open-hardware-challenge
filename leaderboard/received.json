@@ -93,7 +93,7 @@
   "id": "hypergrey_1",
   "team": "Hyper Grey",
   "received": "2026-12-11T18:39:20Z",
-  "status": "waiting",
+  "status": "in evaluation",
   "design": "Shared-row hybrid",
   "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
   "commit": "d56e65dee2a3ab99b20990afcbfbac55af15db15"
