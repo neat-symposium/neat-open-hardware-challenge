@@ -35,7 +35,7 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 
 | received (UTC) | team | design | status |
 |---|---|---|---|
-| 2026-12-09 21:19:53 | Bandpass-16 | [Bandpass-16 Deep](https://github.com/Pulkit-10-0/bandpass-16-deep/tree/0ae593495123c6e1ab0f131c363801521d6f7593) | in evaluation |
+| 2026-12-09 21:19:53 | Bandpass-16 | [Bandpass-16 Deep](https://github.com/Pulkit-10-0/bandpass-16-deep/tree/0ae593495123c6e1ab0f131c363801521d6f7593) | in review |
 
 ## All submissions
 
@@ -43,7 +43,7 @@ Every submission we received, newest first.
 
 | received (UTC) | team | design | status |
 |---|---|---|---|
-| 2026-12-09 21:19:53 | Bandpass-16 | [Bandpass-16 Deep](https://github.com/Pulkit-10-0/bandpass-16-deep/tree/0ae593495123c6e1ab0f131c363801521d6f7593) | in evaluation |
+| 2026-12-09 21:19:53 | Bandpass-16 | [Bandpass-16 Deep](https://github.com/Pulkit-10-0/bandpass-16-deep/tree/0ae593495123c6e1ab0f131c363801521d6f7593) | in review |
 | 2026-12-07 00:34:00 | MASIHA | [hybrid: filter-bank network with a dead-band on a lean circuit + 2 sparse SNNs](https://github.com/aminyld/MASIHA/tree/0829bdd2f2ba544d4d19cb6a7d2c856648a9ce3d) | [evaluated](submissions/masiha_3/EVALUATION.md) |
 | 2026-12-06 04:07:19 | Akshobhya | [SNN-FB, lower power: 3x80 recurrent SNN + filter-bank PoT net, rebuilt netlists](https://github.com/noahwithoutark22/neat-snnfb-lowpower-akshobhya/tree/64db8d9fa324dc082506ce8ba53dcbb13a9bb921) | [evaluated](submissions/akshobhya_2/EVALUATION.md) |
 | 2026-12-05 22:53:00 | MASIHA | [hybrid: 4-bit filter-bank network + two sparse spiking networks, one read-out](https://github.com/aminyld/MASIHA_v2/tree/2c44744915b677c7564fb0bbcecf0516ba866663) | [evaluated](submissions/masiha_2/EVALUATION.md) |
