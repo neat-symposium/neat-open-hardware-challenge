@@ -88,5 +88,14 @@
   "design": "Bandpass-16 Deep",
   "repository": "https://github.com/Pulkit-10-0/bandpass-16-deep",
   "commit": "0ae593495123c6e1ab0f131c363801521d6f7593"
+ },
+ {
+  "id": "hypergrey_1",
+  "team": "Hyper Grey",
+  "received": "2026-12-11T18:39:20Z",
+  "status": "waiting",
+  "design": "Shared-row hybrid",
+  "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
+  "commit": "d56e65dee2a3ab99b20990afcbfbac55af15db15"
  }
 ]
