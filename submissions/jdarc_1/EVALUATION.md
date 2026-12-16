@@ -15,6 +15,9 @@
 
 The files of this folder are the evaluated submission. `evaluation/` holds the full report (`report.md`), the results per session (`results.json`) and the result of our retraining on the sandbox data (`regenerate.json`).
 
+At the team's request, on 16 December 2026 we replaced the e-mail address in `contact` of `submission.json` with
+the team's website. The evaluation does not use this field.
+
 ## How this design set the record
 
 On 3 December 2026 J.d'Arc set the first record of a team. GamAM-MLP scores 0.019 above the baseline, the record

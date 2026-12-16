@@ -3,7 +3,7 @@
  "members": [
   "Bo Chen"
  ],
- "contact": "b0chen@connect.hku.hk",
+ "contact": "https://bo-chen.me/",
  "design": "GamAM-MLP (Delta-Event PoT3)",
  "category": "fixed 3-bit power-of-two MLP trunk, clock-gated FF config, no SRAM",
  "rtl": [
