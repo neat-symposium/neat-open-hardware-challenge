@@ -115,5 +115,14 @@
   "design": "Three-bank directional readout",
   "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
   "commit": "fe948f3140da8b928bf40ca221fbdccd735f38a3"
+ },
+ {
+  "id": "irajpatel_1",
+  "team": "IrajPatel",
+  "received": "2026-12-20T15:17:56Z",
+  "status": "waiting",
+  "design": "D2: Hyper Grey 3's three-bank decoder trained with sparse connections",
+  "repository": "https://github.com/irajPatel/neat-d2-irajpatel",
+  "commit": "77a58fc1a4388fa67afedd5ce01428d17a21e287"
  }
 ]
