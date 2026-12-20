@@ -38,7 +38,7 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 |---|---|---|---|
 | 2026-12-12 19:26:32 | Hyper Grey | [Three-bank temporal covariance](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/153ff252e521bc1cd52431fe6a814fd003599fe8) | in review |
 | 2026-12-14 11:18:48 | Hyper Grey | [Three-bank directional readout](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fe948f3140da8b928bf40ca221fbdccd735f38a3) | in review |
-| 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](https://github.com/irajPatel/neat-d2-irajpatel/tree/77a58fc1a4388fa67afedd5ce01428d17a21e287) | waiting |
+| 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](https://github.com/irajPatel/neat-d2-irajpatel/tree/77a58fc1a4388fa67afedd5ce01428d17a21e287) | in evaluation |
 
 ## All submissions
 
@@ -46,7 +46,7 @@ Every submission we received, newest first.
 
 | received (UTC) | team | design | status |
 |---|---|---|---|
-| 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](https://github.com/irajPatel/neat-d2-irajpatel/tree/77a58fc1a4388fa67afedd5ce01428d17a21e287) | waiting |
+| 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](https://github.com/irajPatel/neat-d2-irajpatel/tree/77a58fc1a4388fa67afedd5ce01428d17a21e287) | in evaluation |
 | 2026-12-14 11:18:48 | Hyper Grey | [Three-bank directional readout](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fe948f3140da8b928bf40ca221fbdccd735f38a3) | in review |
 | 2026-12-12 19:26:32 | Hyper Grey | [Three-bank temporal covariance](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/153ff252e521bc1cd52431fe6a814fd003599fe8) | in review |
 | 2026-12-11 18:39:20 | Hyper Grey | [Shared-row hybrid](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/d56e65dee2a3ab99b20990afcbfbac55af15db15) | [evaluated](submissions/hypergrey_1/EVALUATION.md) |
