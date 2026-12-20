@@ -1,0 +1,119 @@
+{
+ "team": "Hyper Grey",
+ "design": "Three-bank temporal covariance",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7751313381029289,
+ "p_avg_uW_mean": null,
+ "power_cap_uW": 10.0,
+ "eligible": false,
+ "problems": [
+  "indy_20160622_01: no power measurement",
+  "indy_20160622_01: the output of the routed circuit differs from the RTL output, or was not compared",
+  "indy_20160630_01: no power measurement",
+  "indy_20160630_01: the output of the routed circuit differs from the RTL output, or was not compared",
+  "indy_20170131_02: no power measurement",
+  "indy_20170131_02: the output of the routed circuit differs from the RTL output, or was not compared",
+  "no accepted layout (neither the declared utilisation nor the 20 % fallback closed)"
+ ],
+ "harden": {
+  "cells": null,
+  "cell_area_um2": null,
+  "die_area_um2": null,
+  "utilisation_pct": null,
+  "hold_margin_ns": null,
+  "setup_ws_ns": null,
+  "hold_ws_ns": null,
+  "setup_ws_all_corners_ns": null,
+  "setup_worst_corner": null,
+  "hold_ws_all_corners_ns": null,
+  "hold_worst_corner": null,
+  "pass": null,
+  "reasons": [
+   "neither the declared utilisation nor the 20 % fallback closed"
+  ],
+  "attempts": [
+   {
+    "run": "u20",
+    "utilisation_pct": 20,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": false,
+    "status": "stopped",
+    "minutes": 571,
+    "reason": "global routing and the repair after it took longer than 8 h"
+   }
+  ]
+ },
+ "slew_violations": null,
+ "lint_flags": [],
+ "regeneration": {
+  "indy_20160622_01": "different",
+  "indy_20160630_01": "different",
+  "indy_20170131_02": "different"
+ },
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.827404583978546,
+   "r2_x": 0.8332174392685939,
+   "r2_y": 0.821591728688498,
+   "test_bins": 132745,
+   "test_block_bins": 132745,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0012675597000035843,
+   "zero_image_r2": -0.002011916601530106,
+   "block_cycles_per_bin": 61.83537609702814,
+   "block_active_ns_mean": 12367,
+   "p_avg_uW": null,
+   "p_leak_uW": null,
+   "e_bin_nJ": null,
+   "cycles_per_bin": null,
+   "active_ns_mean": null,
+   "latency_ns_max": null,
+   "gls_real_time_met": false,
+   "gls_equals_rtl": false
+  },
+  "indy_20160630_01": {
+   "r2": 0.6944824817054414,
+   "r2_x": 0.6048516277831435,
+   "r2_y": 0.7841133356277392,
+   "test_bins": 107444,
+   "test_block_bins": 107444,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0056247844149623916,
+   "zero_image_r2": -0.00018267285717876725,
+   "block_cycles_per_bin": 49.03055545214251,
+   "block_active_ns_mean": 9806,
+   "p_avg_uW": null,
+   "p_leak_uW": null,
+   "e_bin_nJ": null,
+   "cycles_per_bin": null,
+   "active_ns_mean": null,
+   "latency_ns_max": null,
+   "gls_real_time_met": false,
+   "gls_equals_rtl": false
+  },
+  "indy_20170131_02": {
+   "r2": 0.8035069486247994,
+   "r2_x": 0.8161803025950313,
+   "r2_y": 0.7908335946545677,
+   "test_bins": 52116,
+   "test_block_bins": 52116,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": 0.0004065349014337749,
+   "zero_image_r2": -0.0002533082842537393,
+   "block_cycles_per_bin": 50.83525212986415,
+   "block_active_ns_mean": 10167,
+   "p_avg_uW": null,
+   "p_leak_uW": null,
+   "e_bin_nJ": null,
+   "cycles_per_bin": null,
+   "active_ns_mean": null,
+   "latency_ns_max": null,
+   "gls_real_time_met": false,
+   "gls_equals_rtl": false
+  }
+ },
+ "large_or_binary_files": []
+}

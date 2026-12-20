@@ -1,0 +1,58 @@
+{
+ "team": "Hyper Grey",
+ "design": "Three-bank temporal covariance",
+ "category": "one netlist: hardwired weights + flip-flops, no SRAM",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/neat_fb.v",
+  "rtl/neat_snn.v",
+  "rtl/neat_neuron.v",
+  "rtl/neat_hold.v",
+  "rtl/neat_clkgate.v"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 20,
+ "pipeline": {
+  "train": "pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "Three groups of 80 spiking neurons and two filters share one readout. A covariance penalty groups the time taps of each neuron. Spiking training ends on the deployed weight grid. The two filters share decoded rows within each ROM.",
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     4.6577534e-05,
+     6.6007225e-05
+    ],
+    "y": [
+     2.6119907e-05,
+     -0.000113701159
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     7.5716667e-05,
+     -1.6994883e-05
+    ],
+    "y": [
+     4.2144363e-05,
+     -5.2741796e-05
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     3.5435823e-05,
+     -0.000293234168
+    ],
+    "y": [
+     1.9401535e-05,
+     0.000218447641
+    ]
+   }
+  }
+ }
+}

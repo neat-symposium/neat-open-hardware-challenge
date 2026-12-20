@@ -1,0 +1,55 @@
+{
+ "id": "hypergrey_3",
+ "team": "Hyper Grey",
+ "members": [],
+ "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
+ "commit": "fe948f3140da8b928bf40ca221fbdccd735f38a3",
+ "folder": "submissions/hypergrey_3",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-14T11:18:48Z",
+ "evaluated": "2026-12-19",
+ "design": "Three-bank directional readout",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7747878418808414,
+ "p_avg_uW_mean": null,
+ "cells": null,
+ "cell_area_um2": null,
+ "die_area_um2": null,
+ "utilisation_pct": null,
+ "eligible": false,
+ "problems": [
+  "indy_20160622_01: no power measurement",
+  "indy_20160622_01: the output of the routed circuit differs from the RTL output, or was not compared",
+  "indy_20160630_01: no power measurement",
+  "indy_20160630_01: the output of the routed circuit differs from the RTL output, or was not compared",
+  "indy_20170131_02: no power measurement",
+  "indy_20170131_02: the output of the routed circuit differs from the RTL output, or was not compared",
+  "no accepted layout (neither the declared utilisation nor the 20 % fallback closed)"
+ ],
+ "regeneration": {
+  "indy_20160622_01": "different",
+  "indy_20160630_01": "different",
+  "indy_20170131_02": "different"
+ },
+ "regenerated_copy_evaluated": true,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8288923488199578,
+   "p_avg_uW": null,
+   "e_bin_nJ": null
+  },
+  "indy_20160630_01": {
+   "r2": 0.69301725623696,
+   "p_avg_uW": null,
+   "e_bin_nJ": null
+  },
+  "indy_20170131_02": {
+   "r2": 0.8024539205856064,
+   "p_avg_uW": null,
+   "e_bin_nJ": null
+  }
+ },
+ "challenge_commit": "v1.0-43-ge0f5258"
+}
