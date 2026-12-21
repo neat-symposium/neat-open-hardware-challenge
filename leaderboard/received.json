@@ -133,5 +133,14 @@
   "design": "MTL: 4-timescale linear filter-bank decoder, multiplier-free",
   "repository": "https://github.com/THUROI0787/neat-mtl-decoder",
   "commit": "28a37de14044444f48bea00814000383f4230681"
+ },
+ {
+  "id": "hypergrey_4",
+  "team": "Hyper Grey",
+  "received": "2026-12-21T20:23:07Z",
+  "status": "waiting",
+  "design": "HYPER GREYY",
+  "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
+  "commit": "5b3c5b5fe9289be00c61120705a9c29a753ccb7f"
  }
 ]
