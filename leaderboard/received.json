@@ -129,7 +129,7 @@
   "id": "cityu_1",
   "team": "CityU-Optima-Ruoyu",
   "received": "2026-12-21T15:20:25Z",
-  "status": "in evaluation",
+  "status": "in review",
   "design": "MTL: 4-timescale linear filter-bank decoder, multiplier-free",
   "repository": "https://github.com/THUROI0787/neat-mtl-decoder",
   "commit": "28a37de14044444f48bea00814000383f4230681"
