@@ -38,7 +38,7 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 |---|---|---|---|
 | 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](https://github.com/irajPatel/neat-d2-irajpatel/tree/77a58fc1a4388fa67afedd5ce01428d17a21e287) | in evaluation |
 | 2026-12-21 15:20:25 | CityU-Optima-Ruoyu | [MTL: 4-timescale linear filter-bank decoder, multiplier-free](https://github.com/THUROI0787/neat-mtl-decoder/tree/28a37de14044444f48bea00814000383f4230681) | in review |
-| 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/5b3c5b5fe9289be00c61120705a9c29a753ccb7f) | waiting |
+| 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/5b3c5b5fe9289be00c61120705a9c29a753ccb7f) | in evaluation |
 
 ## All submissions
 
@@ -46,7 +46,7 @@ Every submission we received, newest first.
 
 | received (UTC) | team | design | status |
 |---|---|---|---|
-| 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/5b3c5b5fe9289be00c61120705a9c29a753ccb7f) | waiting |
+| 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/5b3c5b5fe9289be00c61120705a9c29a753ccb7f) | in evaluation |
 | 2026-12-21 15:20:25 | CityU-Optima-Ruoyu | [MTL: 4-timescale linear filter-bank decoder, multiplier-free](https://github.com/THUROI0787/neat-mtl-decoder/tree/28a37de14044444f48bea00814000383f4230681) | in review |
 | 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](https://github.com/irajPatel/neat-d2-irajpatel/tree/77a58fc1a4388fa67afedd5ce01428d17a21e287) | in evaluation |
 | 2026-12-14 11:18:48 | Hyper Grey | [Three-bank directional readout](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fe948f3140da8b928bf40ca221fbdccd735f38a3) | [evaluated](submissions/hypergrey_3/EVALUATION.md) |
