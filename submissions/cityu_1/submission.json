@@ -1,0 +1,54 @@
+{
+ "team": "CityU-Optima-Ruoyu",
+ "design": "MTL: 4-timescale linear filter-bank decoder, multiplier-free",
+ "category": "weights in clock-gated flip-flops, loaded through the configuration port",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/neat_clkgate.v"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 50,
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     8.985996973958038e-05,
+     0.0081101127203956
+    ],
+    "y": [
+     4.992150982682624e-05,
+     0.0048731531210203785
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     0.00016409964032786554,
+     -0.03546923761464513
+    ],
+    "y": [
+     0.0001235764141098917,
+     0.376235385439232
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     0.00018028654631988838,
+     -0.0837298069021211
+    ],
+    "y": [
+     7.931596819494689e-05,
+     0.03345617860940446
+    ]
+   }
+  }
+ },
+ "pipeline": {
+  "train": "pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "Author: Ruoyu Zhao (Department of Computer Science, City University of Hong Kong). MTL: multi-timescale linear decoder. Per channel and axis, four signed 8-bit weights (one per leak K = 2, 4, 6, 8); each event adds them to 8 accumulators; on the tick 8 leaky integrators update and each axis outputs the sum of its 4 integrators shifted by per-session power-of-two scales. Equivalent to ridge regression on 96 x 4 leaky-integrated spike trains, with no multipliers. Derived from the starter design (Apache-2.0); clock-gate model copied from masiha_1 (Apache-2.0). Training: numpy ridge, single thread, seconds per session, no GPU, no random numbers."
+}

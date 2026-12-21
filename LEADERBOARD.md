@@ -29,6 +29,7 @@ Every other eligible entry, ordered by score. An entry that sets no record can s
 | 2026-12-04 06:59:15 | smallwave | [SNN-3x80: recurrent SNN 96-240-2, three networks of 80, weights x8](submissions/smallwave_1/EVALUATION.md) | 0.7309 | 4.46 | 181 432 | 5.28 (20 %) | 5 MHz |
 | 2026-12-05 04:57:07 | Akshobhya | [Recurrent SNN 96-256-2: ABC-searched neuron netlists, 7x32 one-hot row select](submissions/akshobhya_1/EVALUATION.md) | 0.7259 | 4.94 | 250 867 | 6.22 (22 %) | 5 MHz |
 | 2026-11-27 | alternative baseline (organisers) | [recurrent SNN 96-96-2, input weights of 80 neurons in SRAM22, latch read-out](submissions/alternative_baseline/EVALUATION.md) | 0.6489 | 7.59 | 61 831 | 2.98 (20 %) | 5 MHz |
+| 2026-12-21 15:20:25 | CityU-Optima-Ruoyu | [MTL: 4-timescale linear filter-bank decoder, multiplier-free](submissions/cityu_1/EVALUATION.md) | 0.4966 | 0.57 | 39 172 | 0.59 (50 %) | 5 MHz |
 
 ## The queue
 
@@ -37,7 +38,6 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 | received (UTC) | team | design | status |
 |---|---|---|---|
 | 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](https://github.com/irajPatel/neat-d2-irajpatel/tree/77a58fc1a4388fa67afedd5ce01428d17a21e287) | in evaluation |
-| 2026-12-21 15:20:25 | CityU-Optima-Ruoyu | [MTL: 4-timescale linear filter-bank decoder, multiplier-free](https://github.com/THUROI0787/neat-mtl-decoder/tree/28a37de14044444f48bea00814000383f4230681) | in review |
 | 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/5b3c5b5fe9289be00c61120705a9c29a753ccb7f) | in evaluation |
 
 ## All submissions
@@ -47,7 +47,7 @@ Every submission we received, newest first.
 | received (UTC) | team | design | status |
 |---|---|---|---|
 | 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/5b3c5b5fe9289be00c61120705a9c29a753ccb7f) | in evaluation |
-| 2026-12-21 15:20:25 | CityU-Optima-Ruoyu | [MTL: 4-timescale linear filter-bank decoder, multiplier-free](https://github.com/THUROI0787/neat-mtl-decoder/tree/28a37de14044444f48bea00814000383f4230681) | in review |
+| 2026-12-21 15:20:25 | CityU-Optima-Ruoyu | [MTL: 4-timescale linear filter-bank decoder, multiplier-free](https://github.com/THUROI0787/neat-mtl-decoder/tree/28a37de14044444f48bea00814000383f4230681) | [evaluated](submissions/cityu_1/EVALUATION.md) |
 | 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](https://github.com/irajPatel/neat-d2-irajpatel/tree/77a58fc1a4388fa67afedd5ce01428d17a21e287) | in evaluation |
 | 2026-12-14 11:18:48 | Hyper Grey | [Three-bank directional readout](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fe948f3140da8b928bf40ca221fbdccd735f38a3) | [evaluated](submissions/hypergrey_3/EVALUATION.md) |
 | 2026-12-12 19:26:32 | Hyper Grey | [Three-bank temporal covariance](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/153ff252e521bc1cd52431fe6a814fd003599fe8) | [evaluated](submissions/hypergrey_2/EVALUATION.md) |

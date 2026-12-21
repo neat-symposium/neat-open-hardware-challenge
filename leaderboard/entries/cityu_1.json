@@ -1,0 +1,47 @@
+{
+ "id": "cityu_1",
+ "team": "CityU-Optima-Ruoyu",
+ "members": [],
+ "repository": "https://github.com/THUROI0787/neat-mtl-decoder",
+ "commit": "28a37de14044444f48bea00814000383f4230681",
+ "folder": "submissions/cityu_1",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-21T15:20:25Z",
+ "evaluated": "2026-12-21",
+ "design": "MTL: 4-timescale linear filter-bank decoder, multiplier-free",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.49663452896800625,
+ "p_avg_uW_mean": 0.5655200099616283,
+ "cells": 39172,
+ "cell_area_um2": 405783,
+ "die_area_um2": 594204,
+ "utilisation_pct": 50,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "regenerated_copy_evaluated": false,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.5915397555722569,
+   "p_avg_uW": 0.7092789226290216,
+   "e_bin_nJ": 2.8371156905160864
+  },
+  "indy_20160630_01": {
+   "r2": 0.34401254253561925,
+   "p_avg_uW": 0.5286279423711074,
+   "e_bin_nJ": 2.1145117694844298
+  },
+  "indy_20170131_02": {
+   "r2": 0.5543512887961425,
+   "p_avg_uW": 0.4586531648847559,
+   "e_bin_nJ": 1.8346126595390235
+  }
+ },
+ "challenge_commit": "v1.0-52-g03e5818"
+}
