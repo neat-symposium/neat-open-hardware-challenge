@@ -142,5 +142,14 @@
   "design": "HYPER GREYY",
   "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
   "commit": "5b3c5b5fe9289be00c61120705a9c29a753ccb7f"
+ },
+ {
+  "id": "ks2_2",
+  "team": "KS^2",
+  "received": "2026-12-21T16:45:52Z",
+  "status": "waiting",
+  "design": "Two-bank hybrid, hold-safe clock gating: 3x80 SNN + two 20-wide filter banks",
+  "repository": "https://github.com/Krithik4/neat-ks2-decoder",
+  "commit": "908181237387f12cda8ac7121573dd46411a39a4"
  }
 ]
