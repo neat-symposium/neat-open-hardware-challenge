@@ -239,11 +239,15 @@ entry it cannot place.
 - **Sign off at every corner, not only the typical one.** With LibreLane's default hold margins, both alternative
   baselines met hold at the typical corner and failed it at the fast corner, by up to 0.16 ns on 374 endpoints in the
   SRAM design. A hold failure does not depend on the clock period: such a circuit fails on fast silicon at any clock.
-  The repairs estimate the wires of every corner alike, before detailed routing, and missed the worst paths, which cross
-  gated clock subtrees, by up to 0.2 ns: LibreLane's second repair after global routing found nothing to fix at its
-  default margin of 0.05 ns. With a 0.3 ns margin there, all nine corners passed (+0.14 ns at the fast corner); the
-  0.5 ns margins of our earlier flow passed too, with half again as many hold buffers. The error depends on the design,
-  so `harden.sh` hardens a layout that fails only on hold again with 0.4 and then 0.5 ns. A setup failure at the slow
+  The repairs estimate the wires of every corner alike, before detailed routing, and missed the worst paths of the
+  baselines, which cross gated clock subtrees, by up to 0.2 ns: LibreLane's second repair after global routing found
+  nothing to fix at its default margin of 0.05 ns. With a 0.3 ns margin there, all nine corners passed (+0.14 ns at the
+  fast corner); the 0.5 ns margins of our earlier flow passed too, with half again as many hold buffers. The error
+  depends on the design, so `harden.sh` hardens a layout that fails only on hold again with 0.4 and then 0.5 ns. On a
+  larger design with two levels of small clock gates the error was larger: 0.31 ns at the typical corner on the worst
+  path, and 0.68 ns over the nine corners. Routing made the clocks behind the second-level gates late, the repair
+  after global routing stalled on one endpoint (`RSZ-0064`), and neither retry closed hold
+  ([submissions/hypergrey_3/EVALUATION.md](../submissions/hypergrey_3/EVALUATION.md)). A setup failure at the slow
   corner can be traded for a slower clock, but in a real-time design that may break the deadline, so the challenge
   checks setup at every corner too.
 - **The hold requirement is larger than the margin.** LibreLane's constraints, and ours derived from them, apply the

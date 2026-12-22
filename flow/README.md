@@ -119,7 +119,9 @@ The configuration (`config.template.yaml`) is LibreLane's defaults, except what 
 - **No setup margin in the timing repair.** Paths that end at latches borrow time and report exactly 0 slack, which
   a positive margin would try to repair for hours.
 - **A second repair after global routing:** first slews and loads, then setup and hold at all nine corners with a
-  hold margin of 0.3 ns. The estimates before routing were up to 0.2 ns optimistic at the fast corner.
+  hold margin of 0.3 ns. The estimates before routing were up to 0.2 ns optimistic at the fast corner on the
+  baselines, and 0.68 ns over the nine corners on a larger design with two levels of clock gates (LESSONS.md,
+  section 6).
 - **Congestion is allowed into detailed routing,** where the watchdog judges whether the router converges.
 - **LibreLane's own linter and synthesis checks are off.** `check_metrics.py` counts the unmapped cells itself, and
   Yosys reports combinational loops and undriven wires in its log without stopping the run.
