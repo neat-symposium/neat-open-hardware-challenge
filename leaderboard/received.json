@@ -151,5 +151,14 @@
   "design": "Two-bank hybrid, hold-safe clock gating: 3x80 SNN + two 20-wide filter banks",
   "repository": "https://github.com/Krithik4/neat-ks2-decoder",
   "commit": "908181237387f12cda8ac7121573dd46411a39a4"
+ },
+ {
+  "id": "doublemlabs_1",
+  "team": "doublemlabs",
+  "received": "2026-12-23T20:03:03Z",
+  "status": "waiting",
+  "design": "Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks",
+  "repository": "https://github.com/doubleMcyber/neat-doublemlabs",
+  "commit": "ee552fb5721d1dd01e35e52d3641534a577b9200"
  }
 ]
