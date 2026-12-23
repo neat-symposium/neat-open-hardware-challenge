@@ -40,7 +40,7 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 | 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](https://github.com/irajPatel/neat-d2-irajpatel/tree/77a58fc1a4388fa67afedd5ce01428d17a21e287) | in evaluation |
 | 2026-12-21 16:45:52 | KS^2 | [Two-bank hybrid, hold-safe clock gating: 3x80 SNN + two 20-wide filter banks](https://github.com/Krithik4/neat-ks2-decoder/tree/908181237387f12cda8ac7121573dd46411a39a4) | in evaluation |
 | 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/5b3c5b5fe9289be00c61120705a9c29a753ccb7f) | in evaluation |
-| 2026-12-23 20:03:03 | doublemlabs | [Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks](https://github.com/doubleMcyber/neat-doublemlabs/tree/ee552fb5721d1dd01e35e52d3641534a577b9200) | waiting |
+| 2026-12-23 20:03:03 | doublemlabs | [Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks](https://github.com/doubleMcyber/neat-doublemlabs/tree/ee552fb5721d1dd01e35e52d3641534a577b9200) | in evaluation |
 
 ## All submissions
 
@@ -48,7 +48,7 @@ Every submission we received, newest first.
 
 | received (UTC) | team | design | status |
 |---|---|---|---|
-| 2026-12-23 20:03:03 | doublemlabs | [Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks](https://github.com/doubleMcyber/neat-doublemlabs/tree/ee552fb5721d1dd01e35e52d3641534a577b9200) | waiting |
+| 2026-12-23 20:03:03 | doublemlabs | [Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks](https://github.com/doubleMcyber/neat-doublemlabs/tree/ee552fb5721d1dd01e35e52d3641534a577b9200) | in evaluation |
 | 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/5b3c5b5fe9289be00c61120705a9c29a753ccb7f) | in evaluation |
 | 2026-12-21 16:45:52 | KS^2 | [Two-bank hybrid, hold-safe clock gating: 3x80 SNN + two 20-wide filter banks](https://github.com/Krithik4/neat-ks2-decoder/tree/908181237387f12cda8ac7121573dd46411a39a4) | in evaluation |
 | 2026-12-21 15:20:25 | CityU-Optima-Ruoyu | [MTL: 4-timescale linear filter-bank decoder, multiplier-free](https://github.com/THUROI0787/neat-mtl-decoder/tree/28a37de14044444f48bea00814000383f4230681) | [evaluated](submissions/cityu_1/EVALUATION.md) |
