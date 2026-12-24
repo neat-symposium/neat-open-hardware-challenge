@@ -120,7 +120,7 @@
   "id": "irajpatel_1",
   "team": "IrajPatel",
   "received": "2026-12-20T15:17:56Z",
-  "status": "in evaluation",
+  "status": "in review",
   "design": "D2: Hyper Grey 3's three-bank decoder trained with sparse connections",
   "repository": "https://github.com/irajPatel/neat-d2-irajpatel",
   "commit": "77a58fc1a4388fa67afedd5ce01428d17a21e287"
