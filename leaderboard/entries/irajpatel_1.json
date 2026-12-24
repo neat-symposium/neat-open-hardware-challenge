@@ -1,0 +1,47 @@
+{
+ "id": "irajpatel_1",
+ "team": "IrajPatel",
+ "members": [],
+ "repository": "https://github.com/irajPatel/neat-d2-irajpatel",
+ "commit": "77a58fc1a4388fa67afedd5ce01428d17a21e287",
+ "folder": "submissions/irajpatel_1",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-20T15:17:56Z",
+ "evaluated": "2026-12-24",
+ "design": "D2: Hyper Grey 3's three-bank decoder trained with sparse connections",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7702069583188919,
+ "p_avg_uW_mean": 7.27366690942558,
+ "cells": 265994,
+ "cell_area_um2": 2981280,
+ "die_area_um2": 10354300,
+ "utilisation_pct": 20,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "different",
+  "indy_20160630_01": "different",
+  "indy_20170131_02": "different"
+ },
+ "regenerated_copy_evaluated": true,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8254834745689956,
+   "p_avg_uW": 8.330942795624308,
+   "e_bin_nJ": 33.32377118249723
+  },
+  "indy_20160630_01": {
+   "r2": 0.6904210247091501,
+   "p_avg_uW": 6.676879486666927,
+   "e_bin_nJ": 26.707517946667707
+  },
+  "indy_20170131_02": {
+   "r2": 0.7947163756785298,
+   "p_avg_uW": 6.813178445985504,
+   "e_bin_nJ": 27.252713783942017
+  }
+ },
+ "challenge_commit": "v1.0-52-g03e5818"
+}

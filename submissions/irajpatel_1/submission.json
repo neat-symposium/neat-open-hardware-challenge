@@ -1,0 +1,59 @@
+{
+ "team": "IrajPatel",
+ "contact": "ravipatelofficial8789@gmail.com",
+ "design": "D2: Hyper Grey 3's three-bank decoder trained with sparse connections",
+ "category": "one netlist: hardwired weights + flip-flops, no SRAM",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/neat_fb.v",
+  "rtl/neat_snn.v",
+  "rtl/neat_neuron.v",
+  "rtl/neat_hold.v",
+  "rtl/neat_clkgate.v"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 20,
+ "pipeline": {
+  "train": "pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "Hyper Grey 3's design and circuit (Apache-2.0), trained with sparse connections: 75 % of the spiking input weights, 50 % of the recurrent weights and 50 % of the filter hidden weights are zero (MASIHA's methods). About 13 % less power than Hyper Grey 3 before layout. The pipeline takes about 52 minutes on one thread and needs more than 3.5 GB of memory. See README.md and PREVIOUS_KNOWLEDGE.md.",
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     5.6807827e-05,
+     3.1439588e-05
+    ],
+    "y": [
+     2.0911017e-05,
+     -0.000111494391
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     8.7840972e-05,
+     -7.890036e-06
+    ],
+    "y": [
+     3.8823139e-05,
+     -3.5641791e-05
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     2.5588125e-05,
+     -0.000286937608
+    ],
+    "y": [
+     2.1854777e-05,
+     0.000281428956
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "team": "IrajPatel",
+ "design": "D2: Hyper Grey 3's three-bank decoder trained with sparse connections",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7702069583188919,
+ "p_avg_uW_mean": 7.27366690942558,
+ "power_cap_uW": 10.0,
+ "eligible": true,
+ "problems": [],
+ "harden": {
+  "cells": 265994,
+  "cell_area_um2": 2981280,
+  "die_area_um2": 10354300,
+  "utilisation_pct": 20,
+  "hold_margin_ns": 0.4,
+  "setup_ws_ns": 117.14774217352897,
+  "hold_ws_ns": 0.429601687557124,
+  "setup_ws_all_corners_ns": 114.41405302580746,
+  "setup_worst_corner": "max_ss_100C_1v60",
+  "hold_ws_all_corners_ns": 0.06849077054920182,
+  "hold_worst_corner": "max_ff_n40C_1v95",
+  "pass": true,
+  "reasons": [],
+  "attempts": [
+   {
+    "run": "u20",
+    "utilisation_pct": 20,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": false,
+    "status": "rejected",
+    "minutes": 310,
+    "reason": "hold slack -0.7021441404814083 ns at max_ff_n40C_1v95; hold slack -0.6395000265898422 ns at max_tt_025C_1v80; hold slack -0.13058221540347892 ns at min_ff_n40C_1v95; hold slack -0.31047432170644834 ns at nom_ff_n40C_1v95; hold slack -0.1567301888189658 ns at nom_tt_025C_1v80; hold slack -0.15673018438633335 ns at nom_tt_025C_1v80"
+   },
+   {
+    "run": "u20_hold0.4",
+    "utilisation_pct": 20,
+    "hold_margin_ns": 0.4,
+    "clock_gates_fixed_before_cts": false,
+    "status": "accepted",
+    "minutes": 365,
+    "reason": ""
+   }
+  ]
+ },
+ "slew_violations": {
+  "corners": {
+   "max_ff_n40C_1v95": {
+    "pins": 2409,
+    "clock_pins": 2,
+    "macro_pins": 0
+   },
+   "max_ss_100C_1v60": {
+    "pins": 66807,
+    "clock_pins": 5,
+    "macro_pins": 0
+   },
+   "max_tt_025C_1v80": {
+    "pins": 7840,
+    "clock_pins": 2,
+    "macro_pins": 0
+   },
+   "min_ff_n40C_1v95": {
+    "pins": 936,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "min_ss_100C_1v60": {
+    "pins": 44288,
+    "clock_pins": 2,
+    "macro_pins": 0
+   },
+   "min_tt_025C_1v80": {
+    "pins": 3518,
+    "clock_pins": 1,
+    "macro_pins": 0
+   },
+   "nom_ff_n40C_1v95": {
+    "pins": 1823,
+    "clock_pins": 1,
+    "macro_pins": 0
+   },
+   "nom_ss_100C_1v60": {
+    "pins": 55707,
+    "clock_pins": 2,
+    "macro_pins": 0
+   },
+   "nom_tt_025C_1v80": {
+    "pins": 5059,
+    "clock_pins": 2,
+    "macro_pins": 0
+   }
+  },
+  "clock_pins": 5,
+  "macro_pins": 0,
+  "worst": [
+   {
+    "pin": "clk",
+    "cell": "port",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 1.747152,
+    "limit_ns": 0.75,
+    "slack_ns": -0.997152,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "u_fb_b.u_icg_u/CLK",
+    "cell": "sky130_fd_sc_hd__dlclkp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 1.348755,
+    "limit_ns": 0.75,
+    "slack_ns": -0.598755,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "u_fb_b.u_icg_p3/CLK",
+    "cell": "sky130_fd_sc_hd__dlclkp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.878754,
+    "limit_ns": 0.75,
+    "slack_ns": -0.128754,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_188567_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.761192,
+    "limit_ns": 0.75,
+    "slack_ns": -0.011192,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_182783_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_4",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.761173,
+    "limit_ns": 0.75,
+    "slack_ns": -0.011173,
+    "clock": true,
+    "macro": false
+   }
+  ]
+ },
+ "lint_flags": [],
+ "regeneration": {
+  "indy_20160622_01": "different",
+  "indy_20160630_01": "different",
+  "indy_20170131_02": "different"
+ },
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8254834745689956,
+   "r2_x": 0.8332570139705179,
+   "r2_y": 0.8177099351674735,
+   "test_bins": 132745,
+   "test_block_bins": 132745,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0018189464203460237,
+   "zero_image_r2": -0.00201836795084398,
+   "block_cycles_per_bin": 57.11829447436815,
+   "block_active_ns_mean": 11424,
+   "p_avg_uW": 8.330942795624308,
+   "p_leak_uW": 1.2149800000000002,
+   "e_bin_nJ": 33.32377118249723,
+   "cycles_per_bin": 60.4802,
+   "active_ns_mean": 12096,
+   "latency_ns_max": 16800.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20160630_01": {
+   "r2": 0.6904210247091501,
+   "r2_x": 0.6014265161515893,
+   "r2_y": 0.779415533266711,
+   "test_bins": 107444,
+   "test_block_bins": 107444,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": 0.0003042961028768554,
+   "zero_image_r2": -0.0001825177436829417,
+   "block_cycles_per_bin": 46.11915974833401,
+   "block_active_ns_mean": 9224,
+   "p_avg_uW": 6.676879486666927,
+   "p_leak_uW": 1.208415,
+   "e_bin_nJ": 26.707517946667707,
+   "cycles_per_bin": 47.7566,
+   "active_ns_mean": 9551,
+   "latency_ns_max": 16600.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20170131_02": {
+   "r2": 0.7947163756785298,
+   "r2_x": 0.8073544136145316,
+   "r2_y": 0.782078337742528,
+   "test_bins": 52116,
+   "test_block_bins": 52116,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": 0.00027325259041183214,
+   "zero_image_r2": -0.00024770949855601465,
+   "block_cycles_per_bin": 46.05136618312994,
+   "block_active_ns_mean": 9210,
+   "p_avg_uW": 6.813178445985504,
+   "p_leak_uW": 1.214217,
+   "e_bin_nJ": 27.252713783942017,
+   "cycles_per_bin": 47.697,
+   "active_ns_mean": 9539,
+   "latency_ns_max": 17800.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  }
+ },
+ "large_or_binary_files": []
+}

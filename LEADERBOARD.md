@@ -22,6 +22,7 @@ Every other eligible entry, ordered by score. An entry that sets no record can s
 
 | received (UTC) | team | design | score R² | power µW | cells | area mm² (utilisation) | clock |
 |---|---|---|---|---|---|---|---|
+| 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](submissions/irajpatel_1/EVALUATION.md) | 0.7702 | 7.27 | 265 994 | 10.35 (20 %) | 5 MHz |
 | 2026-12-11 18:39:20 | Hyper Grey | [Shared-row hybrid](submissions/hypergrey_1/EVALUATION.md) | 0.7629 | 5.04 | 229 889 | 7.60 (20 %) | 5 MHz |
 | 2026-12-05 22:53:00 | MASIHA | [hybrid: 4-bit filter-bank network + two sparse spiking networks, one read-out](submissions/masiha_2/EVALUATION.md) | 0.7628 | 8.63 | 265 819 | 8.71 (20 %) | 5 MHz |
 | 2026-12-04 08:40:45 | MASIHA | [sparse recurrent SNN 96-288-2, coarse weights, one clock gate per neuron](submissions/masiha_1/EVALUATION.md) | 0.7383 | 3.61 | 162 388 | 5.81 (20 %) | 5 MHz |
@@ -37,7 +38,6 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 
 | received (UTC) | team | design | status |
 |---|---|---|---|
-| 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](https://github.com/irajPatel/neat-d2-irajpatel/tree/77a58fc1a4388fa67afedd5ce01428d17a21e287) | in review |
 | 2026-12-21 16:45:52 | KS^2 | [Two-bank hybrid, hold-safe clock gating: 3x80 SNN + two 20-wide filter banks](https://github.com/Krithik4/neat-ks2-decoder/tree/908181237387f12cda8ac7121573dd46411a39a4) | in evaluation |
 | 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/5b3c5b5fe9289be00c61120705a9c29a753ccb7f) | in evaluation |
 | 2026-12-23 20:03:03 | doublemlabs | [Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks](https://github.com/doubleMcyber/neat-doublemlabs/tree/ee552fb5721d1dd01e35e52d3641534a577b9200) | in evaluation |
@@ -54,7 +54,7 @@ Every submission we received, newest first.
 | 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/5b3c5b5fe9289be00c61120705a9c29a753ccb7f) | in evaluation |
 | 2026-12-21 16:45:52 | KS^2 | [Two-bank hybrid, hold-safe clock gating: 3x80 SNN + two 20-wide filter banks](https://github.com/Krithik4/neat-ks2-decoder/tree/908181237387f12cda8ac7121573dd46411a39a4) | in evaluation |
 | 2026-12-21 15:20:25 | CityU-Optima-Ruoyu | [MTL: 4-timescale linear filter-bank decoder, multiplier-free](https://github.com/THUROI0787/neat-mtl-decoder/tree/28a37de14044444f48bea00814000383f4230681) | [evaluated](submissions/cityu_1/EVALUATION.md) |
-| 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](https://github.com/irajPatel/neat-d2-irajpatel/tree/77a58fc1a4388fa67afedd5ce01428d17a21e287) | in review |
+| 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](https://github.com/irajPatel/neat-d2-irajpatel/tree/77a58fc1a4388fa67afedd5ce01428d17a21e287) | [evaluated](submissions/irajpatel_1/EVALUATION.md) |
 | 2026-12-14 11:18:48 | Hyper Grey | [Three-bank directional readout](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fe948f3140da8b928bf40ca221fbdccd735f38a3) | [evaluated](submissions/hypergrey_3/EVALUATION.md) |
 | 2026-12-12 19:26:32 | Hyper Grey | [Three-bank temporal covariance](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/153ff252e521bc1cd52431fe6a814fd003599fe8) | [evaluated](submissions/hypergrey_2/EVALUATION.md) |
 | 2026-12-11 18:39:20 | Hyper Grey | [Shared-row hybrid](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/d56e65dee2a3ab99b20990afcbfbac55af15db15) | [evaluated](submissions/hypergrey_1/EVALUATION.md) |
