@@ -160,5 +160,14 @@
   "design": "Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks",
   "repository": "https://github.com/doubleMcyber/neat-doublemlabs",
   "commit": "ee552fb5721d1dd01e35e52d3641534a577b9200"
+ },
+ {
+  "id": "d1crashouts_1",
+  "team": "D1 crashouts",
+  "received": "2026-12-24T03:18:48Z",
+  "status": "waiting",
+  "design": "Lean hybrid: 2x80 recurrent SNN + one 20-wide filter bank (KS2, low power)",
+  "repository": "https://github.com/phoenix1803/neat-d1-decoder",
+  "commit": "2aadcf2a47f120cf6fc0c1f923cdea2c57f2d575"
  }
 ]
