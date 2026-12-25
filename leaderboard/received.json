@@ -174,7 +174,7 @@
   "id": "mingyujeong_1",
   "team": "Mingyu Jeong",
   "received": "2026-12-25T08:39:39Z",
-  "status": "waiting",
+  "status": "in evaluation",
   "design": "Sparse QAT hybrid SNN and dual PoT filter bank",
   "repository": "https://github.com/rathmango/neat-decoder-v1",
   "commit": "d202aae59fc8c0f41cf973616f905b7332cd2084"
