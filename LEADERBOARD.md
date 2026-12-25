@@ -42,6 +42,7 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 | 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/5b3c5b5fe9289be00c61120705a9c29a753ccb7f) | in evaluation |
 | 2026-12-23 20:03:03 | doublemlabs | [Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks](https://github.com/doubleMcyber/neat-doublemlabs/tree/ee552fb5721d1dd01e35e52d3641534a577b9200) | in review |
 | 2026-12-24 03:18:48 | D1 crashouts | [Lean hybrid: 2x80 recurrent SNN + one 20-wide filter bank (KS2, low power)](https://github.com/phoenix1803/neat-d1-decoder/tree/2aadcf2a47f120cf6fc0c1f923cdea2c57f2d575) | in evaluation |
+| 2026-12-25 08:39:39 | Mingyu Jeong | [Sparse QAT hybrid SNN and dual PoT filter bank](https://github.com/rathmango/neat-decoder-v1/tree/d202aae59fc8c0f41cf973616f905b7332cd2084) | waiting |
 
 ## All submissions
 
@@ -49,6 +50,7 @@ Every submission we received, newest first.
 
 | received (UTC) | team | design | status |
 |---|---|---|---|
+| 2026-12-25 08:39:39 | Mingyu Jeong | [Sparse QAT hybrid SNN and dual PoT filter bank](https://github.com/rathmango/neat-decoder-v1/tree/d202aae59fc8c0f41cf973616f905b7332cd2084) | waiting |
 | 2026-12-24 03:18:48 | D1 crashouts | [Lean hybrid: 2x80 recurrent SNN + one 20-wide filter bank (KS2, low power)](https://github.com/phoenix1803/neat-d1-decoder/tree/2aadcf2a47f120cf6fc0c1f923cdea2c57f2d575) | in evaluation |
 | 2026-12-23 20:03:03 | doublemlabs | [Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks](https://github.com/doubleMcyber/neat-doublemlabs/tree/ee552fb5721d1dd01e35e52d3641534a577b9200) | in review |
 | 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/5b3c5b5fe9289be00c61120705a9c29a753ccb7f) | in evaluation |

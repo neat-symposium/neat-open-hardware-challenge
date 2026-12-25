@@ -169,5 +169,14 @@
   "design": "Lean hybrid: 2x80 recurrent SNN + one 20-wide filter bank (KS2, low power)",
   "repository": "https://github.com/phoenix1803/neat-d1-decoder",
   "commit": "2aadcf2a47f120cf6fc0c1f923cdea2c57f2d575"
+ },
+ {
+  "id": "mingyujeong_1",
+  "team": "Mingyu Jeong",
+  "received": "2026-12-25T08:39:39Z",
+  "status": "waiting",
+  "design": "Sparse QAT hybrid SNN and dual PoT filter bank",
+  "repository": "https://github.com/rathmango/neat-decoder-v1",
+  "commit": "d202aae59fc8c0f41cf973616f905b7332cd2084"
  }
 ]
