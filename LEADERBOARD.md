@@ -43,6 +43,7 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 | 2026-12-23 20:03:03 | doublemlabs | [Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks](https://github.com/doubleMcyber/neat-doublemlabs/tree/ee552fb5721d1dd01e35e52d3641534a577b9200) | in review |
 | 2026-12-24 03:18:48 | D1 crashouts | [Lean hybrid: 2x80 recurrent SNN + one 20-wide filter bank (KS2, low power)](https://github.com/phoenix1803/neat-d1-decoder/tree/2aadcf2a47f120cf6fc0c1f923cdea2c57f2d575) | in review |
 | 2026-12-25 08:39:39 | Mingyu Jeong | [Sparse QAT hybrid SNN and dual PoT filter bank](https://github.com/rathmango/neat-decoder-v1/tree/d202aae59fc8c0f41cf973616f905b7332cd2084) | in evaluation |
+| 2026-12-26 11:12:28 | Nahata, UC San Diego | [Sparse SNN + event-paced filter bank + two gate-free recurrent networks](https://github.com/nahatav/neat-memory-decoder/tree/02d9395bb24a683d9e471bf83247420a2b8280c9) | waiting |
 | 2026-12-26 14:58:10 | SendaiSpikes | [sparse recurrent SNN 96-240-2, energy-priced spikes, one clock per group](https://github.com/dengzhe-hou/neat-energy-priced-snn/tree/77282632dd740f73eec12f42fcfaae0c9aafce23) | waiting |
 
 ## All submissions
@@ -52,6 +53,7 @@ Every submission we received, newest first.
 | received (UTC) | team | design | status |
 |---|---|---|---|
 | 2026-12-26 14:58:10 | SendaiSpikes | [sparse recurrent SNN 96-240-2, energy-priced spikes, one clock per group](https://github.com/dengzhe-hou/neat-energy-priced-snn/tree/77282632dd740f73eec12f42fcfaae0c9aafce23) | waiting |
+| 2026-12-26 11:12:28 | Nahata, UC San Diego | [Sparse SNN + event-paced filter bank + two gate-free recurrent networks](https://github.com/nahatav/neat-memory-decoder/tree/02d9395bb24a683d9e471bf83247420a2b8280c9) | waiting |
 | 2026-12-25 08:39:39 | Mingyu Jeong | [Sparse QAT hybrid SNN and dual PoT filter bank](https://github.com/rathmango/neat-decoder-v1/tree/d202aae59fc8c0f41cf973616f905b7332cd2084) | in evaluation |
 | 2026-12-24 03:18:48 | D1 crashouts | [Lean hybrid: 2x80 recurrent SNN + one 20-wide filter bank (KS2, low power)](https://github.com/phoenix1803/neat-d1-decoder/tree/2aadcf2a47f120cf6fc0c1f923cdea2c57f2d575) | in review |
 | 2026-12-23 20:03:03 | doublemlabs | [Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks](https://github.com/doubleMcyber/neat-doublemlabs/tree/ee552fb5721d1dd01e35e52d3641534a577b9200) | in review |
