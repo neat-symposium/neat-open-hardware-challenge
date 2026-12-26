@@ -201,7 +201,7 @@
   "id": "cityu_2",
   "team": "CityU-Optima-Ruoyu",
   "received": "2026-12-26T16:01:32Z",
-  "status": "waiting",
+  "status": "in evaluation",
   "design": "Current, an event-driven recurrent decoder with causal velocity correction",
   "repository": "https://github.com/THUROI0787/neat-current-decoder",
   "commit": "19ab4dde058fab5f31358dcbd08f7d3e241150b9"
