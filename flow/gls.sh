@@ -13,8 +13,8 @@
 # they are most of the instances of a sparse layout and slow the SDF annotation down. OpenSTA reads the full netlist.
 # Not modelled: wire delays (the SDF interconnect delays are dropped; cell delays include the load of the wires).
 # The compile, the simulation and the toggle counter run in the sandbox of evaluate/sandbox.py: they write only
-# <out dir>. The simulation is stopped after 1 hour plus 60 seconds per bin (GLS_TIMEOUT_S replaces this limit, for
-# tests); a stopped run fails.
+# <out dir>. The simulation is stopped after 1 hour plus 60 seconds per bin of processor time, or four times that in
+# clock time (GLS_TIMEOUT_S replaces this limit, for tests); a stopped run fails.
 set -euo pipefail
 usage() {          # <exit status>
   cat << 'EOF'
@@ -44,7 +44,7 @@ SUBM="$("$NEAT_PYTHON" "$F/../evaluate/subm.py" "$SUB/submission.json" "$SESSION
 eval "$SUBM"                                                                 # INCDIR CLK_NS TOP MACRO_*
 TICKS=$(grep -c -i -x ff "$STREAM" || true)
 BINS=$(( NB > 0 && NB < TICKS ? NB : TICKS ))
-GLS_LIMIT=${GLS_TIMEOUT_S:-$(( 3600 + 60 * BINS ))}                          # seconds
+GLS_LIMIT=${GLS_TIMEOUT_S:-$(( 3600 + 60 * BINS ))}                          # seconds of processor time
 LIB=sky130_fd_sc_hd
 MODELS="$PDK_ROOT/$PDK/libs.ref/$LIB/verilog"
 cd "$OUT"
@@ -99,8 +99,13 @@ rm -f wave.vcd; mkfifo wave.vcd
 TPID=$!
 echo "==> running ($(date +%H:%M:%S))"
 STATUS=0
-( time "${NEAT_LOWPRI[@]}" "${SANDBOX[@]}" timeout -k 60 "$GLS_LIMIT" vvp -n gls.vvp ) > sim.log 2>&1 || STATUS=$?
-[[ $STATUS -ne 124 ]] || echo "FAIL: the simulation did not finish within $GLS_LIMIT s and was stopped" >> sim.log
+# The limit counts processor time, as in tb/run_rtl.sh, so that a pause of the machine does not count.
+( time "${NEAT_LOWPRI[@]}" "${SANDBOX[@]}" timeout -k 60 "$(( 4 * GLS_LIMIT ))" \
+    prlimit --cpu="$GLS_LIMIT:$(( GLS_LIMIT + 60 ))" --core=0 vvp -n gls.vvp ) > sim.log 2>&1 || STATUS=$?
+case $STATUS in
+  152) echo "FAIL: the simulation used $GLS_LIMIT s of processor time without finishing and was stopped" >> sim.log ;;
+  124) echo "FAIL: the simulation did not finish within $(( 4 * GLS_LIMIT )) s and was stopped" >> sim.log ;;
+esac
 # a simulation that ended before opening the waveform leaves the counter waiting on the FIFO: release it
 if kill -0 $TPID 2> /dev/null && ! grep -q "window start" sim.log; then
   timeout 10 bash -c ': > wave.vcd' || kill $TPID 2> /dev/null
