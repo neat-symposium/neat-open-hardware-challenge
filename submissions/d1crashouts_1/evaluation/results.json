@@ -1,0 +1,180 @@
+{
+ "team": "D1 crashouts",
+ "design": "Lean hybrid: 2x80 recurrent SNN + one 20-wide filter bank (KS2, low power)",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7693689235473996,
+ "p_avg_uW_mean": 4.1897879558897415,
+ "power_cap_uW": 10.0,
+ "eligible": true,
+ "problems": [],
+ "harden": {
+  "cells": 147833,
+  "cell_area_um2": 1628810,
+  "die_area_um2": 5848320,
+  "utilisation_pct": 20,
+  "hold_margin_ns": 0.3,
+  "setup_ws_ns": 118.11221156676766,
+  "hold_ws_ns": 0.5549822823525119,
+  "setup_ws_all_corners_ns": 116.29166225815595,
+  "setup_worst_corner": "max_ss_100C_1v60",
+  "hold_ws_all_corners_ns": 0.24009106493594734,
+  "hold_worst_corner": "max_ff_n40C_1v95",
+  "pass": true,
+  "reasons": [],
+  "attempts": [
+   {
+    "run": "u20",
+    "utilisation_pct": 20,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": false,
+    "status": "failed",
+    "minutes": 20,
+    "reason": "a clock gate lost its clock in clock-tree synthesis (OpenROAD #9816)"
+   },
+   {
+    "run": "u20_firm",
+    "utilisation_pct": 20,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": true,
+    "status": "accepted",
+    "minutes": 125,
+    "reason": ""
+   }
+  ]
+ },
+ "slew_violations": {
+  "corners": {
+   "max_ff_n40C_1v95": {
+    "pins": 2988,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "max_ss_100C_1v60": {
+    "pins": 48127,
+    "clock_pins": 1,
+    "macro_pins": 0
+   },
+   "max_tt_025C_1v80": {
+    "pins": 8488,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "min_ff_n40C_1v95": {
+    "pins": 855,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "min_ss_100C_1v60": {
+    "pins": 33037,
+    "clock_pins": 1,
+    "macro_pins": 0
+   },
+   "min_tt_025C_1v80": {
+    "pins": 4922,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "nom_ff_n40C_1v95": {
+    "pins": 1982,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "nom_ss_100C_1v60": {
+    "pins": 41377,
+    "clock_pins": 1,
+    "macro_pins": 0
+   },
+   "nom_tt_025C_1v80": {
+    "pins": 6396,
+    "clock_pins": 0,
+    "macro_pins": 0
+   }
+  },
+  "clock_pins": 1,
+  "macro_pins": 0,
+  "worst": [
+   {
+    "pin": "clk",
+    "cell": "port",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 1.036659,
+    "limit_ns": 0.75,
+    "slack_ns": -0.286659,
+    "clock": true,
+    "macro": false
+   }
+  ]
+ },
+ "lint_flags": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8243220088550066,
+   "r2_x": 0.8325021102099908,
+   "r2_y": 0.8161419075000225,
+   "test_bins": 132745,
+   "test_block_bins": 132745,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0032207926234179007,
+   "zero_image_r2": -0.0020334322090438395,
+   "block_cycles_per_bin": 53.26203623488644,
+   "block_active_ns_mean": 10652,
+   "p_avg_uW": 4.857487590576799,
+   "p_leak_uW": 0.6637223,
+   "e_bin_nJ": 19.429950362307196,
+   "cycles_per_bin": 55.7808,
+   "active_ns_mean": 11156,
+   "latency_ns_max": 16400.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20160630_01": {
+   "r2": 0.6915578600497481,
+   "r2_x": 0.6031539661254244,
+   "r2_y": 0.7799617539740716,
+   "test_bins": 107444,
+   "test_block_bins": 107444,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0008284332014325546,
+   "zero_image_r2": -0.00018698934330929617,
+   "block_cycles_per_bin": 43.1252466401102,
+   "block_active_ns_mean": 8625,
+   "p_avg_uW": 3.8702727765037386,
+   "p_leak_uW": 0.6630121,
+   "e_bin_nJ": 15.481091106014954,
+   "cycles_per_bin": 44.9022,
+   "active_ns_mean": 8980,
+   "latency_ns_max": 15400.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20170131_02": {
+   "r2": 0.7922269017374441,
+   "r2_x": 0.7969168890253195,
+   "r2_y": 0.7875369144495689,
+   "test_bins": 52116,
+   "test_block_bins": 52116,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0003997676709736053,
+   "zero_image_r2": -0.0002454095694096603,
+   "block_cycles_per_bin": 42.23844884488449,
+   "block_active_ns_mean": 8448,
+   "p_avg_uW": 3.841603500588688,
+   "p_leak_uW": 0.6650010000000001,
+   "e_bin_nJ": 15.366414002354754,
+   "cycles_per_bin": 43.4122,
+   "active_ns_mean": 8682,
+   "latency_ns_max": 14800.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  }
+ },
+ "large_or_binary_files": []
+}

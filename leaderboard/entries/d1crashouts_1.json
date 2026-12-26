@@ -1,0 +1,47 @@
+{
+ "id": "d1crashouts_1",
+ "team": "D1 crashouts",
+ "members": [],
+ "repository": "https://github.com/phoenix1803/neat-d1-decoder",
+ "commit": "2aadcf2a47f120cf6fc0c1f923cdea2c57f2d575",
+ "folder": "submissions/d1crashouts_1",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-24T03:18:48Z",
+ "evaluated": "2026-12-25",
+ "design": "Lean hybrid: 2x80 recurrent SNN + one 20-wide filter bank (KS2, low power)",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7693689235473996,
+ "p_avg_uW_mean": 4.1897879558897415,
+ "cells": 147833,
+ "cell_area_um2": 1628810,
+ "die_area_um2": 5848320,
+ "utilisation_pct": 20,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "regenerated_copy_evaluated": false,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8243220088550066,
+   "p_avg_uW": 4.857487590576799,
+   "e_bin_nJ": 19.429950362307196
+  },
+  "indy_20160630_01": {
+   "r2": 0.6915578600497481,
+   "p_avg_uW": 3.8702727765037386,
+   "e_bin_nJ": 15.481091106014954
+  },
+  "indy_20170131_02": {
+   "r2": 0.7922269017374441,
+   "p_avg_uW": 3.841603500588688,
+   "e_bin_nJ": 15.366414002354754
+  }
+ },
+ "challenge_commit": "v1.0-52-g03e5818"
+}

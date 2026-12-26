@@ -165,7 +165,7 @@
   "id": "d1crashouts_1",
   "team": "D1 crashouts",
   "received": "2026-12-24T03:18:48Z",
-  "status": "in review",
+  "status": "evaluated",
   "design": "Lean hybrid: 2x80 recurrent SNN + one 20-wide filter bank (KS2, low power)",
   "repository": "https://github.com/phoenix1803/neat-d1-decoder",
   "commit": "2aadcf2a47f120cf6fc0c1f923cdea2c57f2d575"
