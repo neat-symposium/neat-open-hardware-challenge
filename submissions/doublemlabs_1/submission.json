@@ -1,0 +1,61 @@
+{
+ "team": "doublemlabs",
+ "members": [
+  "Marlon Moenius"
+ ],
+ "design": "Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks",
+ "category": "one netlist: hardwired weights + flip-flops, no SRAM",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/neat_fb.v",
+  "rtl/neat_snn.v",
+  "rtl/neat_neuron.v",
+  "rtl/neat_hold.v",
+  "rtl/neat_clkgate.v"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 20,
+ "pipeline": {
+  "train": "pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "A rework of KS^2's two-bank hybrid (commit 9081812, Apache-2.0). A filter bank does a step only when it has counted enough input events, about once in four bins; the threshold is loaded per session, and a 97th input with trained weights fires once per bin. The slow filters take turns between steps. Two spiking networks of 80 neurons with 75 % of the weights trained to zero. The pipeline takes about three hours on one CPU thread. README.md has the details and the credits.",
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     3.0644543e-05,
+     4.837288e-05
+    ],
+    "y": [
+     2.6052107e-05,
+     -6.0914812e-05
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     6.7284168e-05,
+     -8.3986736e-05
+    ],
+    "y": [
+     5.5717324e-05,
+     -0.000105188581
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     4.3199069e-05,
+     -0.000272849154
+    ],
+    "y": [
+     2.3850331e-05,
+     0.000509675285
+    ]
+   }
+  }
+ }
+}

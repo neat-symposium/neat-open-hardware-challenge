@@ -1,0 +1,49 @@
+{
+ "id": "doublemlabs_1",
+ "team": "doublemlabs",
+ "members": [
+  "Marlon Moenius"
+ ],
+ "repository": "https://github.com/doubleMcyber/neat-doublemlabs",
+ "commit": "ee552fb5721d1dd01e35e52d3641534a577b9200",
+ "folder": "submissions/doublemlabs_1",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-23T20:03:03Z",
+ "evaluated": "2026-12-25",
+ "design": "Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7766142378834261,
+ "p_avg_uW_mean": 4.058132764702343,
+ "cells": 220187,
+ "cell_area_um2": 2488920,
+ "die_area_um2": 8828420,
+ "utilisation_pct": 20,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "regenerated_copy_evaluated": false,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8325616298433582,
+   "p_avg_uW": 4.675992012691398,
+   "e_bin_nJ": 18.703968050765596
+  },
+  "indy_20160630_01": {
+   "r2": 0.698623678590233,
+   "p_avg_uW": 3.7779233099016265,
+   "e_bin_nJ": 15.111693239606508
+  },
+  "indy_20170131_02": {
+   "r2": 0.798657405216687,
+   "p_avg_uW": 3.7204829715140035,
+   "e_bin_nJ": 14.881931886056014
+  }
+ },
+ "challenge_commit": "v1.0-52-g03e5818"
+}
