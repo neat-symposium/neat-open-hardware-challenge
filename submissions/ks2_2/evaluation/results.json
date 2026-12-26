@@ -1,0 +1,250 @@
+{
+ "team": "KS^2",
+ "design": "Two-bank hybrid, hold-safe clock gating: 3x80 SNN + two 20-wide filter banks",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7755903960524466,
+ "p_avg_uW_mean": 7.476459084999935,
+ "power_cap_uW": 10.0,
+ "eligible": true,
+ "problems": [],
+ "harden": {
+  "cells": 262971,
+  "cell_area_um2": 2910750,
+  "die_area_um2": 10344500,
+  "utilisation_pct": 20,
+  "hold_margin_ns": 0.3,
+  "setup_ws_ns": 117.21078863047296,
+  "hold_ws_ns": 0.2974664958799167,
+  "setup_ws_all_corners_ns": 114.3914151336059,
+  "setup_worst_corner": "max_ss_100C_1v60",
+  "hold_ws_all_corners_ns": 0.06623768387930587,
+  "hold_worst_corner": "max_ff_n40C_1v95",
+  "pass": true,
+  "reasons": [],
+  "attempts": [
+   {
+    "run": "u20",
+    "utilisation_pct": 20,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": false,
+    "status": "failed",
+    "minutes": 40,
+    "reason": "a clock gate lost its clock in clock-tree synthesis (OpenROAD #9816)"
+   },
+   {
+    "run": "u20_firm",
+    "utilisation_pct": 20,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": true,
+    "status": "accepted",
+    "minutes": 213,
+    "reason": ""
+   }
+  ]
+ },
+ "slew_violations": {
+  "corners": {
+   "max_ff_n40C_1v95": {
+    "pins": 5916,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "max_ss_100C_1v60": {
+    "pins": 82038,
+    "clock_pins": 8,
+    "macro_pins": 0
+   },
+   "max_tt_025C_1v80": {
+    "pins": 15436,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "min_ff_n40C_1v95": {
+    "pins": 1533,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "min_ss_100C_1v60": {
+    "pins": 55719,
+    "clock_pins": 1,
+    "macro_pins": 0
+   },
+   "min_tt_025C_1v80": {
+    "pins": 9039,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "nom_ff_n40C_1v95": {
+    "pins": 3960,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "nom_ss_100C_1v60": {
+    "pins": 69234,
+    "clock_pins": 1,
+    "macro_pins": 0
+   },
+   "nom_tt_025C_1v80": {
+    "pins": 11329,
+    "clock_pins": 0,
+    "macro_pins": 0
+   }
+  },
+  "clock_pins": 8,
+  "macro_pins": 0,
+  "worst": [
+   {
+    "pin": "clk",
+    "cell": "port",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 1.165053,
+    "limit_ns": 0.75,
+    "slack_ns": -0.415053,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_176705_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_4",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.797298,
+    "limit_ns": 0.75,
+    "slack_ns": -0.047298,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_176708_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.793836,
+    "limit_ns": 0.75,
+    "slack_ns": -0.043836,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_181917_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_2",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.792607,
+    "limit_ns": 0.75,
+    "slack_ns": -0.042607,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_181921_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.792181,
+    "limit_ns": 0.75,
+    "slack_ns": -0.042181,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_181914_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.79192,
+    "limit_ns": 0.75,
+    "slack_ns": -0.04192,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_176704_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.791891,
+    "limit_ns": 0.75,
+    "slack_ns": -0.041891,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "u_fb_b.u_icg_p3/CLK",
+    "cell": "sky130_fd_sc_hd__dlclkp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.755781,
+    "limit_ns": 0.75,
+    "slack_ns": -0.005781,
+    "clock": true,
+    "macro": false
+   }
+  ]
+ },
+ "lint_flags": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8282651684196847,
+   "r2_x": 0.8342804659391482,
+   "r2_y": 0.8222498709002212,
+   "test_bins": 132745,
+   "test_block_bins": 132745,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.002788261423104621,
+   "zero_image_r2": -0.0020192315496957436,
+   "block_cycles_per_bin": 56.909789445930166,
+   "block_active_ns_mean": 11382,
+   "p_avg_uW": 8.643129942688002,
+   "p_leak_uW": 1.1846029999999999,
+   "e_bin_nJ": 34.57251977075202,
+   "cycles_per_bin": 59.872,
+   "active_ns_mean": 11974,
+   "latency_ns_max": 17200.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20160630_01": {
+   "r2": 0.6983707028963446,
+   "r2_x": 0.6104973513558318,
+   "r2_y": 0.7862440544368575,
+   "test_bins": 107444,
+   "test_block_bins": 107444,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0026747458649776235,
+   "zero_image_r2": -0.00018188912852779016,
+   "block_cycles_per_bin": 46.27221622426566,
+   "block_active_ns_mean": 9254,
+   "p_avg_uW": 6.8955579916849965,
+   "p_leak_uW": 1.184013,
+   "e_bin_nJ": 27.58223196673999,
+   "cycles_per_bin": 48.015,
+   "active_ns_mean": 9603,
+   "latency_ns_max": 15400.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20170131_02": {
+   "r2": 0.8001353168413107,
+   "r2_x": 0.8074780960703707,
+   "r2_y": 0.7927925376122507,
+   "test_bins": 52116,
+   "test_block_bins": 52116,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.00031545136540145347,
+   "zero_image_r2": -0.00024609398317498865,
+   "block_cycles_per_bin": 46.089972369329956,
+   "block_active_ns_mean": 9218,
+   "p_avg_uW": 6.890689320626807,
+   "p_leak_uW": 1.18694,
+   "e_bin_nJ": 27.562757282507228,
+   "cycles_per_bin": 47.5892,
+   "active_ns_mean": 9518,
+   "latency_ns_max": 15800.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  }
+ },
+ "large_or_binary_files": []
+}

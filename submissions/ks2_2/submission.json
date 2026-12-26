@@ -1,0 +1,58 @@
+{
+ "team": "KS^2",
+ "design": "Two-bank hybrid, hold-safe clock gating: 3x80 SNN + two 20-wide filter banks",
+ "category": "one netlist: hardwired weights + flip-flops, no SRAM",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/neat_fb.v",
+  "rtl/neat_snn.v",
+  "rtl/neat_neuron.v",
+  "rtl/neat_hold.v",
+  "rtl/neat_clkgate.v"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 20,
+ "pipeline": {
+  "train": "pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "Built on Hyper Grey's Three-bank directional readout (fe948f3, Apache-2.0). Changes: filter-bank configuration rows clocked by one gate per lane quad under the kept two-level write gating, so that the circuit passes hold in the official flow (the original fails at the fast corner); a hidden spike-rate penalty in the SNN training (0.005 above 2 spikes per bin per member); the projection width as a parameter (20). README.md has the details and our measurements (0.7756 at 7.47 µW).",
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     3.9672788e-05,
+     3.9364386e-05
+    ],
+    "y": [
+     2.3835008e-05,
+     -2.0461078e-05
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     7.7846584e-05,
+     -2.5366901e-05
+    ],
+    "y": [
+     4.0638485e-05,
+     -0.000101400236
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     4.212848e-05,
+     -0.000232717343
+    ],
+    "y": [
+     2.0868781e-05,
+     0.000296913785
+    ]
+   }
+  }
+ }
+}

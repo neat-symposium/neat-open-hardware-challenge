@@ -1,0 +1,47 @@
+{
+ "id": "ks2_2",
+ "team": "KS^2",
+ "members": [],
+ "repository": "https://github.com/Krithik4/neat-ks2-decoder",
+ "commit": "908181237387f12cda8ac7121573dd46411a39a4",
+ "folder": "submissions/ks2_2",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-21T16:45:52Z",
+ "evaluated": "2026-12-25",
+ "design": "Two-bank hybrid, hold-safe clock gating: 3x80 SNN + two 20-wide filter banks",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7755903960524466,
+ "p_avg_uW_mean": 7.476459084999935,
+ "cells": 262971,
+ "cell_area_um2": 2910750,
+ "die_area_um2": 10344500,
+ "utilisation_pct": 20,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "regenerated_copy_evaluated": false,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8282651684196847,
+   "p_avg_uW": 8.643129942688002,
+   "e_bin_nJ": 34.57251977075202
+  },
+  "indy_20160630_01": {
+   "r2": 0.6983707028963446,
+   "p_avg_uW": 6.8955579916849965,
+   "e_bin_nJ": 27.58223196673999
+  },
+  "indy_20170131_02": {
+   "r2": 0.8001353168413107,
+   "p_avg_uW": 6.890689320626807,
+   "e_bin_nJ": 27.562757282507228
+  }
+ },
+ "challenge_commit": "v1.0-52-g03e5818"
+}
