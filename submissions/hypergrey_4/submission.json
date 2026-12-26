@@ -1,0 +1,58 @@
+{
+ "team": "Hyper Grey",
+ "design": "HYPER GREYY",
+ "category": "one netlist: hardwired weights + flip-flops, no SRAM",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/neat_fb.v",
+  "rtl/neat_snn.v",
+  "rtl/neat_neuron.v",
+  "rtl/neat_hold.v",
+  "rtl/neat_clkgate.v"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 20,
+ "pipeline": {
+  "train": "pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "Two compact time-shared filters and three sparse spiking groups use a joint output fitted with recording-length regularization and direction weighting. One shared circuit serves all recordings. Hold-delay cells protect the second filter bank's selected projection and readout weights.",
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     3.6283382e-05,
+     2.3428819e-05
+    ],
+    "y": [
+     2.0696231e-05,
+     -0.000108574901
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     5.3687181e-05,
+     -3.2229801e-05
+    ],
+    "y": [
+     3.7840904e-05,
+     -7.5074085e-05
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     3.0549069e-05,
+     -0.000286642402
+    ],
+    "y": [
+     1.8484466e-05,
+     0.000209983586
+    ]
+   }
+  }
+ }
+}
