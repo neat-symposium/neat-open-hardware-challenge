@@ -183,7 +183,7 @@
   "id": "sendaispikes_1",
   "team": "SendaiSpikes",
   "received": "2026-12-26T14:58:10Z",
-  "status": "waiting",
+  "status": "in evaluation",
   "design": "sparse recurrent SNN 96-240-2, energy-priced spikes, one clock per group",
   "repository": "https://github.com/dengzhe-hou/neat-energy-priced-snn",
   "commit": "77282632dd740f73eec12f42fcfaae0c9aafce23"
