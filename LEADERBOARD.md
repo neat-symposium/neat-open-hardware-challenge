@@ -2,7 +2,7 @@
 
 Prizes are being awarded for new records.
 
-**Current record: 0.7766 at 4.06 µW (doublemlabs).** The next record needs a score of 0.787 or more, or at least the record's score at 3.65 µW or less. The comparison uses the unrounded numbers.
+**Current record: 0.7766 at 4.06 µW (doublemlabs).** The next record needs a score of 0.7867 or more, or at least the record's score at 3.65 µW or less. The comparison uses the unrounded numbers.
 
 ## Records
 

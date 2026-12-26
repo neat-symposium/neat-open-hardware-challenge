@@ -26,7 +26,7 @@ none):
     the record's (power record);
   * every other eligible entry goes to the other eligible entries, ordered by score.
 The comparisons use the unrounded numbers of the entries as the decimals they print as, so that 0.726 + 0.01 is 0.736.
-The thresholds of the next record are rounded so that meeting the printed number suffices: the score up to three
+The thresholds of the next record are rounded so that meeting the printed number suffices: the score up to four
 decimals, the power down to two. A record is provisional while a submission received before it is waiting, in
 evaluation or in review: an earlier submission evaluated later can take its place. The baselines carry a date only
 and are never provisional. Prizes are decided by the organising committee and are not part of the page.
@@ -99,7 +99,7 @@ def classify(entries, received):
 def next_record(record):
     """The current record and the thresholds of the next one, as the paragraph of the page."""
     record_score, record_power = exact(record["score_r2_mean"]), exact(record["p_avg_uW_mean"])
-    score = (record_score + exact(MARGIN)).quantize(Decimal("0.001"), rounding=ROUND_CEILING)
+    score = (record_score + exact(MARGIN)).quantize(Decimal("0.0001"), rounding=ROUND_CEILING)
     power = (exact(POWER_RATIO) * record_power).quantize(Decimal("0.01"), rounding=ROUND_FLOOR)
     state = ", provisional" if record["provisional"] else ""
     lines = [f"**Current record: {record['score_r2_mean']:.4f} at {record['p_avg_uW_mean']:.2f} µW "
