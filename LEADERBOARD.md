@@ -1,6 +1,8 @@
 # Leaderboard
 
-Prizes are being awarded for new records.
+One more prize can be awarded: it goes to the next record that becomes final. After that, we award prizes again
+only if we find another sponsor. Records still count, and record holders are still invited to present at the next
+NEAT symposium.
 
 **Current record: 0.7766 at 4.06 µW (doublemlabs).** The next record needs a score of 0.7867 or more, or at least the record's score at 3.65 µW or less. The comparison uses the unrounded numbers.
 
