@@ -192,7 +192,7 @@
   "id": "nahata_1",
   "team": "Nahata, UC San Diego",
   "received": "2026-12-26T11:12:28Z",
-  "status": "waiting",
+  "status": "in evaluation",
   "design": "Sparse SNN + event-paced filter bank + two gate-free recurrent networks",
   "repository": "https://github.com/nahatav/neat-memory-decoder",
   "commit": "02d9395bb24a683d9e471bf83247420a2b8280c9"
