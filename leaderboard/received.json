@@ -178,5 +178,14 @@
   "design": "Sparse QAT hybrid SNN and dual PoT filter bank",
   "repository": "https://github.com/rathmango/neat-decoder-v1",
   "commit": "d202aae59fc8c0f41cf973616f905b7332cd2084"
+ },
+ {
+  "id": "sendaispikes_1",
+  "team": "SendaiSpikes",
+  "received": "2026-12-26T14:58:10Z",
+  "status": "waiting",
+  "design": "sparse recurrent SNN 96-240-2, energy-priced spikes, one clock per group",
+  "repository": "https://github.com/dengzhe-hou/neat-energy-priced-snn",
+  "commit": "77282632dd740f73eec12f42fcfaae0c9aafce23"
  }
 ]
