@@ -53,7 +53,7 @@ An entry that is not eligible is stored in `submissions/` too, but not listed in
 - our retraining ran to its end;
 - the simulation of the Verilog gave an output for every bin of the three test blocks;
 - the synthesis view gave the same outputs, at the same times, on every bin of the three test blocks;
-- every result of that run came in time, and no simulation ran into its time limit
+- every result of that run came in time, and the evaluation ended within its time limit of 18 days
   ([RULES.md](../RULES.md), section 8);
 - the R² of the empty-stream check is at most 0.1. A negative R² is accepted: it only means a noisy output. The R²
   with an image of zeros is shown for the committee and decides nothing; a design without an image has no such run;
@@ -131,6 +131,7 @@ The report also lists every file over 1 MB and every binary file in `pipeline/` 
 | `regenerate.sh <submission> <work dir>` | runs the pipeline again on `data/sandbox/` and compares the result with the submitted files → `regenerate.json` |
 | `evaluate.sh <submission> <out dir>` | the whole evaluation of one submission; `--skip-flow` leaves out place and route and the power, `--sessions "..."` limits the sessions |
 | `report.py <out dir>` | writes `results.json` and `report.md` from the results |
+| `deadline.sh <deadline file>` | keeps the end of the 18 days of an evaluation; a pause of the machine moves it later ([RULES.md](../RULES.md), section 8) |
 | `sandbox.py -- command` | runs one command in the sandbox |
 | `lint_constants.py <submission.json>` | the list for the committee (above) |
 | `zero_image.py <image> <out>` | the image of zeros for the zero-image run, which the committee looks at |

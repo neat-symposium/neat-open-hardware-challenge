@@ -78,7 +78,9 @@ and on the pins of memory blocks (`tools/slew_violations.py`).
 - global routing and the repair after it take more than 8 hours;
 - the detailed router still has more than 500 000 violations after 3 iterations, 20 000 after 6 or 3 000 after 10;
 - no router iteration ends for 12 hours;
-- the run takes more than 36 hours in all.
+- the run takes more than 36 hours in all;
+- the 18 days of the evaluation are over (`NEAT_DEADLINE_FILE`, kept by `evaluate/deadline.sh`); then no further
+  attempt starts.
 
 A run that ends by a crash of a tool is repeated once (run `<tag>_retry`), and the report records the crash. At home
 you can change the limits for experiments (`WATCHDOG_GRT_H`, `WATCHDOG_IDLE_H`, `WATCHDOG_MAX_H`, `CELL_CAP`); the

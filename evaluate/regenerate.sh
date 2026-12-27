@@ -36,6 +36,9 @@ WORK="$(cd "$WORK" && pwd)"
 COPY="$WORK/submission"
 SANDBOX="$NEAT_ROOT/data/sandbox"
 DEADLINE=$(( $(date +%s) + 48 * 3600 ))                  # one limit for the whole regeneration
+if [[ -s "${NEAT_DEADLINE_FILE:-}" ]] && (( $(< "$NEAT_DEADLINE_FILE") < DEADLINE )); then   # within the 18 days
+  DEADLINE=$(< "$NEAT_DEADLINE_FILE")
+fi
 [[ -d "$SANDBOX" ]] || { echo "no sandbox data in $SANDBOX (run data/make_all.sh)"; exit 2; }
 "$NEAT_PYTHON" "$E/subm.py" --check "$SUB" --sessions "$SESSIONS" > /dev/null
 CMDS="$("$NEAT_PYTHON" "$E/subm.py" --pipeline "$SUB/submission.json")"

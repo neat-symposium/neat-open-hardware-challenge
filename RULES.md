@@ -1,4 +1,4 @@
-# NEAT Open Hardware Challenge: the rules (version 1.3)
+# NEAT Open Hardware Challenge: the rules (version 1.4)
 
 An open challenge without a deadline: design the most accurate circuit that decodes the velocity of a finger from
 brain spikes, in real time, on at most 10 µW, on an open 130 nm process. Anyone may take part, alone or in a team,
@@ -35,7 +35,7 @@ We evaluate every submission with the scripts of this repository. They are the s
    ourselves and remove entries that deceive.
 9. **Who decides.** A committee of three organisers of the NEAT symposium (section 4). A member takes no part in
    decisions on entries of their own group.
-10. **Changes.** These are the rules of version 1.3. We announce changes in the Discussions of the repository and list
+10. **Changes.** These are the rules of version 1.4. We announce changes in the Discussions of the repository and list
     them at the end of this file.
 
 The sections below give the details. Two technical documents belong to the rules: [flow/README.md](flow/README.md)
@@ -99,7 +99,7 @@ The details:
 * **Size.** At most 300 000 standard cells in the accepted layout, and at most four SRAM22 blocks (section 7). Tap
   and fill cells are not counted: their number follows the area, not the design. The area itself is free. It costs
   only through leakage and wire length. A larger design takes longer to evaluate. Near the limit the simulations
-  take days, which we accept, up to the time limits of section 8.
+  take days, which we accept, up to the time limit of section 8.
 
 ## 3. Records and prizes
 
@@ -358,11 +358,11 @@ home ([evaluate/README.md](evaluate/README.md)).
    before we publish it: until then, the submission is "in review" in the queue. After the review, an eligible entry
    is added to the tables of the leaderboard.
 
-A simulation that does not end is stopped, and the entry is then not eligible. The limits are 1 hour plus 2 seconds
-per bin for the simulation of the Verilog and of the synthesis view, 1 hour plus 60 seconds per bin for the routed
-circuit, and 12 hours for a compilation. The limits of the simulations count processor time, so a pause of our
-machine does not count against them. As a safeguard, a simulation is also stopped after four times its limit in
-clock time. The baseline stays far below these limits.
+The whole evaluation of an entry may take at most 18 days on our machine. We count processor time, so a pause of our
+machine does not count. A step that is still running at the end of the 18 days is stopped, and the entry is then not
+eligible. Within these 18 days, the retraining may take at most 48 hours and a compilation at most 12 hours. This is
+not a hard limit: the organisers may let an evaluation run longer when it makes good progress and is not stuck. The
+evaluation of the baseline takes less than a day.
 
 We start the evaluations in the order in which the submissions arrive, sometimes more than one at a time. We aim to
 finish each within two weeks of its e-mail ([FAQ.md](FAQ.md#the-evaluation)).
@@ -407,3 +407,4 @@ force when it arrived. An error in the flow or in the scripts is corrected for e
 | 1.1 | 4 December 2026 | the settings of a network and of its training may also be chosen by the test score (sections 1 and 5); the leaderboard shows the queue, with the design of each submission and a link to its commit, and an evaluated entry is published after our review (sections 3, 6 and 8); `submission.json` is published whole, with `contact` (section 6); the note `EVALUATION.md` describes each design in brief (section 8) |
 | 1.2 | 5 December 2026 | an e-mail without a commit hash: we take the newest commit pushed before it; we also keep the pictures that a `README.md` shows (section 6) |
 | 1.3 | 26 December 2026 | the time limits of the simulations count processor time, so that a pause of our machine does not count (section 8) |
+| 1.4 | 27 December 2026 | one time limit for the whole evaluation, 18 days of processor time on our machine, in place of the time limits of the simulations; the organisers may let an evaluation that makes good progress run longer (section 8) |

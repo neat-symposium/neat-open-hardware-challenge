@@ -107,6 +107,17 @@ print(shlex.quote(json.load(open(sys.argv[1])).get("design", "")))' "$FILES/subm
 fi
 ORGANISERS="$("$NEAT_PYTHON" "$E/received.py" get "$ID" organisers)"        # true: an entry of the organisers
 
+mkdir -p "$WORK/eval"                    # the 18 days of the evaluation start now (RULES.md, section 8)
+[[ -s "$WORK/eval/deadline" ]] || echo "$(( $(date +%s) + 18 * 86400 ))" > "$WORK/eval/deadline"
+export NEAT_DEADLINE_FILE="$WORK/eval/deadline"
+"$E/deadline.sh" "$NEAT_DEADLINE_FILE" &       # a pause does not count
+DEADLINE_PID=$!
+stop_deadline() {  # only that process: its number may belong to another one when it ended early
+  [[ "$(tr '\0' ' ' < "/proc/$DEADLINE_PID/cmdline" 2> /dev/null)" == *deadline.sh* ]] &&
+    { kill "$DEADLINE_PID" 2> /dev/null || true; }
+  true
+}
+trap stop_deadline EXIT
 echo "== our retraining on the sandbox data (log: $WORK/regenerate.log)"
 "$E/regenerate.sh" "$FILES" "$WORK/regen" > "$WORK/regenerate.log" 2>&1 || echo "   regeneration failed"
 tail -n 5 "$WORK/regenerate.log" | sed 's/^/   /'

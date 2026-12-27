@@ -12,18 +12,18 @@ file in pipeline/ and in rtl/ outside rtl/gen/ of the submission: trained parame
 pipeline's copy (RULES.md, section 8). Neither decides anything.
 
 The score is the mean R² over the sessions. A submission is eligible when every check passed and every result is present
-(a missing result counts as a failed check): one netlist; no failed regeneration; an RTL output for every bin of the
-whole test blocks; real time met over the whole test blocks, decided on the output file of the synthesis view
-(flow/tools/rt_stats.py), which gives the RTL outputs, latencies and output times on every bin; an empty-stream R² at
-most 0.1 over 5000 bins (a design that decodes without input shows a positive R²; an output that is only noisy gives a
-negative one); the netlist placed and routed with setup and hold met at all nine corners, no routing violation and
-within the limits of cells and memory blocks; per session a power measurement with every delay annotated, real time
-met on the routed circuit and its outputs equal to the RTL outputs; a mean average power within the limit (RULES.md,
-sections 2 and 8). The clock cycles and active time per bin of the whole test block are reported next to those of the
-power window (RULES.md, section 2: the same circuit at all times); they decide nothing. Nor does the zero-image R², over
-5000 bins with every word of the image 0: it is reported for the committee, which checks that an image does not only
-choose between fixed parts made for each session (RULES.md, section 6). A design without an image has no zero-image
-run.
+(a missing result counts as a failed check): the evaluation ended within its 18 days; one netlist; no failed
+regeneration; an RTL output for every bin of the whole test blocks; real time met over the whole test blocks, decided on
+the output file of the synthesis view (flow/tools/rt_stats.py), which gives the RTL outputs, latencies and output times
+on every bin; an empty-stream R² at most 0.1 over 5000 bins (a design that decodes without input shows a positive R²; an
+output that is only noisy gives a negative one); the netlist placed and routed with setup and hold met at all nine
+corners, no routing violation and within the limits of cells and memory blocks; per session a power measurement with
+every delay annotated, real time met on the routed circuit and its outputs equal to the RTL outputs; a mean average
+power within the limit (RULES.md, sections 2 and 8). The clock cycles and active time per bin of the whole test block
+are reported next to those of the power window (RULES.md, section 2: the same circuit at all times); they decide
+nothing. Nor does the zero-image R², over 5000 bins with every word of the image 0: it is reported for the committee,
+which checks that an image does not only choose between fixed parts made for each session (RULES.md, section 6). A
+design without an image has no zero-image run.
 """
 import argparse
 import codecs
@@ -131,6 +131,10 @@ def main():
     files = large_or_binary(a.submission) if a.submission else None
 
     problems = []
+    stopped = sorted(str(log.parent.relative_to(out)) for log in out.glob("**/sim.log")
+                     if "time limit of the evaluation" in log.read_text(errors="replace"))
+    if stopped:                                                    # RULES.md, section 8: 18 days for the evaluation
+        problems.append("the evaluation reached its time limit of 18 days; stopped: " + ", ".join(stopped))
     if not (identity and identity.get("identical")):
         problems.append("the generated files differ between the sessions (not one netlist)")
     if regeneration:

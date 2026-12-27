@@ -36,6 +36,9 @@ for H in "$GRT_H" "$IDLE_H" "$MAX_H"; do
 done
 seconds() { awk -v h="$1" 'BEGIN { printf "%d", h * 3600 }'; }      # <hours>: whole seconds
 GRT_LIMIT_S=$(seconds "$GRT_H") IDLE_LIMIT_S=$(seconds "$IDLE_H") MAX_LIMIT_S=$(seconds "$MAX_H")
+deadline() {       # the end of the 18 days of the evaluation, as evaluate/deadline.sh keeps it; 0 when there is none
+  if [[ -s "${NEAT_DEADLINE_FILE:-}" ]]; then cat "$NEAT_DEADLINE_FILE"; else echo 0; fi
+}
 mkdir -p "$WORK/logs"
 WORK="$(cd "$WORK" && pwd)"
 SUBM="$("$NEAT_PYTHON" "$F/../evaluate/subm.py" "$SUB/submission.json" "$SESSION")"
@@ -176,6 +179,8 @@ watchdog() {       # <run dir>: stop the active run when clock-tree synthesis le
       last_change=$now
     fi
     (( now - start > MAX_LIMIT_S )) && reason="longer than $MAX_H h"
+    local end; end=$(deadline)
+    (( end == 0 || now < end )) || reason="the time limit of the evaluation was reached"
     if [[ -n "$reason" ]]; then stop_group "$ACTIVE"; echo "$reason"; return; fi
   done
 }
@@ -331,6 +336,10 @@ for U in $UTILS; do
   for HM in $HOLD_MARGINS; do
     RETRY=0
     while true; do
+      END=$(deadline)
+      if (( END > 0 && $(date +%s) >= END )); then
+        echo "   the time limit of the evaluation was reached: no further attempt"; STATUS=2; break 3
+      fi
       STATUS=0; attempt "$U" "$HM" "$FIRM" "$RETRY" || STATUS=$?
       if [[ $STATUS -eq 3 ]]; then FIRM=1; RETRY=0; continue; fi    # again, with the clock gates fixed before CTS
       if [[ $STATUS -eq 4 && $RETRY -eq 0 ]]; then                   # a crash: the same attempt once more

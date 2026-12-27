@@ -25,7 +25,9 @@
 # Results already in <out dir> are reused, so an interrupted evaluation resumes where it stopped: the accuracy, the
 # accepted layout, and a power measurement whose inputs (netlist, SDF, SPEF, stream, image) are unchanged. A
 # fingerprint of submission.json, rtl/ and the scripts of tb/, flow/ and evaluate/ prevents reusing the results of
-# another version of the submission or of the challenge.
+# another version of the submission or of the challenge. The whole evaluation may take 18 days of processor time
+# (<out dir>/deadline, kept by evaluate/deadline.sh); a step still running then is stopped, and the entry is then not
+# eligible.
 set -euo pipefail
 usage() {          # <exit status>
   cat << 'EOF'
@@ -58,6 +60,20 @@ while [[ $# -gt 0 ]]; do
 done
 mkdir -p "$OUT"
 OUT="$(cd "$OUT" && pwd)"
+# RULES.md, section 8: 18 days of processor time for the whole evaluation; a resumed evaluation keeps its start, and a
+# pause does not count (evaluate/deadline.sh; evaluate/submit.sh runs it already when it started this script)
+if ! [[ -n "${NEAT_DEADLINE_FILE:-}" && "$NEAT_DEADLINE_FILE" -ef "$OUT/deadline" ]]; then
+  [[ -s "$OUT/deadline" ]] || echo "$(( $(date +%s) + 18 * 86400 ))" > "$OUT/deadline"
+  export NEAT_DEADLINE_FILE="$OUT/deadline"
+  "$E/deadline.sh" "$NEAT_DEADLINE_FILE" &
+  DEADLINE_PID=$!
+  stop_deadline() {  # only that process: its number may belong to another one when it ended early
+    [[ "$(tr '\0' ' ' < "/proc/$DEADLINE_PID/cmdline" 2> /dev/null)" == *deadline.sh* ]] &&
+      { kill "$DEADLINE_PID" 2> /dev/null || true; }
+    true
+  }
+  trap stop_deadline EXIT
+fi
 DATA="$NEAT_ROOT/data"
 FIRST="${SESSIONS%% *}"
 "$NEAT_PYTHON" "$E/subm.py" --check "$SUB" --sessions "$SESSIONS"

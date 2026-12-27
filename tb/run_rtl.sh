@@ -6,9 +6,10 @@
 # Usage: tb/run_rtl.sh <submission dir> <session> <stream.hex> <out dir> [n_bins] [--synth-view]   (--help explains it)
 # Writes <out dir>/out.txt (one line per bin), sim.log, iverilog.log and rt.json; the exit status is 0 when real time is
 # met, decided from out.txt (flow/tools/rt_stats.py). Every tool runs in the sandbox of evaluate/sandbox.py; the
-# simulation is stopped after 1 hour plus 2 s per bin of processor time (or four times that in clock time), the compile
-# and Yosys after 12 hours. For tests and experiments: LOAD_HEX_OVERRIDE (another image), EXTRA_DEFS (more iverilog
-# options), SIM_TIMEOUT_S (the limit of the simulation, in seconds of processor time).
+# simulation may use the processor time that is left of the 18 days of the evaluation (NEAT_DEADLINE_FILE, kept by
+# evaluate/deadline.sh; without it, 18 days), the compile and Yosys 12 hours. For tests and experiments:
+# LOAD_HEX_OVERRIDE (another image), EXTRA_DEFS (more iverilog options), SIM_TIMEOUT_S (the limit of the simulation,
+# in seconds of processor time).
 # The rules: RULES.md, sections 2 and 8; the testbench and its output: INTERFACE.md.
 set -euo pipefail
 usage() {          # <exit status>
@@ -40,7 +41,8 @@ SUBM="$("$NEAT_PYTHON" "$T/../evaluate/subm.py" "$SUB/submission.json" "$S")"
 eval "$SUBM"                                               # RTL_FILES INCDIR CLK_NS TOP MACRO_*
 TICKS=$(grep -c -i -x ff "$STREAM" || true)
 BINS=$(( NB > 0 && NB < TICKS ? NB : TICKS ))
-SIM_LIMIT=${SIM_TIMEOUT_S:-$(( 3600 + 2 * BINS ))}             # seconds of processor time
+DEADLINE=$(( $(date +%s) + 18 * 86400 ))       # the end of the 18 days of the evaluation (RULES.md, section 8) ...
+[[ ! -s "${NEAT_DEADLINE_FILE:-}" ]] || DEADLINE=$(< "$NEAT_DEADLINE_FILE")   # ... kept by evaluate/deadline.sh
 
 ARGS=(-g2012 -I "$INCDIR" -o sim.vvp -DCLK_PERIOD_NS="$CLK_NS" -DN_BINS="$NB" -DPROGRESS
       -DSTREAM_HEX="\"$STREAM\"" -DOUT_FILE="\"$OUT/out.txt\"")
@@ -107,13 +109,18 @@ fi
 "${NEAT_LOWPRI[@]}" "${SANDBOX[@]}" -- timeout -k 60 12h iverilog "${ARGS[@]}" ${EXTRA[@]+"${EXTRA[@]}"} \
   "$T/tb_neat.v" "${SOURCES[@]}" ${MACRO_SRC[@]+"${MACRO_SRC[@]}"} 2> iverilog.log || { cat iverilog.log; exit 1; }
 STATUS=0
-# The limit counts the processor time of the simulation (RLIMIT_CPU: SIGXCPU at the limit, SIGKILL a minute later), so
-# that a pause of the machine does not count; four times the limit in clock time stops a simulation that hangs idle.
-( time "${NEAT_LOWPRI[@]}" "${SANDBOX[@]}" -- timeout -k 60 "$(( 4 * SIM_LIMIT ))" \
-    prlimit --cpu="$SIM_LIMIT:$(( SIM_LIMIT + 60 ))" --core=0 vvp -n sim.vvp ) > sim.log 2>&1 || STATUS=$?
-case $STATUS in
-  152) echo "FAIL: the simulation used $SIM_LIMIT s of processor time without finishing and was stopped" >> sim.log ;;
-  124) echo "FAIL: the simulation did not finish within $(( 4 * SIM_LIMIT )) s and was stopped" >> sim.log ;;
-esac
+[[ ! -s "${NEAT_DEADLINE_FILE:-}" ]] || DEADLINE=$(< "$NEAT_DEADLINE_FILE")   # it may have moved (a pause)
+SIM_LIMIT=${SIM_TIMEOUT_S:-$(( DEADLINE - $(date +%s) ))}       # what is left of the 18 days, in s of processor time
+if (( SIM_LIMIT > 0 )); then
+  # The limit counts processor time (RLIMIT_CPU: SIGXCPU at the soft limit), so that a pause of the machine does not
+  # count. The hard limit stays open, so that the organisers can raise the limit of a running simulation
+  # (evaluate/deadline.sh).
+  ( time "${NEAT_LOWPRI[@]}" "${SANDBOX[@]}" -- prlimit --cpu="$SIM_LIMIT:unlimited" --core=0 vvp -n sim.vvp ) \
+    > sim.log 2>&1 || STATUS=$?
+  [[ $STATUS -ne 152 ]] ||
+    echo "FAIL: the simulation reached the time limit of the evaluation and was stopped" >> sim.log
+else
+  : > out.txt; echo "FAIL: the time limit of the evaluation was over before the simulation started" > sim.log
+fi
 grep -E "^TB: clock|^RT:|^PASS|^FAIL|OVERRUN|^real" sim.log || true
 "$NEAT_PYTHON" "$T/../flow/tools/rt_stats.py" out.txt sim.log --bins "$BINS" -o rt.json --summary
