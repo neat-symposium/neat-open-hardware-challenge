@@ -1,0 +1,49 @@
+{
+ "id": "jiachenli_1",
+ "team": "Jiachen Li, UT Austin",
+ "members": [
+  "Jiachen Li"
+ ],
+ "repository": "https://github.com/utjiachenli2001/neat-spike-decoder",
+ "commit": "6389f0f3ec9f29412f213f8d89c89f359803c311",
+ "folder": "submissions/jiachenli_1",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-27T09:13:00Z",
+ "evaluated": "2026-12-27",
+ "design": "filter-bank network with 4-bit float weights, fixed layers used once per bin",
+ "clock_period_ns": 4000,
+ "score_r2_mean": 0.6809902979886792,
+ "p_avg_uW_mean": 0.472705960243413,
+ "cells": 37900,
+ "cell_area_um2": 343381,
+ "die_area_um2": 1731540,
+ "utilisation_pct": 15,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "regenerated_copy_evaluated": false,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.7444756091590208,
+   "p_avg_uW": 0.50349396719488,
+   "e_bin_nJ": 2.01397586877952
+  },
+  "indy_20160630_01": {
+   "r2": 0.579085552658013,
+   "p_avg_uW": 0.45391832433983953,
+   "e_bin_nJ": 1.8156732973593581
+  },
+  "indy_20170131_02": {
+   "r2": 0.7194097321490037,
+   "p_avg_uW": 0.4607055891955195,
+   "e_bin_nJ": 1.8428223567820778
+  }
+ },
+ "challenge_commit": "v1.0-88-g50e7da3"
+}

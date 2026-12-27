@@ -1,0 +1,56 @@
+{
+ "team": "Jiachen Li, UT Austin",
+ "members": ["Jiachen Li"],
+ "design": "filter-bank network with 4-bit float weights, fixed layers used once per bin",
+ "category": "projection weights in latches, loaded through the configuration port; hidden layer and read-out fixed",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/neat_fixed.v",
+  "rtl/neat_clkgate.v"
+ ],
+ "clock_period_ns": 4000,
+ "utilisation_pct": 15,
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     0.001160935317400147,
+     -0.006595817299198942
+    ],
+    "y": [
+     0.0008911587133248291,
+     -0.011929528314946152
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     0.000987848891133716,
+     0.006911640180309567
+    ],
+    "y": [
+     0.0010915030315273547,
+     -0.02286903581327361
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     0.001284811231066385,
+     -0.009020038796690296
+    ],
+    "y": [
+     0.001365430750236538,
+     0.006392468050198775
+    ]
+   }
+  }
+ },
+ "pipeline": {
+  "train": "pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "Training takes about 3 minutes on one CPU thread with PyTorch, no GPU. The clock is slow, 250 kHz, because the fullest possible bin needs only about 200 cycles; it also makes the simulations several times faster."
+}

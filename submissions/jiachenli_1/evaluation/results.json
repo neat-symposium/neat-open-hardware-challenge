@@ -1,0 +1,160 @@
+{
+ "team": "Jiachen Li, UT Austin",
+ "design": "filter-bank network with 4-bit float weights, fixed layers used once per bin",
+ "clock_period_ns": 4000,
+ "score_r2_mean": 0.6809902979886792,
+ "p_avg_uW_mean": 0.472705960243413,
+ "power_cap_uW": 10.0,
+ "eligible": true,
+ "problems": [],
+ "harden": {
+  "cells": 37900,
+  "cell_area_um2": 343381,
+  "die_area_um2": 1731540,
+  "utilisation_pct": 15,
+  "hold_margin_ns": 0.3,
+  "setup_ws_ns": 0.0,
+  "hold_ws_ns": 0.5622213805622778,
+  "setup_ws_all_corners_ns": 0,
+  "setup_worst_corner": "max_ss_100C_1v60",
+  "hold_ws_all_corners_ns": 0.25940006432632384,
+  "hold_worst_corner": "max_ff_n40C_1v95",
+  "pass": true,
+  "reasons": [],
+  "attempts": [
+   {
+    "run": "u15",
+    "utilisation_pct": 15,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": false,
+    "status": "accepted",
+    "minutes": 17,
+    "reason": ""
+   }
+  ]
+ },
+ "slew_violations": {
+  "corners": {
+   "max_ff_n40C_1v95": {
+    "pins": 30,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "max_ss_100C_1v60": {
+    "pins": 6001,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "max_tt_025C_1v80": {
+    "pins": 332,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "min_ff_n40C_1v95": {
+    "pins": 0,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "min_ss_100C_1v60": {
+    "pins": 3964,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "min_tt_025C_1v80": {
+    "pins": 125,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "nom_ff_n40C_1v95": {
+    "pins": 19,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "nom_ss_100C_1v60": {
+    "pins": 5133,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "nom_tt_025C_1v80": {
+    "pins": 202,
+    "clock_pins": 0,
+    "macro_pins": 0
+   }
+  },
+  "clock_pins": 0,
+  "macro_pins": 0,
+  "worst": []
+ },
+ "lint_flags": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.7444756091590208,
+   "r2_x": 0.7440351854823422,
+   "r2_y": 0.7449160328356993,
+   "test_bins": 132745,
+   "test_block_bins": 132745,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.004279768045856169,
+   "zero_image_r2": -0.004279768045856169,
+   "block_cycles_per_bin": 21.862699160043693,
+   "block_active_ns_mean": 87451,
+   "p_avg_uW": 0.50349396719488,
+   "p_leak_uW": 0.130492,
+   "e_bin_nJ": 2.01397586877952,
+   "cycles_per_bin": 22.7576,
+   "active_ns_mean": 91030,
+   "latency_ns_max": 4000.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20160630_01": {
+   "r2": 0.579085552658013,
+   "r2_x": 0.5047579223768512,
+   "r2_y": 0.6534131829391747,
+   "test_bins": 107444,
+   "test_block_bins": 107444,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0028876463536199326,
+   "zero_image_r2": -0.002632683800999014,
+   "block_cycles_per_bin": 15.75764118982912,
+   "block_active_ns_mean": 63031,
+   "p_avg_uW": 0.45391832433983953,
+   "p_leak_uW": 0.1307898,
+   "e_bin_nJ": 1.8156732973593581,
+   "cycles_per_bin": 16.5268,
+   "active_ns_mean": 66107,
+   "latency_ns_max": 4000.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20170131_02": {
+   "r2": 0.7194097321490037,
+   "r2_x": 0.7194259173582571,
+   "r2_y": 0.7193935469397503,
+   "test_bins": 52116,
+   "test_block_bins": 52116,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.00037699601775820213,
+   "zero_image_r2": -0.0003744956020756973,
+   "block_cycles_per_bin": 13.41756850103615,
+   "block_active_ns_mean": 53670,
+   "p_avg_uW": 0.4607055891955195,
+   "p_leak_uW": 0.1308146,
+   "e_bin_nJ": 1.8428223567820778,
+   "cycles_per_bin": 13.8504,
+   "active_ns_mean": 55402,
+   "latency_ns_max": 4000.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  }
+ },
+ "large_or_binary_files": []
+}

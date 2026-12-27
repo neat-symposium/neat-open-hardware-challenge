@@ -210,7 +210,7 @@
   "id": "jiachenli_1",
   "team": "Jiachen Li, UT Austin",
   "received": "2026-12-27T09:13:00Z",
-  "status": "in review",
+  "status": "evaluated",
   "design": "filter-bank network with 4-bit float weights, fixed layers used once per bin",
   "repository": "https://github.com/utjiachenli2001/neat-spike-decoder",
   "commit": "6389f0f3ec9f29412f213f8d89c89f359803c311"
