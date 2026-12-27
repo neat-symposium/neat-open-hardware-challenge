@@ -214,5 +214,14 @@
   "design": "filter-bank network with 4-bit float weights, fixed layers used once per bin",
   "repository": "https://github.com/utjiachenli2001/neat-spike-decoder",
   "commit": "6389f0f3ec9f29412f213f8d89c89f359803c311"
+ },
+ {
+  "id": "bandpasslean_1",
+  "team": "BANDPASS_LEAN",
+  "received": "2026-12-27T20:25:59Z",
+  "status": "waiting",
+  "design": "Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)",
+  "repository": "https://github.com/kgokul-23/bandpass-lean",
+  "commit": "30ed855d4d3f3331d5b504589632ed1435fffdf9"
  }
 ]
