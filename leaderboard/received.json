@@ -232,5 +232,14 @@
   "design": "Sparse recurrent decoder with event-history correction",
   "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
   "commit": "9752893a616a52fc8e54db9407c42106edbc3e5f"
+ },
+ {
+  "id": "mingyujeong_2",
+  "team": "Mingyu Jeong",
+  "received": "2026-12-27T15:40:57Z",
+  "status": "waiting",
+  "design": "Phase-split 15-root clocks + 14-bit ternary FB + 2x80 sparse SNN hybrid",
+  "repository": "https://github.com/rathmango/neat-decoder-v2",
+  "commit": "4a840d021171d09212c4e23009f6770f68e46efe"
  }
 ]
