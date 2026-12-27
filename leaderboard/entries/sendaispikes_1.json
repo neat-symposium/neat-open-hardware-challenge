@@ -1,0 +1,47 @@
+{
+ "id": "sendaispikes_1",
+ "team": "SendaiSpikes",
+ "members": [],
+ "repository": "https://github.com/dengzhe-hou/neat-energy-priced-snn",
+ "commit": "77282632dd740f73eec12f42fcfaae0c9aafce23",
+ "folder": "submissions/sendaispikes_1",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-26T14:58:10Z",
+ "evaluated": "2026-12-27",
+ "design": "sparse recurrent SNN 96-240-2, energy-priced spikes, one clock per group",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7359615185222882,
+ "p_avg_uW_mean": 2.6962575980679606,
+ "cells": 121211,
+ "cell_area_um2": 1110070,
+ "die_area_um2": 4171800,
+ "utilisation_pct": 20,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "regenerated_copy_evaluated": false,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.779426950995849,
+   "p_avg_uW": 3.1537319158434456,
+   "e_bin_nJ": 12.614927663373782
+  },
+  "indy_20160630_01": {
+   "r2": 0.6605579524887898,
+   "p_avg_uW": 2.4494864080281906,
+   "e_bin_nJ": 9.797945632112762
+  },
+  "indy_20170131_02": {
+   "r2": 0.7678996520822259,
+   "p_avg_uW": 2.485554470332245,
+   "e_bin_nJ": 9.94221788132898
+  }
+ },
+ "challenge_commit": "v1.0-52-g03e5818"
+}

@@ -1,0 +1,55 @@
+{
+ "team": "SendaiSpikes",
+ "design": "sparse recurrent SNN 96-240-2, energy-priced spikes, one clock per group",
+ "category": "one netlist: hardwired weights + flip-flops",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/neat_neuron.v",
+  "rtl/neat_clkgate.v"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 20,
+ "pipeline": {
+  "train": "pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "Built on masiha_1 (MASIHA, commit c5b35c09, from the baseline of the organisers), with the 3x80 topology, the weight grid of 8 and the read-out clip search of smallwave_1 (commit a1194209). A spike-rate penalty was used before by ks2_1. All under Apache-2.0. New here: an energy term per spike in the training loss, one ranking of the hidden weights per member for the zeros, and a clock per group of neurons.",
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     0.000268359881,
+     -0.000212485325
+    ],
+    "y": [
+     5.8016458e-05,
+     -0.000103012283
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     0.000414974084,
+     -0.000742199787
+    ],
+    "y": [
+     0.000200745699,
+     -0.000351573179
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     8.747979e-05,
+     -0.000299871362
+    ],
+    "y": [
+     0.000118069381,
+     4.5856619e-05
+    ]
+   }
+  }
+ }
+}

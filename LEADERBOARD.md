@@ -33,6 +33,7 @@ Every other eligible entry, ordered by score. An entry that sets no record can s
 | 2026-12-05 22:53:00 | MASIHA | [hybrid: 4-bit filter-bank network + two sparse spiking networks, one read-out](submissions/masiha_2/EVALUATION.md) | 0.7628 | 8.63 | 265 819 | 8.71 (20 %) | 5 MHz |
 | 2026-12-04 08:40:45 | MASIHA | [sparse recurrent SNN 96-288-2, coarse weights, one clock gate per neuron](submissions/masiha_1/EVALUATION.md) | 0.7383 | 3.61 | 162 388 | 5.81 (20 %) | 5 MHz |
 | 2026-12-04 15:44:29 | KS^2 | [recurrent SNN 96-256-2, spike-rate-penalised training, shared ROM row decoders](submissions/ks2_1/EVALUATION.md) | 0.7372 | 4.74 | 232 978 | 6.20 (20 %) | 5 MHz |
+| 2026-12-26 14:58:10 | SendaiSpikes | [sparse recurrent SNN 96-240-2, energy-priced spikes, one clock per group](submissions/sendaispikes_1/EVALUATION.md) | 0.7360 | 2.70 | 121 211 | 4.17 (20 %) | 5 MHz |
 | 2026-12-04 06:59:15 | smallwave | [SNN-3x80: recurrent SNN 96-240-2, three networks of 80, weights x8](submissions/smallwave_1/EVALUATION.md) | 0.7309 | 4.46 | 181 432 | 5.28 (20 %) | 5 MHz |
 | 2026-12-05 04:57:07 | Akshobhya | [Recurrent SNN 96-256-2: ABC-searched neuron netlists, 7x32 one-hot row select](submissions/akshobhya_1/EVALUATION.md) | 0.7259 | 4.94 | 250 867 | 6.22 (22 %) | 5 MHz |
 | 2026-11-27 | alternative baseline (organisers) | [recurrent SNN 96-96-2, input weights of 80 neurons in SRAM22, latch read-out](submissions/alternative_baseline/EVALUATION.md) | 0.6489 | 7.59 | 61 831 | 2.98 (20 %) | 5 MHz |
@@ -46,7 +47,6 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 |---|---|---|---|
 | 2026-12-25 08:39:39 | Mingyu Jeong | [Sparse QAT hybrid SNN and dual PoT filter bank](https://github.com/rathmango/neat-decoder-v1/tree/d202aae59fc8c0f41cf973616f905b7332cd2084) | in evaluation |
 | 2026-12-26 11:12:28 | Nahata, UC San Diego | [Sparse SNN + event-paced filter bank + two gate-free recurrent networks](https://github.com/nahatav/neat-memory-decoder/tree/02d9395bb24a683d9e471bf83247420a2b8280c9) | in evaluation |
-| 2026-12-26 14:58:10 | SendaiSpikes | [sparse recurrent SNN 96-240-2, energy-priced spikes, one clock per group](https://github.com/dengzhe-hou/neat-energy-priced-snn/tree/77282632dd740f73eec12f42fcfaae0c9aafce23) | in review |
 | 2026-12-26 16:01:32 | CityU-Optima-Ruoyu | [Current, an event-driven recurrent decoder with causal velocity correction](https://github.com/THUROI0787/neat-current-decoder/tree/19ab4dde058fab5f31358dcbd08f7d3e241150b9) | in evaluation |
 
 ## All submissions
@@ -56,7 +56,7 @@ Every submission we received, newest first.
 | received (UTC) | team | design | status |
 |---|---|---|---|
 | 2026-12-26 16:01:32 | CityU-Optima-Ruoyu | [Current, an event-driven recurrent decoder with causal velocity correction](https://github.com/THUROI0787/neat-current-decoder/tree/19ab4dde058fab5f31358dcbd08f7d3e241150b9) | in evaluation |
-| 2026-12-26 14:58:10 | SendaiSpikes | [sparse recurrent SNN 96-240-2, energy-priced spikes, one clock per group](https://github.com/dengzhe-hou/neat-energy-priced-snn/tree/77282632dd740f73eec12f42fcfaae0c9aafce23) | in review |
+| 2026-12-26 14:58:10 | SendaiSpikes | [sparse recurrent SNN 96-240-2, energy-priced spikes, one clock per group](https://github.com/dengzhe-hou/neat-energy-priced-snn/tree/77282632dd740f73eec12f42fcfaae0c9aafce23) | [evaluated](submissions/sendaispikes_1/EVALUATION.md) |
 | 2026-12-26 11:12:28 | Nahata, UC San Diego | [Sparse SNN + event-paced filter bank + two gate-free recurrent networks](https://github.com/nahatav/neat-memory-decoder/tree/02d9395bb24a683d9e471bf83247420a2b8280c9) | in evaluation |
 | 2026-12-25 08:39:39 | Mingyu Jeong | [Sparse QAT hybrid SNN and dual PoT filter bank](https://github.com/rathmango/neat-decoder-v1/tree/d202aae59fc8c0f41cf973616f905b7332cd2084) | in evaluation |
 | 2026-12-24 03:18:48 | D1 crashouts | [Lean hybrid: 2x80 recurrent SNN + one 20-wide filter bank (KS2, low power)](https://github.com/phoenix1803/neat-d1-decoder/tree/2aadcf2a47f120cf6fc0c1f923cdea2c57f2d575) | [evaluated](submissions/d1crashouts_1/EVALUATION.md) |
