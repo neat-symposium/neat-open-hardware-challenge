@@ -250,5 +250,14 @@
   "design": "V1: Nahata's memory decoder with a lower-power circuit, bit-exact",
   "repository": "https://github.com/irajPatel/neat-v1-lowpower-memory-decoder",
   "commit": "64d442cb43ccf64dfac3a585f5433f59ecbd21da"
+ },
+ {
+  "id": "anasbedr_1",
+  "team": "AnasBedr",
+  "received": "2026-12-29T13:35:42Z",
+  "status": "waiting",
+  "design": "TwinTrace - fast and delayed spike projections with integer calibration",
+  "repository": "https://github.com/AnasBedr/TwinTrace-NEAT",
+  "commit": "61e542777aae61326b27f9f8506f8ee44720fe5c"
  }
 ]

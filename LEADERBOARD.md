@@ -53,6 +53,7 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 | 2026-12-27 17:32:01 | Hyper Grey | [Sparse recurrent decoder with event-history correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/9752893a616a52fc8e54db9407c42106edbc3e5f) | in review |
 | 2026-12-27 20:25:59 | BANDPASS\_LEAN | [Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)](https://github.com/kgokul-23/bandpass-lean/tree/30ed855d4d3f3331d5b504589632ed1435fffdf9) | in review |
 | 2026-12-29 09:11:40 | IrajPatel | [V1: Nahata's memory decoder with a lower-power circuit, bit-exact](https://github.com/irajPatel/neat-v1-lowpower-memory-decoder/tree/64d442cb43ccf64dfac3a585f5433f59ecbd21da) | waiting |
+| 2026-12-29 13:35:42 | AnasBedr | [TwinTrace - fast and delayed spike projections with integer calibration](https://github.com/AnasBedr/TwinTrace-NEAT/tree/61e542777aae61326b27f9f8506f8ee44720fe5c) | waiting |
 
 ## All submissions
 
@@ -60,6 +61,7 @@ Every submission we received, newest first.
 
 | received (UTC) | team | design | status |
 |---|---|---|---|
+| 2026-12-29 13:35:42 | AnasBedr | [TwinTrace - fast and delayed spike projections with integer calibration](https://github.com/AnasBedr/TwinTrace-NEAT/tree/61e542777aae61326b27f9f8506f8ee44720fe5c) | waiting |
 | 2026-12-29 09:11:40 | IrajPatel | [V1: Nahata's memory decoder with a lower-power circuit, bit-exact](https://github.com/irajPatel/neat-v1-lowpower-memory-decoder/tree/64d442cb43ccf64dfac3a585f5433f59ecbd21da) | waiting |
 | 2026-12-27 20:25:59 | BANDPASS\_LEAN | [Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)](https://github.com/kgokul-23/bandpass-lean/tree/30ed855d4d3f3331d5b504589632ed1435fffdf9) | in review |
 | 2026-12-27 17:32:01 | Hyper Grey | [Sparse recurrent decoder with event-history correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/9752893a616a52fc8e54db9407c42106edbc3e5f) | in review |
