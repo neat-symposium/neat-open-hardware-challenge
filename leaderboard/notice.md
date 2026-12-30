@@ -1,3 +1,3 @@
-One more prize can be awarded: it goes to the next record that becomes final. After that, we award prizes again
-only if we find another sponsor. Records still count, and record holders are still invited to present at the next
-NEAT symposium.
+Submissions are still very welcome. The challenge goes on, and every record still counts. All the prizes we had are now
+awarded, and we will award prizes again as soon as we find new sponsors. Record holders are still invited to present at
+the next NEAT symposium.
