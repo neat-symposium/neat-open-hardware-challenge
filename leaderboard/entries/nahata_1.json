@@ -1,0 +1,49 @@
+{
+ "id": "nahata_1",
+ "team": "Nahata, UC San Diego",
+ "members": [
+  "Valmik Nahata"
+ ],
+ "repository": "https://github.com/nahatav/neat-memory-decoder",
+ "commit": "02d9395bb24a683d9e471bf83247420a2b8280c9",
+ "folder": "submissions/nahata_1",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-26T11:12:28Z",
+ "evaluated": "2026-12-28",
+ "design": "Sparse SNN + event-paced filter bank + two gate-free recurrent networks",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7932539114058598,
+ "p_avg_uW_mean": 9.638172572781933,
+ "cells": 256872,
+ "cell_area_um2": 2755190,
+ "die_area_um2": 9387790,
+ "utilisation_pct": 20,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "different",
+  "indy_20160630_01": "different",
+  "indy_20170131_02": "different"
+ },
+ "regenerated_copy_evaluated": true,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8353979127683107,
+   "p_avg_uW": 10.809700270684942,
+   "e_bin_nJ": 43.23880108273977
+  },
+  "indy_20160630_01": {
+   "r2": 0.725970233507727,
+   "p_avg_uW": 9.107849740329945,
+   "e_bin_nJ": 36.43139896131978
+  },
+  "indy_20170131_02": {
+   "r2": 0.8183935879415418,
+   "p_avg_uW": 8.996967707330914,
+   "e_bin_nJ": 35.98787082932365
+  }
+ },
+ "challenge_commit": "v1.0-52-g03e5818"
+}

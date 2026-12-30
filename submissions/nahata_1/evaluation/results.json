@@ -1,0 +1,282 @@
+{
+ "team": "Nahata, UC San Diego",
+ "design": "Sparse SNN + event-paced filter bank + two gate-free recurrent networks",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7932539114058598,
+ "p_avg_uW_mean": 9.638172572781933,
+ "power_cap_uW": 10.0,
+ "eligible": true,
+ "problems": [],
+ "harden": {
+  "cells": 256872,
+  "cell_area_um2": 2755190,
+  "die_area_um2": 9387790,
+  "utilisation_pct": 20,
+  "hold_margin_ns": 0.4,
+  "setup_ws_ns": 114.79279038439927,
+  "hold_ws_ns": 0.3293263439729799,
+  "setup_ws_all_corners_ns": 109.09113565715602,
+  "setup_worst_corner": "max_ss_100C_1v60",
+  "hold_ws_all_corners_ns": 0.07131451186989429,
+  "hold_worst_corner": "max_ff_n40C_1v95",
+  "pass": true,
+  "reasons": [],
+  "attempts": [
+   {
+    "run": "u20",
+    "utilisation_pct": 20,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": false,
+    "status": "failed",
+    "minutes": 31,
+    "reason": "a clock gate lost its clock in clock-tree synthesis (OpenROAD #9816)"
+   },
+   {
+    "run": "u20_firm",
+    "utilisation_pct": 20,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": true,
+    "status": "rejected",
+    "minutes": 344,
+    "reason": "hold slack -0.01405053890782251 ns at max_ff_n40C_1v95"
+   },
+   {
+    "run": "u20_hold0.4_firm",
+    "utilisation_pct": 20,
+    "hold_margin_ns": 0.4,
+    "clock_gates_fixed_before_cts": true,
+    "status": "accepted",
+    "minutes": 358,
+    "reason": ""
+   }
+  ]
+ },
+ "slew_violations": {
+  "corners": {
+   "max_ff_n40C_1v95": {
+    "pins": 1496,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "max_ss_100C_1v60": {
+    "pins": 70062,
+    "clock_pins": 13,
+    "macro_pins": 0
+   },
+   "max_tt_025C_1v80": {
+    "pins": 7649,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "min_ff_n40C_1v95": {
+    "pins": 550,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "min_ss_100C_1v60": {
+    "pins": 44441,
+    "clock_pins": 1,
+    "macro_pins": 0
+   },
+   "min_tt_025C_1v80": {
+    "pins": 2841,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "nom_ff_n40C_1v95": {
+    "pins": 999,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "nom_ss_100C_1v60": {
+    "pins": 57881,
+    "clock_pins": 2,
+    "macro_pins": 0
+   },
+   "nom_tt_025C_1v80": {
+    "pins": 4723,
+    "clock_pins": 0,
+    "macro_pins": 0
+   }
+  },
+  "clock_pins": 13,
+  "macro_pins": 0,
+  "worst": [
+   {
+    "pin": "clk",
+    "cell": "port",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 1.171036,
+    "limit_ns": 0.75,
+    "slack_ns": -0.421036,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "u_snn.g_n[91].live.u_icg_n/CLK",
+    "cell": "sky130_fd_sc_hd__dlclkp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.866382,
+    "limit_ns": 0.75,
+    "slack_ns": -0.116382,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "u_mem_a.u_icg_d/CLK",
+    "cell": "sky130_fd_sc_hd__dlclkp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.84189,
+    "limit_ns": 0.75,
+    "slack_ns": -0.09189,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_211704_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.792877,
+    "limit_ns": 0.75,
+    "slack_ns": -0.042877,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_216970_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_2",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.79137,
+    "limit_ns": 0.75,
+    "slack_ns": -0.04137,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_211707_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.790817,
+    "limit_ns": 0.75,
+    "slack_ns": -0.040817,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_211703_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.789389,
+    "limit_ns": 0.75,
+    "slack_ns": -0.039389,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_211702_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.789244,
+    "limit_ns": 0.75,
+    "slack_ns": -0.039244,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_211701_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.789068,
+    "limit_ns": 0.75,
+    "slack_ns": -0.039068,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_216968_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.789004,
+    "limit_ns": 0.75,
+    "slack_ns": -0.039004,
+    "clock": true,
+    "macro": false
+   }
+  ]
+ },
+ "lint_flags": [
+  "FLAG rtl/neat_decoder.v: includes of other files: neat_mem2_config.vh, neat_mem_config.vh; code that depends on NEAT_SYNTH (check that both branches are equivalent)",
+  "FLAG rtl/neat_mem.v: includes of other files: neat_mem_config.vh; code that depends on NEAT_SYNTH (check that both branches are equivalent)"
+ ],
+ "regeneration": {
+  "indy_20160622_01": "different",
+  "indy_20160630_01": "different",
+  "indy_20170131_02": "different"
+ },
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8353979127683107,
+   "r2_x": 0.8400750477562023,
+   "r2_y": 0.8307207777804189,
+   "test_bins": 132745,
+   "test_block_bins": 132745,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.002080558579533265,
+   "zero_image_r2": -0.0020159507395055565,
+   "block_cycles_per_bin": 160.59747636445817,
+   "block_active_ns_mean": 32119,
+   "p_avg_uW": 10.809700270684942,
+   "p_leak_uW": 1.148779,
+   "e_bin_nJ": 43.23880108273977,
+   "cycles_per_bin": 168.9368,
+   "active_ns_mean": 33787,
+   "latency_ns_max": 94200.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20160630_01": {
+   "r2": 0.725970233507727,
+   "r2_x": 0.6468545809599389,
+   "r2_y": 0.8050858860555152,
+   "test_bins": 107444,
+   "test_block_bins": 107444,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0018403644346414172,
+   "zero_image_r2": -0.00017283624670871855,
+   "block_cycles_per_bin": 135.75991214027772,
+   "block_active_ns_mean": 27152,
+   "p_avg_uW": 9.107849740329945,
+   "p_leak_uW": 1.150033,
+   "e_bin_nJ": 36.43139896131978,
+   "cycles_per_bin": 144.6736,
+   "active_ns_mean": 28935,
+   "latency_ns_max": 94200.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20170131_02": {
+   "r2": 0.8183935879415418,
+   "r2_x": 0.8221321676578685,
+   "r2_y": 0.8146550082252152,
+   "test_bins": 52116,
+   "test_block_bins": 52116,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0004545422788860276,
+   "zero_image_r2": -0.0002487260816600445,
+   "block_cycles_per_bin": 128.90553764678793,
+   "block_active_ns_mean": 25781,
+   "p_avg_uW": 8.996967707330914,
+   "p_leak_uW": 1.150249,
+   "e_bin_nJ": 35.98787082932365,
+   "cycles_per_bin": 135.6286,
+   "active_ns_mean": 27126,
+   "latency_ns_max": 94200.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  }
+ },
+ "large_or_binary_files": []
+}

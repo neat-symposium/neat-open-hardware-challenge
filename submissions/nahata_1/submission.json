@@ -1,0 +1,62 @@
+{
+ "team": "Nahata, UC San Diego",
+ "members": [
+  "Valmik Nahata"
+ ],
+ "design": "Sparse SNN + event-paced filter bank + two gate-free recurrent networks",
+ "category": "one netlist: hardwired weights + flip-flops, no SRAM",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/neat_mem.v",
+  "rtl/neat_fb.v",
+  "rtl/neat_snn.v",
+  "rtl/neat_neuron.v",
+  "rtl/neat_hold.v",
+  "rtl/neat_clkgate.v"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 20,
+ "pipeline": {
+  "train": "pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "Starts from doublemlabs' decoder (Apache-2.0): their spiking networks and one filter bank, retrained, plus two recurrent networks of our own without gates or multipliers. The pipeline takes about 2 to 3 hours on one CPU thread and needs about 3 GB of memory. See README.md.",
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     1.07582498e-05,
+     4.16140027e-05
+    ],
+    "y": [
+     5.09800048e-06,
+     -0.000133103006
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     1.88249351e-05,
+     0.000161356244
+    ],
+    "y": [
+     1.36958405e-05,
+     3.56071417e-05
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     7.43149538e-06,
+     4.15375614e-05
+    ],
+    "y": [
+     5.99881863e-06,
+     0.00025666427
+    ]
+   }
+  }
+ }
+}
