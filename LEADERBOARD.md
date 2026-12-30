@@ -28,6 +28,7 @@ Every other eligible entry, ordered by score. An entry that sets no record can s
 |---|---|---|---|---|---|---|---|
 | 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](submissions/hypergrey_4/EVALUATION.md) | 0.7748 | 8.51 | 278 067 | 10.67 (20 %) | 5 MHz |
 | 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](submissions/irajpatel_1/EVALUATION.md) | 0.7702 | 7.27 | 265 994 | 10.35 (20 %) | 5 MHz |
+| 2026-12-25 08:39:39 | Mingyu Jeong | [Sparse QAT hybrid SNN and dual PoT filter bank](submissions/mingyujeong_1/EVALUATION.md) | 0.7699 | 8.13 | 284 741 | 11.04 (20 %) | 5 MHz |
 | 2026-12-24 03:18:48 | D1 crashouts | [Lean hybrid: 2x80 recurrent SNN + one 20-wide filter bank (KS2, low power)](submissions/d1crashouts_1/EVALUATION.md) | 0.7694 | 4.19 | 147 833 | 5.85 (20 %) | 5 MHz |
 | 2026-12-11 18:39:20 | Hyper Grey | [Shared-row hybrid](submissions/hypergrey_1/EVALUATION.md) | 0.7629 | 5.04 | 229 889 | 7.60 (20 %) | 5 MHz |
 | 2026-12-05 22:53:00 | MASIHA | [hybrid: 4-bit filter-bank network + two sparse spiking networks, one read-out](submissions/masiha_2/EVALUATION.md) | 0.7628 | 8.63 | 265 819 | 8.71 (20 %) | 5 MHz |
@@ -46,7 +47,6 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 
 | received (UTC) | team | design | status |
 |---|---|---|---|
-| 2026-12-25 08:39:39 | Mingyu Jeong | [Sparse QAT hybrid SNN and dual PoT filter bank](https://github.com/rathmango/neat-decoder-v1/tree/d202aae59fc8c0f41cf973616f905b7332cd2084) | in review |
 | 2026-12-26 11:12:28 | Nahata, UC San Diego | [Sparse SNN + event-paced filter bank + two gate-free recurrent networks](https://github.com/nahatav/neat-memory-decoder/tree/02d9395bb24a683d9e471bf83247420a2b8280c9) | in review |
 | 2026-12-26 16:01:32 | CityU-Optima-Ruoyu | [Current, an event-driven recurrent decoder with causal velocity correction](https://github.com/THUROI0787/neat-current-decoder/tree/19ab4dde058fab5f31358dcbd08f7d3e241150b9) | in evaluation |
 | 2026-12-27 15:40:57 | Mingyu Jeong | [Phase-split 15-root clocks + 14-bit ternary FB + 2x80 sparse SNN hybrid](https://github.com/rathmango/neat-decoder-v2/tree/4a840d021171d09212c4e23009f6770f68e46efe) | in review |
@@ -70,7 +70,7 @@ Every submission we received, newest first.
 | 2026-12-26 16:01:32 | CityU-Optima-Ruoyu | [Current, an event-driven recurrent decoder with causal velocity correction](https://github.com/THUROI0787/neat-current-decoder/tree/19ab4dde058fab5f31358dcbd08f7d3e241150b9) | in evaluation |
 | 2026-12-26 14:58:10 | SendaiSpikes | [sparse recurrent SNN 96-240-2, energy-priced spikes, one clock per group](https://github.com/dengzhe-hou/neat-energy-priced-snn/tree/77282632dd740f73eec12f42fcfaae0c9aafce23) | [evaluated](submissions/sendaispikes_1/EVALUATION.md) |
 | 2026-12-26 11:12:28 | Nahata, UC San Diego | [Sparse SNN + event-paced filter bank + two gate-free recurrent networks](https://github.com/nahatav/neat-memory-decoder/tree/02d9395bb24a683d9e471bf83247420a2b8280c9) | in review |
-| 2026-12-25 08:39:39 | Mingyu Jeong | [Sparse QAT hybrid SNN and dual PoT filter bank](https://github.com/rathmango/neat-decoder-v1/tree/d202aae59fc8c0f41cf973616f905b7332cd2084) | in review |
+| 2026-12-25 08:39:39 | Mingyu Jeong | [Sparse QAT hybrid SNN and dual PoT filter bank](https://github.com/rathmango/neat-decoder-v1/tree/d202aae59fc8c0f41cf973616f905b7332cd2084) | [evaluated](submissions/mingyujeong_1/EVALUATION.md) |
 | 2026-12-24 03:18:48 | D1 crashouts | [Lean hybrid: 2x80 recurrent SNN + one 20-wide filter bank (KS2, low power)](https://github.com/phoenix1803/neat-d1-decoder/tree/2aadcf2a47f120cf6fc0c1f923cdea2c57f2d575) | [evaluated](submissions/d1crashouts_1/EVALUATION.md) |
 | 2026-12-23 20:03:03 | doublemlabs | [Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks](https://github.com/doubleMcyber/neat-doublemlabs/tree/ee552fb5721d1dd01e35e52d3641534a577b9200) | [evaluated](submissions/doublemlabs_1/EVALUATION.md) |
 | 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/5b3c5b5fe9289be00c61120705a9c29a753ccb7f) | [evaluated](submissions/hypergrey_4/EVALUATION.md) |

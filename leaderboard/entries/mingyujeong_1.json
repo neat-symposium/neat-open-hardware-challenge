@@ -1,0 +1,47 @@
+{
+ "id": "mingyujeong_1",
+ "team": "Mingyu Jeong",
+ "members": [],
+ "repository": "https://github.com/rathmango/neat-decoder-v1",
+ "commit": "d202aae59fc8c0f41cf973616f905b7332cd2084",
+ "folder": "submissions/mingyujeong_1",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-25T08:39:39Z",
+ "evaluated": "2026-12-28",
+ "design": "Sparse QAT hybrid SNN and dual PoT filter bank",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7698648041306501,
+ "p_avg_uW_mean": 8.12712125876468,
+ "cells": 284741,
+ "cell_area_um2": 3127550,
+ "die_area_um2": 11043100,
+ "utilisation_pct": 20,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "regenerated_copy_evaluated": false,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8290946694547887,
+   "p_avg_uW": 9.35264199858903,
+   "e_bin_nJ": 37.410567994356114
+  },
+  "indy_20160630_01": {
+   "r2": 0.6849119990952746,
+   "p_avg_uW": 7.426909146849201,
+   "e_bin_nJ": 29.707636587396802
+  },
+  "indy_20170131_02": {
+   "r2": 0.7955877438418868,
+   "p_avg_uW": 7.601812630855806,
+   "e_bin_nJ": 30.407250523423222
+  }
+ },
+ "challenge_commit": "v1.0-52-g03e5818"
+}
