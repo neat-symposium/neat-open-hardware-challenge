@@ -1,0 +1,58 @@
+{
+ "id": "hypergrey_5",
+ "team": "Hyper Grey",
+ "members": [
+  "Pulkit Kapur",
+  "Prakhar Chandra"
+ ],
+ "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
+ "commit": "9752893a616a52fc8e54db9407c42106edbc3e5f",
+ "folder": "submissions/hypergrey_5",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-27T17:32:01Z",
+ "evaluated": "2026-12-30",
+ "design": "Sparse recurrent decoder with event-history correction",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7960099027558872,
+ "p_avg_uW_mean": null,
+ "cells": null,
+ "cell_area_um2": null,
+ "die_area_um2": null,
+ "utilisation_pct": null,
+ "eligible": false,
+ "problems": [
+  "indy_20160622_01: no power measurement",
+  "indy_20160622_01: the output of the routed circuit differs from the RTL output, or was not compared",
+  "indy_20160630_01: no power measurement",
+  "indy_20160630_01: the output of the routed circuit differs from the RTL output, or was not compared",
+  "indy_20170131_02: no power measurement",
+  "indy_20170131_02: the output of the routed circuit differs from the RTL output, or was not compared",
+  "no accepted layout (neither the declared utilisation nor the 20 % fallback closed)"
+ ],
+ "regeneration": {
+  "indy_20160622_01": "different",
+  "indy_20160630_01": "different",
+  "indy_20170131_02": "different"
+ },
+ "regenerated_copy_evaluated": true,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.839657209393742,
+   "p_avg_uW": null,
+   "e_bin_nJ": null
+  },
+  "indy_20160630_01": {
+   "r2": 0.7313351737243479,
+   "p_avg_uW": null,
+   "e_bin_nJ": null
+  },
+  "indy_20170131_02": {
+   "r2": 0.8170373251495718,
+   "p_avg_uW": null,
+   "e_bin_nJ": null
+  }
+ },
+ "challenge_commit": "v1.0-94-g25ce72f"
+}

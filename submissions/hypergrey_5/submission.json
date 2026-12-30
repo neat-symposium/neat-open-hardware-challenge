@@ -1,0 +1,70 @@
+{
+ "team": "Hyper Grey",
+ "members": [
+  "Pulkit Kapur",
+  "Prakhar Chandra"
+ ],
+ "design": "Sparse recurrent decoder with event-history correction",
+ "category": "one shared circuit with configuration images and no SRAM",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/neat_mem.v",
+  "rtl/neat_fb.v",
+  "rtl/neat_snn.v",
+  "rtl/neat_neuron.v",
+  "rtl/neat_hold.v",
+  "rtl/neat_clkgate.v",
+  "rtl/neat_e5.v",
+  "rtl/neat_e5_rom.v",
+  "rtl/forest_head.sv",
+  "rtl/forest_rom.sv",
+  "rtl/forest_features.sv",
+  "rtl/forest_top.sv",
+  "rtl/sparse_native_observer.sv",
+  "rtl/event_biphasic.sv"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 20,
+ "pipeline": {
+  "train": "pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "pipeline/run_pipeline.sh generate {session}"
+ },
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     1.1408439822612827e-05,
+     6.028367146038986e-05
+    ],
+    "y": [
+     3.863639615865784e-06,
+     -0.0001456384362425704
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     1.1518058719627885e-05,
+     0.00023862988126946799
+    ],
+    "y": [
+     1.0918730582461405e-05,
+     1.776478938116471e-05
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     5.700845656626668e-06,
+     8.361400523281614e-05
+    ],
+    "y": [
+     4.635349545089948e-06,
+     0.00016917575665264427
+    ]
+   }
+  }
+ }
+}

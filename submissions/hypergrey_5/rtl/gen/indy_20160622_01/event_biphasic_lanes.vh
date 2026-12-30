@@ -1,0 +1,34 @@
+  wire [35:0] motion_step;
+  wire [11:0] changed;
+  wire [14:0] u_3;
+  wire [4:0] s_3;
+  biphasic_ring #(.W(3),.N(5)) u_g3(.clk(clk),.reset(reset),.observe(observe),
+    .hits({hits[8],hits[7],hits[6],hits[2],hits[1]}),.step(u_3),.changed(s_3));
+  assign motion_step[3+:3]=u_3[0+:3];
+  assign changed[1]=s_3[0];
+  assign motion_step[6+:3]=u_3[3+:3];
+  assign changed[2]=s_3[1];
+  assign motion_step[18+:3]=u_3[6+:3];
+  assign changed[6]=s_3[2];
+  assign motion_step[21+:3]=u_3[9+:3];
+  assign changed[7]=s_3[3];
+  assign motion_step[24+:3]=u_3[12+:3];
+  assign changed[8]=s_3[4];
+  wire [20:0] u_12;
+  wire [6:0] s_12;
+  biphasic_banked_ring #(.N(7),.ISOLATE_DATA(1)) u_g12(.clk(clk),.reset(reset),.observe(observe),
+    .hits({hits[11],hits[10],hits[9],hits[5],hits[4],hits[3],hits[0]}),.step(u_12),.changed(s_12));
+  assign motion_step[0+:3]=u_12[0+:3];
+  assign changed[0]=s_12[0];
+  assign motion_step[9+:3]=u_12[3+:3];
+  assign changed[3]=s_12[1];
+  assign motion_step[12+:3]=u_12[6+:3];
+  assign changed[4]=s_12[2];
+  assign motion_step[15+:3]=u_12[9+:3];
+  assign changed[5]=s_12[3];
+  assign motion_step[27+:3]=u_12[12+:3];
+  assign changed[9]=s_12[4];
+  assign motion_step[30+:3]=u_12[15+:3];
+  assign changed[10]=s_12[5];
+  assign motion_step[33+:3]=u_12[18+:3];
+  assign changed[11]=s_12[6];

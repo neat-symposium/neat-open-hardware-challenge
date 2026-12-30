@@ -1,0 +1,131 @@
+{
+ "team": "Hyper Grey",
+ "design": "Sparse recurrent decoder with event-history correction",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7960099027558872,
+ "p_avg_uW_mean": null,
+ "power_cap_uW": 10.0,
+ "eligible": false,
+ "problems": [
+  "indy_20160622_01: no power measurement",
+  "indy_20160622_01: the output of the routed circuit differs from the RTL output, or was not compared",
+  "indy_20160630_01: no power measurement",
+  "indy_20160630_01: the output of the routed circuit differs from the RTL output, or was not compared",
+  "indy_20170131_02: no power measurement",
+  "indy_20170131_02: the output of the routed circuit differs from the RTL output, or was not compared",
+  "no accepted layout (neither the declared utilisation nor the 20 % fallback closed)"
+ ],
+ "harden": {
+  "cells": null,
+  "cell_area_um2": null,
+  "die_area_um2": null,
+  "utilisation_pct": null,
+  "hold_margin_ns": null,
+  "setup_ws_ns": null,
+  "hold_ws_ns": null,
+  "setup_ws_all_corners_ns": null,
+  "setup_worst_corner": null,
+  "hold_ws_all_corners_ns": null,
+  "hold_worst_corner": null,
+  "pass": null,
+  "reasons": [
+   "neither the declared utilisation nor the 20 % fallback closed"
+  ],
+  "attempts": [
+   {
+    "run": "u20",
+    "utilisation_pct": 20,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": false,
+    "status": "rejected",
+    "minutes": 1098,
+    "reason": "341257 standard cells, cap 300000"
+   }
+  ]
+ },
+ "slew_violations": null,
+ "lint_flags": [
+  "FLAG rtl/event_biphasic.sv: includes of other files: event_biphasic_lanes.vh; code that depends on NEAT_SYNTH (check that both branches are equivalent)",
+  "FLAG rtl/forest_features.sv: includes of other files: forest_features_generated.vh",
+  "FLAG rtl/forest_head.sv: includes of other files: forest_parameters.svh; code that depends on NEAT_SYNTH (check that both branches are equivalent)",
+  "FLAG rtl/forest_rom.sv: includes of other files: forest_rom_generated.vh",
+  "FLAG rtl/forest_top.sv: includes of other files: hyper_grey_electrodes.vh",
+  "FLAG rtl/neat_decoder.v: includes of other files: neat_mem2_config.vh, neat_mem_config.vh, neat_read_masks.vh; code that depends on NEAT_SYNTH (check that both branches are equivalent)",
+  "FLAG rtl/neat_e5.v: includes of other files: neat_e5_config.vh, neat_mem_four.vh, neat_read_masks.vh; code that depends on NEAT_SYNTH (check that both branches are equivalent)",
+  "FLAG rtl/neat_e5_rom.v: includes of other files: neat_e5_rom_generated.vh",
+  "FLAG rtl/neat_fb.v: 317 numeric literals outside index brackets; includes of other files: neat_fb_masks.vh; code that depends on NEAT_SYNTH (check that both branches are equivalent)",
+  "FLAG rtl/neat_mem.v: includes of other files: neat_mem_config.vh, neat_mem_four.vh; code that depends on NEAT_SYNTH (check that both branches are equivalent)",
+  "FLAG rtl/sparse_native_observer.sv: includes of other files: sparse_native_observer_generated.vh"
+ ],
+ "regeneration": {
+  "indy_20160622_01": "different",
+  "indy_20160630_01": "different",
+  "indy_20170131_02": "different"
+ },
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.839657209393742,
+   "r2_x": 0.8445498006352161,
+   "r2_y": 0.8347646181522679,
+   "test_bins": 132745,
+   "test_block_bins": 132745,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0016577278180536226,
+   "zero_image_r2": 0.11055598754680529,
+   "block_cycles_per_bin": 241.6364910166108,
+   "block_active_ns_mean": 48327,
+   "p_avg_uW": null,
+   "p_leak_uW": null,
+   "e_bin_nJ": null,
+   "cycles_per_bin": null,
+   "active_ns_mean": null,
+   "latency_ns_max": null,
+   "gls_real_time_met": false,
+   "gls_equals_rtl": false
+  },
+  "indy_20160630_01": {
+   "r2": 0.7313351737243479,
+   "r2_x": 0.653890045947521,
+   "r2_y": 0.8087803015011747,
+   "test_bins": 107444,
+   "test_block_bins": 107444,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0007349052801923217,
+   "zero_image_r2": -0.005117028815741165,
+   "block_cycles_per_bin": 239.18410520829454,
+   "block_active_ns_mean": 47837,
+   "p_avg_uW": null,
+   "p_leak_uW": null,
+   "e_bin_nJ": null,
+   "cycles_per_bin": null,
+   "active_ns_mean": null,
+   "latency_ns_max": null,
+   "gls_real_time_met": false,
+   "gls_equals_rtl": false
+  },
+  "indy_20170131_02": {
+   "r2": 0.8170373251495718,
+   "r2_x": 0.8222738324823694,
+   "r2_y": 0.8118008178167743,
+   "test_bins": 52116,
+   "test_block_bins": 52116,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0005365385324156424,
+   "zero_image_r2": 0.06377351724118813,
+   "block_cycles_per_bin": 234.20158876352752,
+   "block_active_ns_mean": 46840,
+   "p_avg_uW": null,
+   "p_leak_uW": null,
+   "e_bin_nJ": null,
+   "cycles_per_bin": null,
+   "active_ns_mean": null,
+   "latency_ns_max": null,
+   "gls_real_time_met": false,
+   "gls_equals_rtl": false
+  }
+ },
+ "large_or_binary_files": []
+}
