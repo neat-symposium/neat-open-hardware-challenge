@@ -1,0 +1,47 @@
+{
+ "id": "bandpasslean_1",
+ "team": "BANDPASS_LEAN",
+ "members": [],
+ "repository": "https://github.com/kgokul-23/bandpass-lean",
+ "commit": "30ed855d4d3f3331d5b504589632ed1435fffdf9",
+ "folder": "submissions/bandpasslean_1",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-27T20:25:59Z",
+ "evaluated": "2026-12-28",
+ "design": "Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7628186409946597,
+ "p_avg_uW_mean": 4.621823415191992,
+ "cells": 220843,
+ "cell_area_um2": 2033150,
+ "die_area_um2": 7127540,
+ "utilisation_pct": 20,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "different",
+  "indy_20160630_01": "different",
+  "indy_20170131_02": "different"
+ },
+ "regenerated_copy_evaluated": true,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8191335417571075,
+   "p_avg_uW": 5.288009804033982,
+   "e_bin_nJ": 21.15203921613593
+  },
+  "indy_20160630_01": {
+   "r2": 0.6830957779602708,
+   "p_avg_uW": 4.315006458521003,
+   "e_bin_nJ": 17.26002583408401
+  },
+  "indy_20170131_02": {
+   "r2": 0.7862266032666007,
+   "p_avg_uW": 4.262453983020991,
+   "e_bin_nJ": 17.049815932083963
+  }
+ },
+ "challenge_commit": "v1.0-93-gc2712bd"
+}

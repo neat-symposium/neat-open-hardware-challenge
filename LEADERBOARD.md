@@ -33,6 +33,7 @@ Every other eligible entry, ordered by score. An entry that sets no record can s
 | 2026-12-25 08:39:39 | Mingyu Jeong | [Sparse QAT hybrid SNN and dual PoT filter bank](submissions/mingyujeong_1/EVALUATION.md) | 0.7699 | 8.13 | 284 741 | 11.04 (20 %) | 5 MHz |
 | 2026-12-24 03:18:48 | D1 crashouts | [Lean hybrid: 2x80 recurrent SNN + one 20-wide filter bank (KS2, low power)](submissions/d1crashouts_1/EVALUATION.md) | 0.7694 | 4.19 | 147 833 | 5.85 (20 %) | 5 MHz |
 | 2026-12-11 18:39:20 | Hyper Grey | [Shared-row hybrid](submissions/hypergrey_1/EVALUATION.md) | 0.7629 | 5.04 | 229 889 | 7.60 (20 %) | 5 MHz |
+| 2026-12-27 20:25:59 | BANDPASS\_LEAN | [Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)](submissions/bandpasslean_1/EVALUATION.md) | 0.7628 | 4.62 | 220 843 | 7.13 (20 %) | 5 MHz |
 | 2026-12-05 22:53:00 | MASIHA | [hybrid: 4-bit filter-bank network + two sparse spiking networks, one read-out](submissions/masiha_2/EVALUATION.md) | 0.7628 | 8.63 | 265 819 | 8.71 (20 %) | 5 MHz |
 | 2026-12-04 08:40:45 | MASIHA | [sparse recurrent SNN 96-288-2, coarse weights, one clock gate per neuron](submissions/masiha_1/EVALUATION.md) | 0.7383 | 3.61 | 162 388 | 5.81 (20 %) | 5 MHz |
 | 2026-12-04 15:44:29 | KS^2 | [recurrent SNN 96-256-2, spike-rate-penalised training, shared ROM row decoders](submissions/ks2_1/EVALUATION.md) | 0.7372 | 4.74 | 232 978 | 6.20 (20 %) | 5 MHz |
@@ -51,7 +52,6 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 |---|---|---|---|
 | 2026-12-26 16:01:32 | CityU-Optima-Ruoyu | [Current, an event-driven recurrent decoder with causal velocity correction](https://github.com/THUROI0787/neat-current-decoder/tree/19ab4dde058fab5f31358dcbd08f7d3e241150b9) | in evaluation |
 | 2026-12-27 17:32:01 | Hyper Grey | [Sparse recurrent decoder with event-history correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/9752893a616a52fc8e54db9407c42106edbc3e5f) | in review |
-| 2026-12-27 20:25:59 | BANDPASS\_LEAN | [Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)](https://github.com/kgokul-23/bandpass-lean/tree/30ed855d4d3f3331d5b504589632ed1435fffdf9) | in review |
 | 2026-12-29 09:11:40 | IrajPatel | [V1: Nahata's memory decoder with a lower-power circuit, bit-exact](https://github.com/irajPatel/neat-v1-lowpower-memory-decoder/tree/64d442cb43ccf64dfac3a585f5433f59ecbd21da) | waiting |
 | 2026-12-29 13:35:42 | AnasBedr | [TwinTrace - fast and delayed spike projections with integer calibration](https://github.com/AnasBedr/TwinTrace-NEAT/tree/61e542777aae61326b27f9f8506f8ee44720fe5c) | in evaluation |
 
@@ -63,7 +63,7 @@ Every submission we received, newest first.
 |---|---|---|---|
 | 2026-12-29 13:35:42 | AnasBedr | [TwinTrace - fast and delayed spike projections with integer calibration](https://github.com/AnasBedr/TwinTrace-NEAT/tree/61e542777aae61326b27f9f8506f8ee44720fe5c) | in evaluation |
 | 2026-12-29 09:11:40 | IrajPatel | [V1: Nahata's memory decoder with a lower-power circuit, bit-exact](https://github.com/irajPatel/neat-v1-lowpower-memory-decoder/tree/64d442cb43ccf64dfac3a585f5433f59ecbd21da) | waiting |
-| 2026-12-27 20:25:59 | BANDPASS\_LEAN | [Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)](https://github.com/kgokul-23/bandpass-lean/tree/30ed855d4d3f3331d5b504589632ed1435fffdf9) | in review |
+| 2026-12-27 20:25:59 | BANDPASS\_LEAN | [Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)](https://github.com/kgokul-23/bandpass-lean/tree/30ed855d4d3f3331d5b504589632ed1435fffdf9) | [evaluated](submissions/bandpasslean_1/EVALUATION.md) |
 | 2026-12-27 17:32:01 | Hyper Grey | [Sparse recurrent decoder with event-history correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/9752893a616a52fc8e54db9407c42106edbc3e5f) | in review |
 | 2026-12-27 15:40:57 | Mingyu Jeong | [Phase-split 15-root clocks + 14-bit ternary FB + 2x80 sparse SNN hybrid](https://github.com/rathmango/neat-decoder-v2/tree/4a840d021171d09212c4e23009f6770f68e46efe) | [evaluated](submissions/mingyujeong_2/EVALUATION.md) |
 | 2026-12-27 09:13:00 | Jiachen Li, UT Austin | [filter-bank network with 4-bit float weights, fixed layers used once per bin](https://github.com/utjiachenli2001/neat-spike-decoder/tree/6389f0f3ec9f29412f213f8d89c89f359803c311) | [evaluated](submissions/jiachenli_1/EVALUATION.md) |

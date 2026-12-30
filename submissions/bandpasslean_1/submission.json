@@ -1,0 +1,58 @@
+{
+ "team": "BANDPASS_LEAN",
+ "design": "Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)",
+ "category": "one netlist: hardwired weights + flip-flops, no SRAM",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/neat_fb.v",
+  "rtl/neat_snn.v",
+  "rtl/neat_neuron.v",
+  "rtl/neat_hold.v",
+  "rtl/neat_clkgate.v"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 20,
+ "pipeline": {
+  "train": "pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "Bandpass-filtered (k=11 baseline subtraction) lean PoT3 MLP (P=20, H1=80, H2=40, DB=2,2,1,1) paired with 2x80 block-diagonal 75%-sparse LIF SNN (H=160, G=80, k1=3,4,5,6; k2=4,8; 10-bit W2 readout), built on masiha_3 Apache-2.0 RTL.",
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     3.623099692223629e-05,
+     3.6311941968013924e-05
+    ],
+    "y": [
+     1.3474484306525214e-05,
+     -0.00011351551827754469
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     0.00011567640017301469,
+     -0.00010045959187455301
+    ],
+    "y": [
+     0.000153076878662773,
+     -0.00017541256246895532
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     4.545610317660231e-05,
+     3.6269850729307083e-05
+    ],
+    "y": [
+     3.636456135066914e-05,
+     0.0002551160998031174
+    ]
+   }
+  }
+ }
+}
