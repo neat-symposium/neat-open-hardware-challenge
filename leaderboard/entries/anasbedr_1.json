@@ -1,0 +1,47 @@
+{
+ "id": "anasbedr_1",
+ "team": "AnasBedr",
+ "members": [],
+ "repository": "https://github.com/AnasBedr/TwinTrace-NEAT",
+ "commit": "61e542777aae61326b27f9f8506f8ee44720fe5c",
+ "folder": "submissions/anasbedr_1",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-29T13:35:42Z",
+ "evaluated": "2026-12-30",
+ "design": "TwinTrace - fast and delayed spike projections with integer calibration",
+ "clock_period_ns": 2000,
+ "score_r2_mean": 0.47242574297067574,
+ "p_avg_uW_mean": 1.232481399374989,
+ "cells": 18420,
+ "cell_area_um2": 204338,
+ "die_area_um2": 306494,
+ "utilisation_pct": 50,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "regenerated_copy_evaluated": false,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.5473945287413335,
+   "p_avg_uW": 1.5736102238276113,
+   "e_bin_nJ": 6.294440895310445
+  },
+  "indy_20160630_01": {
+   "r2": 0.3301373553912353,
+   "p_avg_uW": 1.1512111170634771,
+   "e_bin_nJ": 4.6048444682539085
+  },
+  "indy_20170131_02": {
+   "r2": 0.5397453447794585,
+   "p_avg_uW": 0.9726228572338785,
+   "e_bin_nJ": 3.890491428935514
+  }
+ },
+ "challenge_commit": "v1.0-104-g9516e79"
+}

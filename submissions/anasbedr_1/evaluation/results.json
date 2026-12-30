@@ -1,0 +1,160 @@
+{
+ "team": "AnasBedr",
+ "design": "TwinTrace - fast and delayed spike projections with integer calibration",
+ "clock_period_ns": 2000,
+ "score_r2_mean": 0.47242574297067574,
+ "p_avg_uW_mean": 1.232481399374989,
+ "power_cap_uW": 10.0,
+ "eligible": true,
+ "problems": [],
+ "harden": {
+  "cells": 18420,
+  "cell_area_um2": 204338,
+  "die_area_um2": 306494,
+  "utilisation_pct": 50,
+  "hold_margin_ns": 0.3,
+  "setup_ws_ns": 1199.3564612566843,
+  "hold_ws_ns": 0.5712856854245274,
+  "setup_ws_all_corners_ns": 1198.910274326125,
+  "setup_worst_corner": "max_ss_100C_1v60",
+  "hold_ws_all_corners_ns": 0.2843125815250668,
+  "hold_worst_corner": "min_ff_n40C_1v95",
+  "pass": true,
+  "reasons": [],
+  "attempts": [
+   {
+    "run": "u50",
+    "utilisation_pct": 50,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": false,
+    "status": "accepted",
+    "minutes": 6,
+    "reason": ""
+   }
+  ]
+ },
+ "slew_violations": {
+  "corners": {
+   "max_ff_n40C_1v95": {
+    "pins": 51,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "max_ss_100C_1v60": {
+    "pins": 2977,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "max_tt_025C_1v80": {
+    "pins": 189,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "min_ff_n40C_1v95": {
+    "pins": 33,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "min_ss_100C_1v60": {
+    "pins": 1847,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "min_tt_025C_1v80": {
+    "pins": 103,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "nom_ff_n40C_1v95": {
+    "pins": 51,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "nom_ss_100C_1v60": {
+    "pins": 2454,
+    "clock_pins": 0,
+    "macro_pins": 0
+   },
+   "nom_tt_025C_1v80": {
+    "pins": 137,
+    "clock_pins": 0,
+    "macro_pins": 0
+   }
+  },
+  "clock_pins": 0,
+  "macro_pins": 0,
+  "worst": []
+ },
+ "lint_flags": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.5473945287413335,
+   "r2_x": 0.5825538442780589,
+   "r2_y": 0.5122352132046082,
+   "test_bins": 132745,
+   "test_block_bins": 132745,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.012091619823829558,
+   "zero_image_r2": -0.012091619823829558,
+   "block_cycles_per_bin": 21.862699160043693,
+   "block_active_ns_mean": 43725,
+   "p_avg_uW": 1.5736102238276113,
+   "p_leak_uW": 0.08148897000000001,
+   "e_bin_nJ": 6.294440895310445,
+   "cycles_per_bin": 22.7576,
+   "active_ns_mean": 45515,
+   "latency_ns_max": 2000.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20160630_01": {
+   "r2": 0.3301373553912353,
+   "r2_x": 0.27404475315859955,
+   "r2_y": 0.386229957623871,
+   "test_bins": 107444,
+   "test_block_bins": 107444,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.6284526360417917,
+   "zero_image_r2": -0.6284526360417917,
+   "block_cycles_per_bin": 15.75764118982912,
+   "block_active_ns_mean": 31515,
+   "p_avg_uW": 1.1512111170634771,
+   "p_leak_uW": 0.08234620999999999,
+   "e_bin_nJ": 4.6048444682539085,
+   "cycles_per_bin": 16.5268,
+   "active_ns_mean": 33054,
+   "latency_ns_max": 2000.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20170131_02": {
+   "r2": 0.5397453447794585,
+   "r2_x": 0.5211544266671634,
+   "r2_y": 0.5583362628917535,
+   "test_bins": 52116,
+   "test_block_bins": 52116,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.02015597946438996,
+   "zero_image_r2": -0.02015597946438996,
+   "block_cycles_per_bin": 13.41756850103615,
+   "block_active_ns_mean": 26835,
+   "p_avg_uW": 0.9726228572338785,
+   "p_leak_uW": 0.08187414999999999,
+   "e_bin_nJ": 3.890491428935514,
+   "cycles_per_bin": 13.8504,
+   "active_ns_mean": 27701,
+   "latency_ns_max": 2000.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  }
+ },
+ "large_or_binary_files": []
+}

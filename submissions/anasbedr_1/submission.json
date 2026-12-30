@@ -1,0 +1,53 @@
+{
+  "category": "Four signed bytes per channel loaded into flip-flops",
+  "clock_period_ns": 2000,
+  "design": "TwinTrace - fast and delayed spike projections with integer calibration",
+  "notes": "Shared filter shifts selected on validation. Deterministic CPU ridge fits.",
+  "pipeline": {
+    "generate": "pipeline/run.sh generate {session}",
+    "train": "pipeline/run.sh train {data_dir}"
+  },
+  "rtl": [
+    "rtl/neat_decoder.v"
+  ],
+  "sessions": {
+    "indy_20160622_01": {
+      "affine": {
+        "x": [
+          0.00033221196826095574,
+          0.02202752850736447
+        ],
+        "y": [
+          0.00012111939084533769,
+          -0.040130072040411136
+        ]
+      }
+    },
+    "indy_20160630_01": {
+      "affine": {
+        "x": [
+          0.0004649506725255178,
+          0.034787239235832275
+        ],
+        "y": [
+          0.00037093414631519836,
+          0.3158462052216467
+        ]
+      }
+    },
+    "indy_20170131_02": {
+      "affine": {
+        "x": [
+          0.0004156889004556782,
+          -0.06146790022609273
+        ],
+        "y": [
+          0.0002619384215392605,
+          0.027796742321461277
+        ]
+      }
+    }
+  },
+  "team": "AnasBedr",
+  "utilisation_pct": 50
+}
