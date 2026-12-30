@@ -228,7 +228,7 @@
   "id": "hypergrey_5",
   "team": "Hyper Grey",
   "received": "2026-12-27T17:32:01Z",
-  "status": "in evaluation",
+  "status": "in review",
   "design": "Sparse recurrent decoder with event-history correction",
   "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
   "commit": "9752893a616a52fc8e54db9407c42106edbc3e5f"

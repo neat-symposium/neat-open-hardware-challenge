@@ -50,7 +50,7 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 | 2026-12-26 11:12:28 | Nahata, UC San Diego | [Sparse SNN + event-paced filter bank + two gate-free recurrent networks](https://github.com/nahatav/neat-memory-decoder/tree/02d9395bb24a683d9e471bf83247420a2b8280c9) | in review |
 | 2026-12-26 16:01:32 | CityU-Optima-Ruoyu | [Current, an event-driven recurrent decoder with causal velocity correction](https://github.com/THUROI0787/neat-current-decoder/tree/19ab4dde058fab5f31358dcbd08f7d3e241150b9) | in evaluation |
 | 2026-12-27 15:40:57 | Mingyu Jeong | [Phase-split 15-root clocks + 14-bit ternary FB + 2x80 sparse SNN hybrid](https://github.com/rathmango/neat-decoder-v2/tree/4a840d021171d09212c4e23009f6770f68e46efe) | in review |
-| 2026-12-27 17:32:01 | Hyper Grey | [Sparse recurrent decoder with event-history correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/9752893a616a52fc8e54db9407c42106edbc3e5f) | in evaluation |
+| 2026-12-27 17:32:01 | Hyper Grey | [Sparse recurrent decoder with event-history correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/9752893a616a52fc8e54db9407c42106edbc3e5f) | in review |
 | 2026-12-27 20:25:59 | BANDPASS\_LEAN | [Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)](https://github.com/kgokul-23/bandpass-lean/tree/30ed855d4d3f3331d5b504589632ed1435fffdf9) | in review |
 
 ## All submissions
@@ -60,7 +60,7 @@ Every submission we received, newest first.
 | received (UTC) | team | design | status |
 |---|---|---|---|
 | 2026-12-27 20:25:59 | BANDPASS\_LEAN | [Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)](https://github.com/kgokul-23/bandpass-lean/tree/30ed855d4d3f3331d5b504589632ed1435fffdf9) | in review |
-| 2026-12-27 17:32:01 | Hyper Grey | [Sparse recurrent decoder with event-history correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/9752893a616a52fc8e54db9407c42106edbc3e5f) | in evaluation |
+| 2026-12-27 17:32:01 | Hyper Grey | [Sparse recurrent decoder with event-history correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/9752893a616a52fc8e54db9407c42106edbc3e5f) | in review |
 | 2026-12-27 15:40:57 | Mingyu Jeong | [Phase-split 15-root clocks + 14-bit ternary FB + 2x80 sparse SNN hybrid](https://github.com/rathmango/neat-decoder-v2/tree/4a840d021171d09212c4e23009f6770f68e46efe) | in review |
 | 2026-12-27 09:13:00 | Jiachen Li, UT Austin | [filter-bank network with 4-bit float weights, fixed layers used once per bin](https://github.com/utjiachenli2001/neat-spike-decoder/tree/6389f0f3ec9f29412f213f8d89c89f359803c311) | [evaluated](submissions/jiachenli_1/EVALUATION.md) |
 | 2026-12-26 16:01:32 | CityU-Optima-Ruoyu | [Current, an event-driven recurrent decoder with causal velocity correction](https://github.com/THUROI0787/neat-current-decoder/tree/19ab4dde058fab5f31358dcbd08f7d3e241150b9) | in evaluation |
