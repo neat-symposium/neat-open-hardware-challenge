@@ -1,0 +1,47 @@
+{
+ "id": "mingyujeong_2",
+ "team": "Mingyu Jeong",
+ "members": [],
+ "repository": "https://github.com/rathmango/neat-decoder-v2",
+ "commit": "4a840d021171d09212c4e23009f6770f68e46efe",
+ "folder": "submissions/mingyujeong_2",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-27T15:40:57Z",
+ "evaluated": "2026-12-29",
+ "design": "Phase-split 15-root clocks + 14-bit ternary FB + 2x80 sparse SNN hybrid",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7766142378834261,
+ "p_avg_uW_mean": 3.379411279456004,
+ "cells": 215279,
+ "cell_area_um2": 2432980,
+ "die_area_um2": 8071790,
+ "utilisation_pct": 22,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "regenerated_copy_evaluated": false,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8325616298433582,
+   "p_avg_uW": 3.855922978553608,
+   "e_bin_nJ": 15.423691914214434
+  },
+  "indy_20160630_01": {
+   "r2": 0.698623678590233,
+   "p_avg_uW": 3.15722636387839,
+   "e_bin_nJ": 12.62890545551356
+  },
+  "indy_20170131_02": {
+   "r2": 0.798657405216687,
+   "p_avg_uW": 3.125084495936013,
+   "e_bin_nJ": 12.500337983744052
+  }
+ },
+ "challenge_commit": "v1.0-95-g8dc81f1"
+}

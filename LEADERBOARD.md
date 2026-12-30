@@ -27,6 +27,7 @@ Every other eligible entry, ordered by score. An entry that sets no record can s
 
 | received (UTC) | team | design | score R² | power µW | cells | area mm² (utilisation) | clock |
 |---|---|---|---|---|---|---|---|
+| 2026-12-27 15:40:57 | Mingyu Jeong | [Phase-split 15-root clocks + 14-bit ternary FB + 2x80 sparse SNN hybrid](submissions/mingyujeong_2/EVALUATION.md) | 0.7766 | 3.38 | 215 279 | 8.07 (22 %) | 5 MHz |
 | 2026-12-21 20:23:07 | Hyper Grey | [HYPER GREYY](submissions/hypergrey_4/EVALUATION.md) | 0.7748 | 8.51 | 278 067 | 10.67 (20 %) | 5 MHz |
 | 2026-12-20 15:17:56 | IrajPatel | [D2: Hyper Grey 3's three-bank decoder trained with sparse connections](submissions/irajpatel_1/EVALUATION.md) | 0.7702 | 7.27 | 265 994 | 10.35 (20 %) | 5 MHz |
 | 2026-12-25 08:39:39 | Mingyu Jeong | [Sparse QAT hybrid SNN and dual PoT filter bank](submissions/mingyujeong_1/EVALUATION.md) | 0.7699 | 8.13 | 284 741 | 11.04 (20 %) | 5 MHz |
@@ -49,7 +50,6 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 | received (UTC) | team | design | status |
 |---|---|---|---|
 | 2026-12-26 16:01:32 | CityU-Optima-Ruoyu | [Current, an event-driven recurrent decoder with causal velocity correction](https://github.com/THUROI0787/neat-current-decoder/tree/19ab4dde058fab5f31358dcbd08f7d3e241150b9) | in evaluation |
-| 2026-12-27 15:40:57 | Mingyu Jeong | [Phase-split 15-root clocks + 14-bit ternary FB + 2x80 sparse SNN hybrid](https://github.com/rathmango/neat-decoder-v2/tree/4a840d021171d09212c4e23009f6770f68e46efe) | in review |
 | 2026-12-27 17:32:01 | Hyper Grey | [Sparse recurrent decoder with event-history correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/9752893a616a52fc8e54db9407c42106edbc3e5f) | in review |
 | 2026-12-27 20:25:59 | BANDPASS\_LEAN | [Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)](https://github.com/kgokul-23/bandpass-lean/tree/30ed855d4d3f3331d5b504589632ed1435fffdf9) | in review |
 | 2026-12-29 09:11:40 | IrajPatel | [V1: Nahata's memory decoder with a lower-power circuit, bit-exact](https://github.com/irajPatel/neat-v1-lowpower-memory-decoder/tree/64d442cb43ccf64dfac3a585f5433f59ecbd21da) | waiting |
@@ -65,7 +65,7 @@ Every submission we received, newest first.
 | 2026-12-29 09:11:40 | IrajPatel | [V1: Nahata's memory decoder with a lower-power circuit, bit-exact](https://github.com/irajPatel/neat-v1-lowpower-memory-decoder/tree/64d442cb43ccf64dfac3a585f5433f59ecbd21da) | waiting |
 | 2026-12-27 20:25:59 | BANDPASS\_LEAN | [Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)](https://github.com/kgokul-23/bandpass-lean/tree/30ed855d4d3f3331d5b504589632ed1435fffdf9) | in review |
 | 2026-12-27 17:32:01 | Hyper Grey | [Sparse recurrent decoder with event-history correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/9752893a616a52fc8e54db9407c42106edbc3e5f) | in review |
-| 2026-12-27 15:40:57 | Mingyu Jeong | [Phase-split 15-root clocks + 14-bit ternary FB + 2x80 sparse SNN hybrid](https://github.com/rathmango/neat-decoder-v2/tree/4a840d021171d09212c4e23009f6770f68e46efe) | in review |
+| 2026-12-27 15:40:57 | Mingyu Jeong | [Phase-split 15-root clocks + 14-bit ternary FB + 2x80 sparse SNN hybrid](https://github.com/rathmango/neat-decoder-v2/tree/4a840d021171d09212c4e23009f6770f68e46efe) | [evaluated](submissions/mingyujeong_2/EVALUATION.md) |
 | 2026-12-27 09:13:00 | Jiachen Li, UT Austin | [filter-bank network with 4-bit float weights, fixed layers used once per bin](https://github.com/utjiachenli2001/neat-spike-decoder/tree/6389f0f3ec9f29412f213f8d89c89f359803c311) | [evaluated](submissions/jiachenli_1/EVALUATION.md) |
 | 2026-12-26 16:01:32 | CityU-Optima-Ruoyu | [Current, an event-driven recurrent decoder with causal velocity correction](https://github.com/THUROI0787/neat-current-decoder/tree/19ab4dde058fab5f31358dcbd08f7d3e241150b9) | in evaluation |
 | 2026-12-26 14:58:10 | SendaiSpikes | [sparse recurrent SNN 96-240-2, energy-priced spikes, one clock per group](https://github.com/dengzhe-hou/neat-energy-priced-snn/tree/77282632dd740f73eec12f42fcfaae0c9aafce23) | [evaluated](submissions/sendaispikes_1/EVALUATION.md) |

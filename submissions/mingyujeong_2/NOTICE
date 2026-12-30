@@ -1,0 +1,22 @@
+neat-decoder-v2 (Phase-Split Balanced-Depth-2 Hybrid Neural Decoder)
+Copyright 2026 Mingyu Jeong
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
+
+Upstream attributions (NEAT Open Hardware Challenge, Apache-2.0):
+- doublemlabs: activity-paced hybrid (2x80 sparse SNN + two event-counting filter banks)
+- KS^2: hold-safe clock gating, two-bank hybrid, spike-rate-penalized SNN training
+- Hyper Grey: multi-bank temporal filter-bank architecture
+- IrajPatel: D2 sparse-connection training method (cited in pipeline/run_pipeline.sh, snn_train.py)
+- MASIHA: lean filter-bank circuit + sparse SNN hybrid
+- Akshobhya: low-power SNN-FB netlists & shared row decoding
+- smallwave: SNN-FB joint integer read-out
+- J.d'Arc (Bo Chen): GamAM-MLP (Delta-Event PoT3)
+- LibreLane 3.0.16: AREA_0.abc synthesis strategy (pipeline/cells/AREA_0.abc)
+
+Modified files by Mingyu Jeong (2026) relative to upstream doublemlabs Apache-2.0 base
+(retained byte-identical to the locally hardened & measured RTL/pipeline snapshot):
+- rtl/neat_decoder.v, rtl/neat_fb.v, rtl/neat_snn.v, rtl/neat_neuron.v, rtl/neat_clkgate.v, rtl/neat_hold.v
+- pipeline/shared_filter_roms.py, pipeline/hybrid_gen.py, pipeline/run_pipeline.sh, submission.json

@@ -1,0 +1,58 @@
+{
+ "team": "Mingyu Jeong",
+ "design": "Phase-split 15-root clocks + 14-bit ternary FB + 2x80 sparse SNN hybrid",
+ "category": "one netlist: hardwired weights + flip-flops, no SRAM",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/neat_fb.v",
+  "rtl/neat_snn.v",
+  "rtl/neat_neuron.v",
+  "rtl/neat_hold.v",
+  "rtl/neat_clkgate.v"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 22,
+ "pipeline": {
+  "train": "bash pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "bash pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "0-LSB bit-exact hardware redesign of doublemlabs's activity-paced hybrid (Apache-2.0): 15-root phase-split uniform-depth-2 clock partitioning (u_icg_core_ing/filt/nn & u_icg_core_ctrl/nrn), balanced local leaf ICGs (681 total ICGs, 0 depth-3+), explicit N=4/6/8/9/10 neat_hold shields, shifterless 14-bit nz-operand-isolated ternary FB cones with 2-bit {sign, nz} ROMs, and shared 7->97 input-channel decoder. Adapts Apache-2.0 work from doublemlabs, KS^2, Hyper Grey, MASIHA, Akshobhya, smallwave, and J.d'Arc (Bo Chen).",
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     3.0644543e-05,
+     4.837288e-05
+    ],
+    "y": [
+     2.6052107e-05,
+     -6.0914812e-05
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     6.7284168e-05,
+     -8.3986736e-05
+    ],
+    "y": [
+     5.5717324e-05,
+     -0.000105188581
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     4.3199069e-05,
+     -0.000272849154
+    ],
+    "y": [
+     2.3850331e-05,
+     0.000509675285
+    ]
+   }
+  }
+ }
+}
