@@ -255,7 +255,7 @@
   "id": "anasbedr_1",
   "team": "AnasBedr",
   "received": "2026-12-29T13:35:42Z",
-  "status": "waiting",
+  "status": "in evaluation",
   "design": "TwinTrace - fast and delayed spike projections with integer calibration",
   "repository": "https://github.com/AnasBedr/TwinTrace-NEAT",
   "commit": "61e542777aae61326b27f9f8506f8ee44720fe5c"
