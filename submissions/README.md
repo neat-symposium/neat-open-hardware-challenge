@@ -14,4 +14,6 @@ Two designs here are ours:
 The smallest complete design is not here but in [`../submission_template/`](../submission_template/): a linear
 decoder to copy and grow.
 
-[`../TIPS.md`](../TIPS.md) has ten tips for your design, and shows where the power of these designs goes.
+[`../TIPS.md`](../TIPS.md) has ten tips for your design, and shows where the power of these designs goes. What the
+entries taught us is in [`../LESSONS_ALGORITHM.md`](../LESSONS_ALGORITHM.md), on networks and training, and in
+[`../LESSONS_HARDWARE.md`](../LESSONS_HARDWARE.md), on low-power circuits.

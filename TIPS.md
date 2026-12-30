@@ -1,7 +1,8 @@
 # Tips for your design, and where the power goes
 
 The first part of this page holds ten tips from our own designs. The second part shows where the power of the three
-designs of this repository goes, and how to get the same table for yours.
+designs of this repository goes, and how to get the same table for yours. What the entries of the teams taught us
+since then is in [LESSONS_HARDWARE.md](LESSONS_HARDWARE.md) and [LESSONS_ALGORITHM.md](LESSONS_ALGORITHM.md).
 
 ## Ten tips
 

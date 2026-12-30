@@ -175,6 +175,7 @@ An entry that stays within 10 µW and passes the checks is listed on the [leader
 | [`submission_template/`](submission_template/) | the starter design, and the files of a submission |
 | [`submissions/`](submissions/) | every evaluated entry with its files and its report; our two baselines |
 | [`TIPS.md`](TIPS.md) | ten tips for your design, and where the power of our designs goes |
+| [`LESSONS_ALGORITHM.md`](LESSONS_ALGORITHM.md), [`LESSONS_HARDWARE.md`](LESSONS_HARDWARE.md) | what the entries taught us about networks and training, and about low-power circuits |
 | [`env/`](env/SETUP.md) | how to install the tools |
 | [`data/`](data/README.md) | download and preparation of the recordings |
 | [`tb/`](tb/README.md) | the testbench, the simulation script and the scoring |
