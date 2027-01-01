@@ -17,18 +17,19 @@ The files of this folder are the evaluated submission. `evaluation/` holds the f
 ## The design in brief
 
 The first entry of AnasBedr, submitted on 29 December 2026, is a linear decoder. It extends our starter design with a
-second, delayed response for every channel. It scores 0.4724 at 1.23 µW. The record, the first entry of Nahata, UC San
-Diego, is 0.7933 at 9.64 µW. This entry draws 87 % less power, but a power record also needs the record's score, and
-this entry scores 0.3208 lower. So it sets no record. Its circuit is the smallest of all eligible entries so far.
+second, delayed response for every channel. It scores 0.4724 at 1.23 µW. The record in the order of arrival, the
+first entry of salman\_rks, is 0.8058 at 7.37 µW. This entry draws 83 % less power, but a power record also needs the
+record's score, and this entry scores 0.3334 lower. So it sets no record. Its circuit is the smallest of all eligible
+entries so far.
 
-| | AnasBedr, first entry | our starter design, which it builds on | Nahata, UC San Diego, first entry, the record |
+| | AnasBedr, first entry | our starter design, which it builds on | salman\_rks, first entry, the record |
 |---|---|---|---|
-| score R² | 0.4724 | 0.4081 | 0.7933 |
-| average power | 1.23 µW | 0.59 µW | 9.64 µW |
-| standard cells | 18 420 | 7 963 | 256 872 |
-| area of the die | 0.31 mm² at 50 % utilisation | 0.14 mm² at 50 % utilisation | 9.39 mm² at 20 % utilisation |
-| clock cycles per bin in the power window, mean of the sessions | 18 | 18 | 150 |
-| loaded for each session | 0.4 kB: two weights per channel and axis | 0.2 kB: one weight per channel and axis | 3.2 kB: input weights and threshold of one bank, two thresholds, bias row, read-outs |
+| score R² | 0.4724 | 0.4081 | 0.8058 |
+| average power | 1.23 µW | 0.59 µW | 7.37 µW |
+| standard cells | 18 420 | 7 963 | 102 388 |
+| area of the die | 0.31 mm² at 50 % utilisation | 0.14 mm² at 50 % utilisation | 3.24 mm² at 30 % utilisation |
+| clock cycles per bin in the power window, mean of the sessions | 18 | 18 | 203 |
+| loaded for each session | 0.4 kB: two weights per channel and axis | 0.2 kB: one weight per channel and axis | 2.6 kB: loaded part of the input weights, read-outs, means of the filters, pace |
 
 ### The network
 
