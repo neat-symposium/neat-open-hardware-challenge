@@ -1,0 +1,47 @@
+{
+ "id": "salmanrks_1",
+ "team": "salman_rks",
+ "members": [],
+ "repository": "https://github.com/MMSalman26/salman-rks-neat-decoder",
+ "commit": "c7ab512bdc6a0479e77de87db56110fad81a5f48",
+ "folder": "submissions/salmanrks_1",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-28T15:57:00Z",
+ "evaluated": "2027-01-01",
+ "design": "Filter bank and one engine for a small ReLU network with a gated recurrent part",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.8058165182505369,
+ "p_avg_uW_mean": 7.3728276874339995,
+ "cells": 102388,
+ "cell_area_um2": 1056810,
+ "die_area_um2": 3239580,
+ "utilisation_pct": 30,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "identical",
+  "indy_20160630_01": "identical",
+  "indy_20170131_02": "identical"
+ },
+ "regenerated_copy_evaluated": false,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8513901410569098,
+   "p_avg_uW": 7.132778838098,
+   "e_bin_nJ": 28.531115352391996
+  },
+  "indy_20160630_01": {
+   "r2": 0.7374623218385361,
+   "p_avg_uW": 7.273720080735998,
+   "e_bin_nJ": 29.094880322943993
+  },
+  "indy_20170131_02": {
+   "r2": 0.8285970918561649,
+   "p_avg_uW": 7.711984143468,
+   "e_bin_nJ": 30.847936573871998
+  }
+ },
+ "challenge_commit": "v1.0-115-gb6292f3"
+}

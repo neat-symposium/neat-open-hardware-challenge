@@ -1,0 +1,54 @@
+{
+ "team": "salman_rks",
+ "design": "Filter bank and one engine for a small ReLU network with a gated recurrent part",
+ "category": "hardwired hidden weights, loaded read-in and read-out in flip-flops",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/fbn.v"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 30,
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     6.454941061676182e-05,
+     0.003482996630726283
+    ],
+    "y": [
+     3.351883104799453e-05,
+     -5.901549718699762e-05
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     0.00015010656914128318,
+     0.009781633486202843
+    ],
+    "y": [
+     0.00010627030588736922,
+     0.00032608581216802694
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     0.00015724662627173436,
+     0.002388013911586115
+    ],
+    "y": [
+     8.806881745216306e-05,
+     0.0005947472535028245
+    ]
+   }
+  }
+ },
+ "pipeline": {
+  "train": "bash pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "bash pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "The training takes about 45 minutes on two CPU threads (three PyTorch steps one after the other, a fourth beside them) and needs no GPU."
+}

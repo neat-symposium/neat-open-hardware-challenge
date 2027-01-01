@@ -4,7 +4,7 @@ Submissions are still very welcome. The challenge goes on, and every record stil
 awarded, and we will award prizes again as soon as we find new sponsors. Record holders are still invited to present at
 the next NEAT symposium.
 
-**Current record: 0.7933 at 9.64 µW (Nahata, UC San Diego).** The next record needs a score of 0.8033 or more, or at least the record's score at 8.67 µW or less. The comparison uses the unrounded numbers.
+**Current record: 0.8058 at 7.37 µW (salman\_rks), provisional.** The next record needs a score of 0.8159 or more, or at least the record's score at 6.63 µW or less. The comparison uses the unrounded numbers. A provisional record becomes final once every submission received before it has been evaluated.
 
 ## Records
 
@@ -12,6 +12,7 @@ The records, newest first. The first row is the current record. A record is an e
 
 | received (UTC) | team | design | score R² | power µW | cells | area mm² (utilisation) | clock | improvement |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-28 15:57:00 | salman\_rks | [Filter bank and one engine for a small ReLU network with a gated recurrent part](submissions/salmanrks_1/EVALUATION.md) | 0.8058 | 7.37 | 102 388 | 3.24 (30 %) | 5 MHz | +0.013 R² (provisional) |
 | 2026-12-26 11:12:28 | Nahata, UC San Diego | [Sparse SNN + event-paced filter bank + two gate-free recurrent networks](submissions/nahata_1/EVALUATION.md) | 0.7933 | 9.64 | 256 872 | 9.39 (20 %) | 5 MHz | +0.017 R² |
 | 2026-12-23 20:03:03 | doublemlabs | [Activity-paced hybrid: 2x80 sparse SNN + two event-counting filter banks](submissions/doublemlabs_1/EVALUATION.md) | 0.7766 | 4.06 | 220 187 | 8.83 (20 %) | 5 MHz | 46 % less power |
 | 2026-12-21 16:45:52 | KS^2 | [Two-bank hybrid, hold-safe clock gating: 3x80 SNN + two 20-wide filter banks](submissions/ks2_2/EVALUATION.md) | 0.7756 | 7.48 | 262 971 | 10.34 (20 %) | 5 MHz | +0.013 R² |
@@ -52,7 +53,6 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 | received (UTC) | team | design | status |
 |---|---|---|---|
 | 2026-12-26 16:01:32 | CityU-Optima-Ruoyu | [Current, an event-driven recurrent decoder with causal velocity correction](https://github.com/THUROI0787/neat-current-decoder/tree/19ab4dde058fab5f31358dcbd08f7d3e241150b9) | in evaluation |
-| 2026-12-28 15:57:00 | salman\_rks | [Filter bank and one engine for a small ReLU network with a gated recurrent part](https://github.com/MMSalman26/salman-rks-neat-decoder/tree/c7ab512bdc6a0479e77de87db56110fad81a5f48) | in review |
 | 2026-12-29 09:11:40 | IrajPatel | [V1: Nahata's memory decoder with a lower-power circuit, bit-exact](https://github.com/irajPatel/neat-v1-lowpower-memory-decoder/tree/64d442cb43ccf64dfac3a585f5433f59ecbd21da) | in evaluation |
 
 ## All submissions
@@ -63,7 +63,7 @@ Every submission we received, newest first.
 |---|---|---|---|
 | 2026-12-29 13:35:42 | AnasBedr | [TwinTrace - fast and delayed spike projections with integer calibration](https://github.com/AnasBedr/TwinTrace-NEAT/tree/61e542777aae61326b27f9f8506f8ee44720fe5c) | [evaluated](submissions/anasbedr_1/EVALUATION.md) |
 | 2026-12-29 09:11:40 | IrajPatel | [V1: Nahata's memory decoder with a lower-power circuit, bit-exact](https://github.com/irajPatel/neat-v1-lowpower-memory-decoder/tree/64d442cb43ccf64dfac3a585f5433f59ecbd21da) | in evaluation |
-| 2026-12-28 15:57:00 | salman\_rks | [Filter bank and one engine for a small ReLU network with a gated recurrent part](https://github.com/MMSalman26/salman-rks-neat-decoder/tree/c7ab512bdc6a0479e77de87db56110fad81a5f48) | in review |
+| 2026-12-28 15:57:00 | salman\_rks | [Filter bank and one engine for a small ReLU network with a gated recurrent part](https://github.com/MMSalman26/salman-rks-neat-decoder/tree/c7ab512bdc6a0479e77de87db56110fad81a5f48) | [evaluated](submissions/salmanrks_1/EVALUATION.md) |
 | 2026-12-27 20:25:59 | BANDPASS\_LEAN | [Lean Bandpass + 2x80-Neuron LIF (20/80/40, DB 2-2-1-1)](https://github.com/kgokul-23/bandpass-lean/tree/30ed855d4d3f3331d5b504589632ed1435fffdf9) | [evaluated](submissions/bandpasslean_1/EVALUATION.md) |
 | 2026-12-27 17:32:01 | Hyper Grey | [Sparse recurrent decoder with event-history correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/9752893a616a52fc8e54db9407c42106edbc3e5f) | [evaluated](submissions/hypergrey_5/EVALUATION.md) |
 | 2026-12-27 15:40:57 | Mingyu Jeong | [Phase-split 15-root clocks + 14-bit ternary FB + 2x80 sparse SNN hybrid](https://github.com/rathmango/neat-decoder-v2/tree/4a840d021171d09212c4e23009f6770f68e46efe) | [evaluated](submissions/mingyujeong_2/EVALUATION.md) |
