@@ -246,7 +246,7 @@
   "id": "irajpatel_2",
   "team": "IrajPatel",
   "received": "2026-12-29T09:11:40Z",
-  "status": "in evaluation",
+  "status": "in review",
   "design": "V1: Nahata's memory decoder with a lower-power circuit, bit-exact",
   "repository": "https://github.com/irajPatel/neat-v1-lowpower-memory-decoder",
   "commit": "64d442cb43ccf64dfac3a585f5433f59ecbd21da"
