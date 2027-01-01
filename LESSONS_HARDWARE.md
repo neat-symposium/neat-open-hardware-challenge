@@ -4,8 +4,8 @@ This file collects what the entries of the NEAT Open Hardware Challenge taught u
 draws little power on the open sky130 process. The networks and their training are in
 [LESSONS_ALGORITHM.md](LESSONS_ALGORITHM.md).
 
-**Covers:** the 27 team entries and our 3 own designs published up to 30 December 2026. The last entry covered is
-AnasBedr's first. Entries that are still in evaluation are not in this file.
+**Covers:** the 28 team entries and our 3 own designs published up to 1 January 2027. The last entry covered is
+the first of salman\_rks. Entries that are still in evaluation are not in this file.
 
 **Where the numbers come from.** Each statement carries one of three marks.
 
@@ -42,6 +42,7 @@ them, and a blank means that the note does not give the number.
 
 | entry | total | logic | clock trees behind gates | flip-flops | delay cells for hold | leakage |
 |---|---|---|---|---|---|---|
+| salman\_rks | 7.37 | 5.72 with its buffers | 1.05 | 0.61 | | 0.49 |
 | Nahata, UC San Diego | 9.64 | 2.8 | 1.9 | 1.1 | | 1.15 |
 | Mingyu Jeong, 1st | 8.13 | 3.0 | 1.8 | 1.2 | 0.54 | 1.28 |
 | BANDPASS\_LEAN | 4.62 | 1.85 | 0.88 | | 0.29 | 0.80 |
@@ -49,18 +50,18 @@ them, and a blank means that the note does not give the number.
 | doublemlabs | 4.06 | 1.24 | 1.06 | | 0.19 | 1.00 |
 | Mingyu Jeong, 2nd | 3.38 | | 0.63 | | 0.27 | 1.01 |
 
-In these hybrids of 150 000 to 285 000 cells, logic takes about 30 to 40 %, the clock trees behind the clock gates
+In the hybrids of 150 000 to 285 000 cells, logic takes about 30 to 40 %, the clock trees behind the clock gates
 20 to 25 %, leakage 12 to 30 % and the delay cells for hold 4 to 8 %. Buffers and inverters take most of the rest:
 2.7 µW in Nahata's circuit. [`TIPS.md`](TIPS.md#the-same-table-for-your-design) shows how to get this split for your
 own design.
 
 Three numbers help to size a design [M]:
 
-- **Leakage:** 2.7 to 4.7 nW per 1000 cells, without a memory block. A circuit of 250 000 cells leaks about 1 µW,
+- **Leakage:** 2.7 to 4.8 nW per 1000 cells, without a memory block. A circuit of 250 000 cells leaks about 1 µW,
   a tenth of the limit.
-- **Switching energy per working clock cycle:** 0.08 to 0.09 nJ in the two circuits that draw least, 0.18 to
+- **Switching energy per working clock cycle:** 0.08 to 0.09 nJ in the two circuits that draw least, 0.14 to
   0.33 nJ in the lean designs, 0.4 to 0.6 nJ in the large hybrids and in the baseline.
-- **The busiest session** is the first for every entry. Where the work follows the events it draws 11 to 28 % more
+- **The busiest session** is the first for every entry but one. In all but two entries it draws 11 to 28 % more
   than the mean. The limit applies to the mean, and four eligible entries draw 9.7 to 10.8 µW in their first session.
 
 ## Lessons
@@ -137,6 +138,9 @@ Many small gates in two levels make many small clock trees, and their clocks arr
   clock trees were built, the clock wire into three critical gates delayed the clock by 0.18 ns, not 1.86 ns [M].
 - **The failure was close to the edge.** IrajPatel's first entry kept the failing Verilog byte for byte, with
   sparser weights and 8 283 fewer cells after synthesis. Its layout was accepted with a margin of 0.4 ns [M].
+- **Keep a register pair under one gate.** In the first layout of salman\_rks, every failing path ran between two
+  registers of one chain that sit behind two different clock gates. It failed by 0.077 ns, and the margin of 0.4 ns
+  closed it [M].
 - A hold failure does not depend on the clock period. A slower clock does not repair it [O].
 
 ### 5. Put your own delay cells where the hold repair would put many
@@ -169,6 +173,10 @@ eligible entries, and they draw 0.02 to 0.43 µW [M].
 - **Flip-flops leak all the time.** The smallest circuits leak least: 0.08 µW for 18 420 cells [M].
 - **No memory block for this budget.** One SRAM22 block leaks 2.3 µW. With its switching it takes 38 % of the
   alternative baseline's power [O].
+- **Constants for bits that the sessions share.** Where the three images hold the same bit, a constant can take the
+  place of a loaded bit. The rules allow it: how much a design makes loadable is its own choice. salman\_rks wires 710
+  of the 1 600 bits of its read-outs and 1 563 of the 2 112 bits of its filter means, and loads 2.6 kB per session
+  [M]. Hyper Grey's fifth entry wires 7 005 of 19 664 bits. No entry measured the gain alone.
 
 ### 7. Cheap arithmetic
 
@@ -204,12 +212,17 @@ things [M]:
 | Mingyu Jeong, 2nd, gates per phase | 52 | 0.18 nJ | 3.38 µW |
 | doublemlabs, steps on demand | 52 | 0.23 nJ | 4.06 µW |
 | Nahata, one value per cycle | 150 | 0.23 nJ | 9.64 µW |
+| salman\_rks, one engine for all layers | 203 | 0.14 nJ | 7.37 µW |
 | baseline | 35 | 0.60 nJ | 5.99 µW |
 | Bandpass-16, own multiplier per unit, not eligible | 146 | 0.75 nJ | 27.54 µW |
 
-- **A serial engine saves cells, not power.** Nahata's recurrent networks handle one value per clock cycle, so
-  rounding, clamp and comparison exist once. A step takes 419 or 467 cycles. Each cycle is cheap, but there are three
-  times as many, and the circuit draws 2.4 times the power of the record before it [M].
+- **A serial engine saves cells first.** Nahata's recurrent networks handle one value per clock cycle, so rounding,
+  clamp and comparison exist once. A step takes 419 or 467 cycles. Each cycle is cheap, but there are three times as
+  many, and the circuit draws 2.4 times the power of the record before it [M].
+- **One engine for every layer saves power too.** In the circuit of salman\_rks one engine computes all layers, one
+  unit per cycle through one tree of adders, and it runs only after enough input events. Against Nahata's record it
+  has 102 388 cells in place of 256 872 and leaks 0.49 µW in place of 1.15 µW. It works 203 clock cycles per bin in
+  place of 150, but spends 29.5 nJ per bin in place of 38.6 nJ [M].
 - **Serial work without shared hardware is the worst case.** Bandpass-16 scans one value per cycle but gives every
   unit its own multiplier, so every cycle toggles all of them [M].
 - **Share a little.** Hyper Grey updates 20 filter channels with 5 sets of adders in 4 cycles.
@@ -222,6 +235,8 @@ things [M]:
 - **Two layouts show it.** Hyper Grey's fifth entry had 238 423 cells after synthesis and 341 257 in the layout. Its
   second entry had 335 513 after synthesis, 462 269 before routing, and could not be routed in 8 hours [M]. A
   synthesis-only run takes minutes and gives the first number.
+- **The synthesis count can also be too high.** salman\_rks has 125 327 cells after synthesis and 102 388 in the
+  layout. The flow removed the constant cells on unused inputs of its weight tables [M].
 - **An estimate before layout misses more than half of the power.** We measured 7.27 µW for IrajPatel's first entry
   after layout, 2.6 times the team's estimate. The estimate left out the clock trees, 1.9 µW, and the buffers and
   delay cells, 1.6 µW [M].
@@ -290,6 +305,7 @@ its parts come from, and it links to the full report of the evaluation.
 | SendaiSpikes | [1st](submissions/sendaispikes_1/EVALUATION.md) |
 | Jiachen Li, UT Austin | [1st](submissions/jiachenli_1/EVALUATION.md) |
 | BANDPASS\_LEAN | [1st](submissions/bandpasslean_1/EVALUATION.md) |
+| salman\_rks | [1st](submissions/salmanrks_1/EVALUATION.md) |
 | AnasBedr | [1st](submissions/anasbedr_1/EVALUATION.md) |
 
 Our own designs are the [baseline](submissions/baseline/README.md), the
@@ -299,3 +315,5 @@ Our own designs are the [baseline](submissions/baseline/README.md), the
 ## Changes of this file
 
 - 31 December 2026: first version, from the 27 team entries and 3 own designs published up to 30 December 2026.
+- 1 January 2027: the first entry of salman\_rks, a new record. Changed: the power table, the three numbers, and
+  lessons 4, 6, 8 and 9.

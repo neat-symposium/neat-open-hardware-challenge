@@ -3,8 +3,8 @@
 This file collects what the entries of the NEAT Open Hardware Challenge taught us about the decoder itself: the kind
 of network, its training and its read-out. The circuits are in [LESSONS_HARDWARE.md](LESSONS_HARDWARE.md).
 
-**Covers:** the 27 team entries and our 3 own designs published up to 30 December 2026. The last entry covered is
-AnasBedr's first. Entries that are still in evaluation are not in this file.
+**Covers:** the 28 team entries and our 3 own designs published up to 1 January 2027. The last entry covered is
+the first of salman\_rks. Entries that are still in evaluation are not in this file.
 
 **Where the numbers come from.** Each statement carries one of three marks.
 
@@ -23,8 +23,8 @@ pairs.
 
 The circuit receives the spikes of 96 electrodes and gives the velocity of the hand in x and y every 4 ms. There are
 3 recording sessions. One circuit must serve all three, with a small image of numbers loaded for each session. The
-score is the mean R² of the three test blocks. The second session is the hardest for every one of the 29 evaluated
-designs: the record scores 0.835, 0.726 and 0.818 in the three sessions [M].
+score is the mean R² of the three test blocks. The second session is the hardest for every one of the 30 evaluated
+designs: the record scores 0.851, 0.737 and 0.829 in the three sessions [M].
 
 ## The chain of records
 
@@ -38,9 +38,12 @@ designs: the record scores 0.835, 0.726 and 0.818 in the three sessions [M].
 | 21 Dec | KS^2, 2nd | 0.7756 | 7.48 | the network of Hyper Grey's 3rd entry: 3 spiking networks, 2 filter banks, a grouped read-out, pruning |
 | 23 Dec | doublemlabs | 0.7766 | 4.06 | filter banks that step only when enough events have arrived |
 | 26 Dec | Nahata, UC San Diego | 0.7933 | 9.64 | 2 small recurrent networks that step on event counts |
+| 28 Dec | salman\_rks | 0.8058 | 7.37 | a ReLU network and gated recurrent units on one filter bank, one engine for both |
 
-Four steps raised the score: the filter-bank network (+0.019), the hybrid (+0.017), the larger hybrid with a better
-read-out (+0.013) and the recurrent networks (+0.017). The other three records kept the score and cut the power.
+Five steps raised the score: the filter-bank network (+0.019), the hybrid (+0.017), the larger hybrid with a better
+read-out (+0.013), the recurrent networks (+0.017) and the gated recurrent units (+0.013). The other three records
+kept the score and cut the power. The last record is provisional while a submission that arrived before it is still
+in evaluation.
 
 ## Lessons
 
@@ -81,10 +84,10 @@ Along the frontier of score against power, the price of accuracy rises fast [M]:
 | Jiachen Li, UT Austin | 0.6810 | 0.47 |
 | SendaiSpikes | 0.7360 | 2.70 |
 | Mingyu Jeong, 2nd | 0.7766 | 3.38 |
-| Nahata, UC San Diego | 0.7933 | 9.64 |
+| salman\_rks | 0.8058 | 7.37 |
 
-Every other eligible entry is matched or beaten by one of these four in both score and power. The last 0.017 of score
-costs 6.3 µW.
+Every other eligible entry is matched or beaten by one of these four in both score and power. The last 0.029 of score
+costs 4.0 µW.
 
 ### 4. Join decoders of different kinds with one read-out
 
@@ -96,6 +99,8 @@ This is the idea behind every record since smallwave's.
   with two of them 0.7628 [T].
 - Nahata, on the test block before the read-out was rounded: the parts taken from doublemlabs 0.773, the new
   recurrent networks 0.777, all four parts 0.794 [T].
+- salman\_rks: networks of one kind stop near 0.80, however many are averaged, and a recurrent part beside the ReLU
+  network brought 0.806 [T].
 
 Fit the joint read-out by ridge regression on the exact integer outputs of the circuit's model, on the training and
 validation blocks.
@@ -152,7 +157,8 @@ In these circuits every hidden spike costs a clock cycle, so fewer spikes mean l
   6 signals per bin, not 13 to 16, at a cost of 0.0001 in R² [T].
 - **Steps on demand.** doublemlabs' filter banks do a full step only when the count of input events reaches a
   threshold, 4 times the mean number of events per bin. A bank then steps in 22 to 26 % of the bins. The entry scored
-  0.0010 above the record with 46 % less power [M].
+  0.0010 above the record with 46 % less power [M]. salman\_rks loads such thresholds for each session. A denser pace
+  gave it 0.0002 more for about 1 µW [T].
 
 ### 9. Recurrent networks that step on events
 
@@ -164,6 +170,11 @@ two signals. The weights are 0 or ±1, ±2 or ±4 times a power of two, and thre
 This gave +0.0166, as much as the first hybrid gave, and most of it in the second and third sessions: +0.027 and
 +0.020 [M]. Our retraining gave other networks, as other seeds would, and the same score. So the gain does not hang
 on one lucky pair of seeds [M]. The price is power: 2.4 times that of the record before it.
+
+salman\_rks went one step further with gates. Beside a ReLU network of 160 and 64 units, 96 gated recurrent units
+with a reset gate and an update gate read the same filter bank. Their gates are small tables, and their sums are
+divided by the total of their input layer. One read-out mixes the two parts. The entry scored 0.0126 above Nahata's
+record, higher in every session, with 24 % less power [M]. Our retraining gave the team's files bit for bit [M].
 
 ### 10. The read-out carries several small gains
 
@@ -201,7 +212,7 @@ Report the spread of a recipe over many seeds. Three seeds of the baseline sugge
 
 ### 13. A training that others can repeat
 
-Our retraining gave the team's files bit for bit for 21 of the 27 entries [M]. For the other 6 our computer gave
+Our retraining gave the team's files bit for bit for 22 of the 28 entries [M]. For the other 6 our computer gave
 other weights. Where we know the reason, the team had trained on another kind of processor, such as an AMD processor
 or a Mac. Our scores of these 6 differ from the teams' own by 0.0001 to 0.004. What made a training repeatable:
 
@@ -237,6 +248,7 @@ its parts come from, and it links to the full report of the evaluation.
 | SendaiSpikes | [1st](submissions/sendaispikes_1/EVALUATION.md) |
 | Jiachen Li, UT Austin | [1st](submissions/jiachenli_1/EVALUATION.md) |
 | BANDPASS\_LEAN | [1st](submissions/bandpasslean_1/EVALUATION.md) |
+| salman\_rks | [1st](submissions/salmanrks_1/EVALUATION.md) |
 | AnasBedr | [1st](submissions/anasbedr_1/EVALUATION.md) |
 
 Our own designs are the [baseline](submissions/baseline/README.md), the
@@ -246,3 +258,5 @@ Our own designs are the [baseline](submissions/baseline/README.md), the
 ## Changes of this file
 
 - 31 December 2026: first version, from the 27 team entries and 3 own designs published up to 30 December 2026.
+- 1 January 2027: the first entry of salman\_rks, a new record. Changed: the chain of records, the frontier, and
+  lessons 4, 8, 9 and 13.
