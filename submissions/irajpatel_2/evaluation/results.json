@@ -1,0 +1,283 @@
+{
+ "team": "IrajPatel",
+ "design": "V1: Nahata's memory decoder with a lower-power circuit, bit-exact",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7932539114058598,
+ "p_avg_uW_mean": 8.742132948214378,
+ "power_cap_uW": 10.0,
+ "eligible": true,
+ "problems": [],
+ "harden": {
+  "cells": 244865,
+  "cell_area_um2": 2568310,
+  "die_area_um2": 8925640,
+  "utilisation_pct": 20,
+  "hold_margin_ns": 0.3,
+  "setup_ws_ns": 115.78054426308881,
+  "hold_ws_ns": 0.3036895179775456,
+  "setup_ws_all_corners_ns": 112.03870859298212,
+  "setup_worst_corner": "max_ss_100C_1v60",
+  "hold_ws_all_corners_ns": 0.03395817057000739,
+  "hold_worst_corner": "max_ff_n40C_1v95",
+  "pass": true,
+  "reasons": [],
+  "attempts": [
+   {
+    "run": "u28",
+    "utilisation_pct": 28,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": false,
+    "status": "failed",
+    "minutes": 29,
+    "reason": "a clock gate lost its clock in clock-tree synthesis (OpenROAD #9816)"
+   },
+   {
+    "run": "u28_firm",
+    "utilisation_pct": 28,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": true,
+    "status": "stopped",
+    "minutes": 522,
+    "reason": "global routing and the repair after it took longer than 8 h"
+   },
+   {
+    "run": "u20_firm",
+    "utilisation_pct": 20,
+    "hold_margin_ns": 0.3,
+    "clock_gates_fixed_before_cts": true,
+    "status": "accepted",
+    "minutes": 311,
+    "reason": ""
+   }
+  ]
+ },
+ "slew_violations": {
+  "corners": {
+   "max_ff_n40C_1v95": {
+    "pins": 2095,
+    "clock_pins": 3,
+    "macro_pins": 0
+   },
+   "max_ss_100C_1v60": {
+    "pins": 68175,
+    "clock_pins": 10,
+    "macro_pins": 0
+   },
+   "max_tt_025C_1v80": {
+    "pins": 7863,
+    "clock_pins": 7,
+    "macro_pins": 0
+   },
+   "min_ff_n40C_1v95": {
+    "pins": 793,
+    "clock_pins": 1,
+    "macro_pins": 0
+   },
+   "min_ss_100C_1v60": {
+    "pins": 42779,
+    "clock_pins": 5,
+    "macro_pins": 0
+   },
+   "min_tt_025C_1v80": {
+    "pins": 3488,
+    "clock_pins": 1,
+    "macro_pins": 0
+   },
+   "nom_ff_n40C_1v95": {
+    "pins": 1440,
+    "clock_pins": 1,
+    "macro_pins": 0
+   },
+   "nom_ss_100C_1v60": {
+    "pins": 55686,
+    "clock_pins": 8,
+    "macro_pins": 0
+   },
+   "nom_tt_025C_1v80": {
+    "pins": 5257,
+    "clock_pins": 3,
+    "macro_pins": 0
+   }
+  },
+  "clock_pins": 10,
+  "macro_pins": 0,
+  "worst": [
+   {
+    "pin": "clk",
+    "cell": "port",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 2.841015,
+    "limit_ns": 0.75,
+    "slack_ns": -2.091015,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "u_mem_a.u_icg_rp1/CLK",
+    "cell": "sky130_fd_sc_hd__dlclkp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 1.283606,
+    "limit_ns": 0.75,
+    "slack_ns": -0.533606,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "u_mem_a.u_icg_rpu/CLK",
+    "cell": "sky130_fd_sc_hd__dlclkp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 1.277405,
+    "limit_ns": 0.75,
+    "slack_ns": -0.527405,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "u_mem_b.u_icg_rpu/CLK",
+    "cell": "sky130_fd_sc_hd__dlclkp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 1.178313,
+    "limit_ns": 0.75,
+    "slack_ns": -0.428313,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "u_mem_b.u_icg_rp2/CLK",
+    "cell": "sky130_fd_sc_hd__dlclkp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 1.125464,
+    "limit_ns": 0.75,
+    "slack_ns": -0.375464,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "u_mem_b.u_icg_rp1/CLK",
+    "cell": "sky130_fd_sc_hd__dlclkp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.922478,
+    "limit_ns": 0.75,
+    "slack_ns": -0.172478,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "u_mem_b.u_icg_core/CLK",
+    "cell": "sky130_fd_sc_hd__dlclkp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.917164,
+    "limit_ns": 0.75,
+    "slack_ns": -0.167164,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "u_fb_a.u_icg_wr/CLK",
+    "cell": "sky130_fd_sc_hd__dlclkp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.906833,
+    "limit_ns": 0.75,
+    "slack_ns": -0.156833,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_206776_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.882388,
+    "limit_ns": 0.75,
+    "slack_ns": -0.132388,
+    "clock": true,
+    "macro": false
+   },
+   {
+    "pin": "_206773_/CLK",
+    "cell": "sky130_fd_sc_hd__dfxtp_1",
+    "corner": "max_ss_100C_1v60",
+    "slew_ns": 0.881982,
+    "limit_ns": 0.75,
+    "slack_ns": -0.131982,
+    "clock": true,
+    "macro": false
+   }
+  ]
+ },
+ "lint_flags": [
+  "FLAG rtl/neat_decoder.v: includes of other files: neat_mem2_config.vh, neat_mem_config.vh; code that depends on NEAT_SYNTH (check that both branches are equivalent)",
+  "FLAG rtl/neat_fb.v: 307 numeric literals outside index brackets; code that depends on NEAT_SYNTH (check that both branches are equivalent)",
+  "FLAG rtl/neat_mem.v: includes of other files: neat_mem2_config.vh, neat_mem_config.vh; code that depends on NEAT_SYNTH (check that both branches are equivalent)"
+ ],
+ "regeneration": {
+  "indy_20160622_01": "different",
+  "indy_20160630_01": "different",
+  "indy_20170131_02": "different"
+ },
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8353979127683107,
+   "r2_x": 0.8400750477562023,
+   "r2_y": 0.8307207777804189,
+   "test_bins": 132745,
+   "test_block_bins": 132745,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.002080558579533265,
+   "zero_image_r2": 0.010070014411450945,
+   "block_cycles_per_bin": 136.83367358469246,
+   "block_active_ns_mean": 27367,
+   "p_avg_uW": 9.76985972881919,
+   "p_leak_uW": 1.090191,
+   "e_bin_nJ": 39.07943891527677,
+   "cycles_per_bin": 144.3552,
+   "active_ns_mean": 28871,
+   "latency_ns_max": 79800.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20160630_01": {
+   "r2": 0.725970233507727,
+   "r2_x": 0.6468545809599389,
+   "r2_y": 0.8050858860555152,
+   "test_bins": 107444,
+   "test_block_bins": 107444,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0018403644346414172,
+   "zero_image_r2": 0.016096184935071867,
+   "block_cycles_per_bin": 114.9743866572354,
+   "block_active_ns_mean": 22995,
+   "p_avg_uW": 8.269181580063957,
+   "p_leak_uW": 1.091223,
+   "e_bin_nJ": 33.07672632025583,
+   "cycles_per_bin": 122.684,
+   "active_ns_mean": 24537,
+   "latency_ns_max": 79600.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  },
+  "indy_20170131_02": {
+   "r2": 0.8183935879415418,
+   "r2_x": 0.8221321676578685,
+   "r2_y": 0.8146550082252152,
+   "test_bins": 52116,
+   "test_block_bins": 52116,
+   "real_time_met": true,
+   "synth_view_equals_rtl": true,
+   "empty_stream_r2": -0.0004545422788860276,
+   "zero_image_r2": 0.03774134082505054,
+   "block_cycles_per_bin": 109.27032005526134,
+   "block_active_ns_mean": 21854,
+   "p_avg_uW": 8.187357535759986,
+   "p_leak_uW": 1.09083,
+   "e_bin_nJ": 32.749430143039945,
+   "cycles_per_bin": 115.31,
+   "active_ns_mean": 23062,
+   "latency_ns_max": 82000.0,
+   "gls_real_time_met": true,
+   "gls_equals_rtl": true
+  }
+ },
+ "large_or_binary_files": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "irajpatel_2",
+ "team": "IrajPatel",
+ "members": [],
+ "repository": "https://github.com/irajPatel/neat-v1-lowpower-memory-decoder",
+ "commit": "64d442cb43ccf64dfac3a585f5433f59ecbd21da",
+ "folder": "submissions/irajpatel_2",
+ "organisers": false,
+ "baseline": false,
+ "received": "2026-12-29T09:11:40Z",
+ "evaluated": "2027-01-01",
+ "design": "V1: Nahata's memory decoder with a lower-power circuit, bit-exact",
+ "clock_period_ns": 200,
+ "score_r2_mean": 0.7932539114058598,
+ "p_avg_uW_mean": 8.742132948214378,
+ "cells": 244865,
+ "cell_area_um2": 2568310,
+ "die_area_um2": 8925640,
+ "utilisation_pct": 20,
+ "eligible": true,
+ "problems": [],
+ "regeneration": {
+  "indy_20160622_01": "different",
+  "indy_20160630_01": "different",
+  "indy_20170131_02": "different"
+ },
+ "regenerated_copy_evaluated": true,
+ "no_record": null,
+ "sessions": {
+  "indy_20160622_01": {
+   "r2": 0.8353979127683107,
+   "p_avg_uW": 9.76985972881919,
+   "e_bin_nJ": 39.07943891527677
+  },
+  "indy_20160630_01": {
+   "r2": 0.725970233507727,
+   "p_avg_uW": 8.269181580063957,
+   "e_bin_nJ": 33.07672632025583
+  },
+  "indy_20170131_02": {
+   "r2": 0.8183935879415418,
+   "p_avg_uW": 8.187357535759986,
+   "e_bin_nJ": 32.749430143039945
+  }
+ },
+ "challenge_commit": "v1.0-104-g9516e79"
+}
