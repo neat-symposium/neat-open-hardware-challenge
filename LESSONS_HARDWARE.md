@@ -4,8 +4,8 @@ This file collects what the entries of the NEAT Open Hardware Challenge taught u
 draws little power on the open sky130 process. The networks and their training are in
 [LESSONS_ALGORITHM.md](LESSONS_ALGORITHM.md).
 
-**Covers:** the 28 team entries and our 3 own designs published up to 1 January 2027. The last entry covered is
-the first of salman\_rks. Entries that are still in evaluation are not in this file.
+**Covers:** the 29 team entries and our 3 own designs published up to 1 January 2027. The last entry covered is
+the second of IrajPatel. Entries that are still in evaluation are not in this file.
 
 **Where the numbers come from.** Each statement carries one of three marks.
 
@@ -62,7 +62,7 @@ Three numbers help to size a design [M]:
 - **Switching energy per working clock cycle:** 0.08 to 0.09 nJ in the two circuits that draw least, 0.14 to
   0.33 nJ in the lean designs, 0.4 to 0.6 nJ in the large hybrids and in the baseline.
 - **The busiest session** is the first for every entry but one. In all but two entries it draws 11 to 28 % more
-  than the mean. The limit applies to the mean, and four eligible entries draw 9.7 to 10.8 µW in their first session.
+  than the mean. The limit applies to the mean, and five eligible entries draw 9.7 to 10.8 µW in their first session.
 
 ## Lessons
 
@@ -82,6 +82,10 @@ This is the largest lever. The two largest steps in power, 31 % and 46 % below t
 - **Fewer spikes.** Each hidden spike costs one clock cycle. KS^2 trained the baseline's network to fire about 45 %
   fewer spikes and cut the switching power by 23 to 27 % [M].
 - **Slow parts take turns.** doublemlabs moves its three slowest filters in every second step only.
+- **Skip the units that will not send.** In Nahata's recurrent networks the last pass of a step visits every unit.
+  IrajPatel's second entry flags the units whose output will move while the pass before updates them, and the last
+  pass jumps from flag to flag. The circuit works 127 clock cycles per bin in place of 150 and gives the same
+  outputs on every bin [M].
 - **Fixed logic that settles once per bin.** In Jiachen Li's circuit the hidden layer and the read-out are plain
   logic behind the filter registers, without a clock. Their inputs change only at the end of a bin, so they switch
   once per bin. The circuit draws 0.47 µW at a score of 0.6810, the least of all eligible entries [M].
@@ -108,6 +112,10 @@ So hold the operands still, too. Feed a block new inputs only when it must compu
   Mingyu Jeong gave each part one gate per phase of its work, where doublemlabs had one gate per part that ran
   whenever the part was busy. The clock trees behind the gates then drew 0.63 µW, not 1.06 µW, and the whole circuit
   17 % less with the same outputs on every bin [M].
+- **A gate per phase in a serial network too.** In IrajPatel's second entry the register files that a pass writes
+  take their clock from a gate that opens only in that pass. With the skipped units of lesson 1, the memory
+  networks draw 0.48 µW less than in Nahata's circuit, which gives the same outputs. The main clock tree draws
+  0.06 µW more, with 27 gates on it in place of 12 [M].
 - **Write the parameters in groups.** One gate per configuration word makes a thousand small clock trees. Mingyu
   Jeong collects the image in a shift register and writes several words at a time: 187 gates in place of 1 481 [M].
 - **Gates on upper bits give little.** Hyper Grey clocked the upper bits of its sums only when they change. That
@@ -176,7 +184,9 @@ eligible entries, and they draw 0.02 to 0.43 µW [M].
 - **Constants for bits that the sessions share.** Where the three images hold the same bit, a constant can take the
   place of a loaded bit. The rules allow it: how much a design makes loadable is its own choice. salman\_rks wires 710
   of the 1 600 bits of its read-outs and 1 563 of the 2 112 bits of its filter means, and loads 2.6 kB per session
-  [M]. Hyper Grey's fifth entry wires 7 005 of 19 664 bits. No entry measured the gain alone.
+  [M]. Hyper Grey's fifth entry wires 7 005 of 19 664 bits. IrajPatel's second entry wires 5 968 bits. Its circuit
+  has 4 911 fewer flip-flops than Nahata's, which gives the same outputs, and leaks 1.09 µW against 1.15 µW, with
+  its other changes [M]. No entry measured the gain alone.
 
 ### 7. Cheap arithmetic
 
@@ -212,6 +222,7 @@ things [M]:
 | Mingyu Jeong, 2nd, gates per phase | 52 | 0.18 nJ | 3.38 µW |
 | doublemlabs, steps on demand | 52 | 0.23 nJ | 4.06 µW |
 | Nahata, one value per cycle | 150 | 0.23 nJ | 9.64 µW |
+| IrajPatel, 2nd, Nahata's networks with skipped units | 127 | 0.24 nJ | 8.74 µW |
 | salman\_rks, one engine for all layers | 203 | 0.14 nJ | 7.37 µW |
 | baseline | 35 | 0.60 nJ | 5.99 µW |
 | Bandpass-16, own multiplier per unit, not eligible | 146 | 0.75 nJ | 27.54 µW |
@@ -242,7 +253,9 @@ things [M]:
   delay cells, 1.6 µW [M].
 - **Utilisation.** The large designs declare 20 or 22 %, the smallest 50 %. With 22 % in place of 20 %, Akshobhya's
   die was 14 % smaller, and by the team's numbers this saved about 4 % of the power [T]. A denser layout may not
-  route [O].
+  route [O]. IrajPatel's second entry declared 28 %. Its routing and the repair after it did not finish in 8 hours,
+  and the layout was accepted at 20 % [M]. In both runs the flow had placed the clock gates before it built the
+  clock trees.
 - **Run time.** An accepted layout took from 6 minutes for 18 000 cells to 6 hours for 270 000 [M].
 
 ### 10. The clock period
@@ -253,13 +266,14 @@ alone. The energy is paid per clock cycle and per transition, not per second of 
 
 ## The cleanest evidence: same outputs, other circuit
 
-Three pairs of entries give the same outputs on every bin. Only the circuit differs.
+Four pairs of entries give the same outputs on every bin. Only the circuit differs.
 
 | entry | against | what changed | power |
 |---|---|---|---|
 | Akshobhya, 1st | baseline | searched adder netlists, row codes, 22 % utilisation | 4.94 against 5.99 µW, −17 % |
 | Akshobhya, 2nd | smallwave, 2nd | searched adder netlists, 22 % utilisation | 7.56 against 8.69 µW, −13 % |
 | Mingyu Jeong, 2nd | doublemlabs | gates per phase, parameters written in groups, narrower sums | 3.38 against 4.06 µW, −17 % |
+| IrajPatel, 2nd | Nahata, UC San Diego | skipped units, gates per phase, Mingyu Jeong's spiking and filter circuits, constants for shared bits | 8.74 against 9.64 µW, −9.3 % |
 
 Pairs with the same kind of network and nearly the same score:
 
@@ -296,7 +310,7 @@ its parts come from, and it links to the full report of the evaluation.
 | Akshobhya | [1st](submissions/akshobhya_1/EVALUATION.md), [2nd](submissions/akshobhya_2/EVALUATION.md) |
 | Bandpass-16 | [1st](submissions/bandpass16_1/EVALUATION.md) |
 | Hyper Grey | [1st](submissions/hypergrey_1/EVALUATION.md), [2nd](submissions/hypergrey_2/EVALUATION.md), [3rd](submissions/hypergrey_3/EVALUATION.md), [4th](submissions/hypergrey_4/EVALUATION.md), [5th](submissions/hypergrey_5/EVALUATION.md) |
-| IrajPatel | [1st](submissions/irajpatel_1/EVALUATION.md) |
+| IrajPatel | [1st](submissions/irajpatel_1/EVALUATION.md), [2nd](submissions/irajpatel_2/EVALUATION.md) |
 | CityU-Optima-Ruoyu | [1st](submissions/cityu_1/EVALUATION.md) |
 | doublemlabs | [1st](submissions/doublemlabs_1/EVALUATION.md) |
 | D1 crashouts | [1st](submissions/d1crashouts_1/EVALUATION.md) |
@@ -317,3 +331,5 @@ Our own designs are the [baseline](submissions/baseline/README.md), the
 - 31 December 2026: first version, from the 27 team entries and 3 own designs published up to 30 December 2026.
 - 1 January 2027: the first entry of salman\_rks, a new record. Changed: the power table, the three numbers, and
   lessons 4, 6, 8 and 9.
+- 1 January 2027: the second entry of IrajPatel. Changed: the three numbers, lessons 1, 3, 6, 8 and 9, and the
+  pairs with the same outputs.

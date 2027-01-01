@@ -3,8 +3,8 @@
 This file collects what the entries of the NEAT Open Hardware Challenge taught us about the decoder itself: the kind
 of network, its training and its read-out. The circuits are in [LESSONS_HARDWARE.md](LESSONS_HARDWARE.md).
 
-**Covers:** the 28 team entries and our 3 own designs published up to 1 January 2027. The last entry covered is
-the first of salman\_rks. Entries that are still in evaluation are not in this file.
+**Covers:** the 29 team entries and our 3 own designs published up to 1 January 2027. The last entry covered is
+the second of IrajPatel. Entries that are still in evaluation are not in this file.
 
 **Where the numbers come from.** Each statement carries one of three marks.
 
@@ -212,9 +212,12 @@ Report the spread of a recipe over many seeds. Three seeds of the baseline sugge
 
 ### 13. A training that others can repeat
 
-Our retraining gave the team's files bit for bit for 22 of the 28 entries [M]. For the other 6 our computer gave
+Our retraining gave the team's files bit for bit for 22 of the 29 entries [M]. For 6 of the others our computer gave
 other weights. Where we know the reason, the team had trained on another kind of processor, such as an AMD processor
-or a Mac. Our scores of these 6 differ from the teams' own by 0.0001 to 0.004. What made a training repeatable:
+or a Mac. Our scores of these 6 differ from the teams' own by 0.0001 to 0.004. The seventh, IrajPatel's second entry,
+keeps Nahata's training and came with the numbers of Nahata's own files. Our retraining gave the trained numbers of
+our evaluation of Nahata's entry bit for bit, so on one computer the training repeats [M]. What made a training
+repeatable:
 
 - fixed seeds, one thread, and every switch for deterministic algorithms set;
 - pinned versions of the libraries, here torch 2.2.2 and numpy 1.26.4;
@@ -239,7 +242,7 @@ its parts come from, and it links to the full report of the evaluation.
 | Akshobhya | [1st](submissions/akshobhya_1/EVALUATION.md), [2nd](submissions/akshobhya_2/EVALUATION.md) |
 | Bandpass-16 | [1st](submissions/bandpass16_1/EVALUATION.md) |
 | Hyper Grey | [1st](submissions/hypergrey_1/EVALUATION.md), [2nd](submissions/hypergrey_2/EVALUATION.md), [3rd](submissions/hypergrey_3/EVALUATION.md), [4th](submissions/hypergrey_4/EVALUATION.md), [5th](submissions/hypergrey_5/EVALUATION.md) |
-| IrajPatel | [1st](submissions/irajpatel_1/EVALUATION.md) |
+| IrajPatel | [1st](submissions/irajpatel_1/EVALUATION.md), [2nd](submissions/irajpatel_2/EVALUATION.md) |
 | CityU-Optima-Ruoyu | [1st](submissions/cityu_1/EVALUATION.md) |
 | doublemlabs | [1st](submissions/doublemlabs_1/EVALUATION.md) |
 | D1 crashouts | [1st](submissions/d1crashouts_1/EVALUATION.md) |
@@ -260,3 +263,4 @@ Our own designs are the [baseline](submissions/baseline/README.md), the
 - 31 December 2026: first version, from the 27 team entries and 3 own designs published up to 30 December 2026.
 - 1 January 2027: the first entry of salman\_rks, a new record. Changed: the chain of records, the frontier, and
   lessons 4, 8, 9 and 13.
+- 1 January 2027: the second entry of IrajPatel. Changed: lesson 13.
