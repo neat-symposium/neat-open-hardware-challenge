@@ -273,7 +273,7 @@
   "id": "hypergrey_6",
   "team": "Hyper Grey",
   "received": "2027-01-01T20:21:35Z",
-  "status": "waiting",
+  "status": "in evaluation",
   "design": "Event-paced motion hold with causal trend correction",
   "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
   "commit": "fa8b4df5e7f17079b62d8f3c43c0d7bea824c54e"

@@ -54,7 +54,7 @@ The submissions that wait for their evaluation, are in evaluation, or are evalua
 |---|---|---|---|
 | 2026-12-26 16:01:32 | CityU-Optima-Ruoyu | [Current, an event-driven recurrent decoder with causal velocity correction](https://github.com/THUROI0787/neat-current-decoder/tree/19ab4dde058fab5f31358dcbd08f7d3e241150b9) | in evaluation |
 | 2026-12-29 09:11:40 | IrajPatel | [V1: Nahata's memory decoder with a lower-power circuit, bit-exact](https://github.com/irajPatel/neat-v1-lowpower-memory-decoder/tree/64d442cb43ccf64dfac3a585f5433f59ecbd21da) | in review |
-| 2027-01-01 20:21:35 | Hyper Grey | [Event-paced motion hold with causal trend correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fa8b4df5e7f17079b62d8f3c43c0d7bea824c54e) | waiting |
+| 2027-01-01 20:21:35 | Hyper Grey | [Event-paced motion hold with causal trend correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fa8b4df5e7f17079b62d8f3c43c0d7bea824c54e) | in evaluation |
 
 ## All submissions
 
@@ -62,7 +62,7 @@ Every submission we received, newest first.
 
 | received (UTC) | team | design | status |
 |---|---|---|---|
-| 2027-01-01 20:21:35 | Hyper Grey | [Event-paced motion hold with causal trend correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fa8b4df5e7f17079b62d8f3c43c0d7bea824c54e) | waiting |
+| 2027-01-01 20:21:35 | Hyper Grey | [Event-paced motion hold with causal trend correction](https://github.com/Pulkit-10-0/hyper-grey-neat/tree/fa8b4df5e7f17079b62d8f3c43c0d7bea824c54e) | in evaluation |
 | 2026-12-29 13:35:42 | AnasBedr | [TwinTrace - fast and delayed spike projections with integer calibration](https://github.com/AnasBedr/TwinTrace-NEAT/tree/61e542777aae61326b27f9f8506f8ee44720fe5c) | [evaluated](submissions/anasbedr_1/EVALUATION.md) |
 | 2026-12-29 09:11:40 | IrajPatel | [V1: Nahata's memory decoder with a lower-power circuit, bit-exact](https://github.com/irajPatel/neat-v1-lowpower-memory-decoder/tree/64d442cb43ccf64dfac3a585f5433f59ecbd21da) | in review |
 | 2026-12-28 15:57:00 | salman\_rks | [Filter bank and one engine for a small ReLU network with a gated recurrent part](https://github.com/MMSalman26/salman-rks-neat-decoder/tree/c7ab512bdc6a0479e77de87db56110fad81a5f48) | [evaluated](submissions/salmanrks_1/EVALUATION.md) |
