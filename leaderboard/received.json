@@ -264,7 +264,7 @@
   "id": "salmanrks_1",
   "team": "salman_rks",
   "received": "2026-12-28T15:57:00Z",
-  "status": "in evaluation",
+  "status": "in review",
   "design": "Filter bank and one engine for a small ReLU network with a gated recurrent part",
   "repository": "https://github.com/MMSalman26/salman-rks-neat-decoder",
   "commit": "c7ab512bdc6a0479e77de87db56110fad81a5f48"
