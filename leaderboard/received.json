@@ -268,5 +268,14 @@
   "design": "Filter bank and one engine for a small ReLU network with a gated recurrent part",
   "repository": "https://github.com/MMSalman26/salman-rks-neat-decoder",
   "commit": "c7ab512bdc6a0479e77de87db56110fad81a5f48"
+ },
+ {
+  "id": "hypergrey_6",
+  "team": "Hyper Grey",
+  "received": "2027-01-01T20:21:35Z",
+  "status": "waiting",
+  "design": "Event-paced motion hold with causal trend correction",
+  "repository": "https://github.com/Pulkit-10-0/hyper-grey-neat",
+  "commit": "fa8b4df5e7f17079b62d8f3c43c0d7bea824c54e"
  }
 ]
